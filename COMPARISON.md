@@ -40,6 +40,7 @@
 | [agy-meme](https://github.com/jiangnanquan/agy-meme) | `HEALTHY` | **80** | 3 | JavaScript | MIT | `v1.3.0` | Windows, macOS, Linux |
 | [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) | `HEALTHY` | **83** | 1 | JavaScript | MIT | `v0.5.0` | Windows, macOS, Linux |
 | [antigravity-resets](https://github.com/NileDD/antigravity-resets) | `HEALTHY` | **74** | 0 | Astro | MIT | - | Web, Cross-Platform |
+| [agy-switcher](https://github.com/ParsifalC/agy-switcher) | `UNAUDITED` | - | 0 | - | - | - | macOS, Windows |
 
 ## 🔧 Platform Fixes & Runtime Patches
 
