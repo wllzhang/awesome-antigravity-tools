@@ -158,7 +158,7 @@
         "url": "https://github.com/wassim-azi/agy-powerline",
         "applicationCategory": "IDE Extensions & Cockpits",
         "operatingSystem": "Windows, macOS, Linux",
-        "description": "Zero-dependency Powerline statusline plugin for Antigravity CLI (`agy`) featuring Gemini and Claude quota pacing, context meters, Git widgets, and 22 terminal themes.",
+        "description": "Zero-dependency Powerline statusline plugin for Antigravity CLI (`agy`) featuring Gemini and Claude quota pacing, context meters, Git widgets, and 22 terminal themes. Website: https://agy-powerline.com/.",
         "keywords": "JavaScript, CLI, Statusline, Quota, Plugin"
       }
     },
