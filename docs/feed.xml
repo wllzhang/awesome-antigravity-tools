@@ -244,7 +244,7 @@
       <link>https://github.com/wassim-azi/agy-powerline</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-powerline</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Zero-dependency Powerline statusline plugin for Antigravity CLI (`agy`) featuring Gemini and Claude quota pacing, context meters, Git widgets, and 22 terminal themes. | Exclusivity: Designed specifically for Google Antigravity CLI's statusline protocol and Hydrogen/Neon/Argon/Carbon/Flash quota tiers. | Stars: 132 | Health: 93/100</description>
+      <description>Zero-dependency Powerline statusline plugin for Antigravity CLI (`agy`) featuring Gemini and Claude quota pacing, context meters, Git widgets, and 22 terminal themes. Website: https://agy-powerline.com/. | Exclusivity: Designed specifically for Google Antigravity CLI's statusline protocol and Hydrogen/Neon/Argon/Carbon/Flash quota tiers. | Stars: 132 | Health: 93/100</description>
     </item>
     <item>
       <title>paseo-agy-acp (Dedicated Gateways, ACP Adapters &amp; Migration Tooling)</title>

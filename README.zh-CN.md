@@ -63,7 +63,7 @@
 - [agy-market](https://github.com/azwosile/agy-market) - 面向 Google Antigravity 的社区插件市场侧边栏与锁安全安装器，支持 SHA-256 校验、GitHub 链接预检安装与批量更新。 `Desktop` `Plugin` `Marketplace` `Sidecar` `CLI`
 - [agy-max](https://github.com/wangbingnan136/agy-max) - 面向 Antigravity 2.0 的模块化工作台插件（macOS 实测，Win/Linux 未充分测试），集成 agy-fast 加速、53 周用量看板、双环额度监控、多语言汉化、光学主题、单窗口 SSH 远端工程与本地凭据库切换。 `Desktop` `Plugin` `Telemetry` `Quota` `SSH`
 - [agy-meme](https://github.com/jiangnanquan/agy-meme) - 专为 Google Antigravity 桌面端打造的双向猫娘表情贴纸渲染、Cmd/Ctrl+Shift+M 输入框选图面板与终端静默隔离原生 MCP 插件（内置 48 张全球通用无字透明模切贴纸）。 `Desktop` `Plugin` `MCP` `Node.js`
-- [agy-powerline](https://github.com/wassim-azi/agy-powerline) - 零依赖的 Antigravity CLI（`agy`）Powerline 终端状态栏插件，支持 Gemini/Claude 配额消耗速率预警、上下文仪表、Git 组件与 22 套主题。 `JavaScript` `CLI` `Statusline` `Quota` `Plugin`
+- [agy-powerline](https://github.com/wassim-azi/agy-powerline) - 零依赖的 Antigravity CLI（`agy`）Powerline 终端状态栏插件，支持 Gemini/Claude 配额消耗速率预警、上下文仪表、Git 组件与 22 套主题。官网 https://agy-powerline.com/ 提供文档与在线配置器。 `JavaScript` `CLI` `Statusline` `Quota` `Plugin`
 - [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) - Antigravity 2.0 原生工作台增强插件，集成紧凑排版与阶段汇报、上下文与缓存监控、会话分支、本地用量面板及中文界面。 `Desktop` `Plugin` `UX` `Telemetry` `JavaScript`
 - [agy-switch](https://github.com/anglee0323/agy-switch) - 跨平台 Antigravity 多客户端账号切换与用量统计工具（桌面端、系统托盘与终端 CLI），支持桌面 App、`agy` CLI、IDE 与 VS Code 扩展凭据同步及低额度智能切号。 `Rust` `Tauri` `CLI` `Multi-Account` `Quota`
 - [agy-switcher](https://github.com/ParsifalC/agy-switcher) - 面向 Google Antigravity Desktop 2.x 的纯本地 Swift CLI 多账号切换工具（macOS / Windows），零网络请求、无号池不分发，支持无损添号、Keychain/DPAPI 加密、事务回滚与跨设备迁移。 `Swift` `CLI` `Multi-Account` `Desktop` `Keychain`
