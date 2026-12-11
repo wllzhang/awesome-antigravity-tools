@@ -9,6 +9,13 @@
     <lastBuildDate>Thu, 10 Dec 2026 16:31:55 +0000</lastBuildDate>
     <docs>https://github.com/wllzhang/awesome-antigravity-tools</docs>
     <item>
+      <title>agy-switcher (IDE Extensions &amp; Cockpits)</title>
+      <link>https://github.com/ParsifalC/agy-switcher</link>
+      <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-switcher</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Pure-local Swift CLI for switching Google Antigravity Desktop 2.x accounts (macOS &amp; Windows) with zero network calls, non-revoking add, Keychain/DPAPI vaults, transactional rollback, and encrypted export/import. | Exclusivity: Purpose-built for Google Antigravity Desktop 2.x credential stores (macOS Keychain gemini/antigravity, Windows Credential Manager gemini:antigravity, jetski-standalone-oauth-token) and language_server lifecycle. | Stars: 0 | Health: N/A</description>
+    </item>
+    <item>
       <title>Antigravity Context Intelligence (IDE Extensions &amp; Cockpits)</title>
       <link>https://github.com/souhhcong/antigravity-context-intelligence</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-context-intelligence</guid>

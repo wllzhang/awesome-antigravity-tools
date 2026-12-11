@@ -4,16 +4,16 @@
   "repository": "wllzhang/awesome-antigravity-tools",
   "site_url": "https://wllzhang.github.io/awesome-antigravity-tools/",
   "summary": {
-    "total_tools": 54,
+    "total_tools": 55,
     "total_categories": 4,
     "healthy_tools": 53,
-    "health_ratio_pct": 98.1,
+    "health_ratio_pct": 96.4,
     "total_stars": 99676,
     "total_forks": 9406,
     "average_health_score": 89.1,
     "by_status": {
       "HEALTHY": 53,
-      "UNAUDITED": 1
+      "UNAUDITED": 2
     },
     "by_language": [
       {
@@ -34,7 +34,7 @@
       },
       {
         "name": "Unspecified",
-        "count": 2
+        "count": 3
       },
       {
         "name": "Go",
@@ -52,11 +52,11 @@
     "by_platform": [
       {
         "name": "macOS",
-        "count": 39
+        "count": 40
       },
       {
         "name": "Windows",
-        "count": 38
+        "count": 39
       },
       {
         "name": "Linux",
@@ -85,16 +85,16 @@
     ],
     "top_tags": [
       {
+        "name": "Desktop",
+        "count": 18
+      },
+      {
         "name": "Plugin",
         "count": 17
       },
       {
-        "name": "Desktop",
-        "count": 17
-      },
-      {
         "name": "CLI",
-        "count": 13
+        "count": 14
       },
       {
         "name": "TypeScript",
@@ -133,15 +133,15 @@
         "count": 6
       },
       {
+        "name": "Multi-Account",
+        "count": 5
+      },
+      {
         "name": "MCP",
         "count": 5
       },
       {
         "name": "Rust",
-        "count": 5
-      },
-      {
-        "name": "Patch",
         "count": 5
       }
     ]
@@ -696,6 +696,41 @@
         "latest_release": "v4.10.20",
         "pushed_at": "2026-12-01T23:00:27Z",
         "days_inactive": 8
+      }
+    },
+    {
+      "id": "agy-switcher",
+      "name": "agy-switcher",
+      "repo": "ParsifalC/agy-switcher",
+      "url": "https://github.com/ParsifalC/agy-switcher",
+      "category": "ide-extensions-cockpits",
+      "description_en": "Pure-local Swift CLI for switching Google Antigravity Desktop 2.x accounts (macOS & Windows) with zero network calls, non-revoking add, Keychain/DPAPI vaults, transactional rollback, and encrypted export/import.",
+      "description_zh": "面向 Google Antigravity Desktop 2.x 的纯本地 Swift CLI 多账号切换工具（macOS / Windows），零网络请求、无号池不分发，支持无损添号、Keychain/DPAPI 加密、事务回滚与跨设备迁移。",
+      "exclusivity_reason_en": "Purpose-built for Google Antigravity Desktop 2.x credential stores (macOS Keychain gemini/antigravity, Windows Credential Manager gemini:antigravity, jetski-standalone-oauth-token) and language_server lifecycle.",
+      "exclusivity_reason_zh": "专为 Google Antigravity Desktop 2.x 的双层凭据存储与 language_server 生命周期定制。",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "tags": [
+        "Swift",
+        "CLI",
+        "Multi-Account",
+        "Desktop",
+        "Keychain"
+      ],
+      "added_at": "2026-12-09",
+      "telemetry": {
+        "status": "UNAUDITED",
+        "health_score": null,
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0,
+        "language": null,
+        "license": null,
+        "latest_release": null,
+        "pushed_at": null,
+        "days_inactive": null
       }
     },
     {
