@@ -789,9 +789,9 @@ def run_doctor(
                     "severity": "info",
                     "title_en": f"Proxy environment detected ({vars_str})",
                     "title_zh": f"检测到代理环境变量（{vars_str}）",
-                    "detail_en": "Use antigravity-proxy for non-TUN DLL process forwarding, and vscode-antigravity-backend-fix if Defender triggers agy.exe re-downloads.",
-                    "detail_zh": "若未开 TUN 模式，可用 antigravity-proxy 进行进程级转发；若遇 Defender 超时重复下载 agy.exe，可用 vscode-antigravity-backend-fix。",
-                    "tools": pick("antigravity-proxy", "vscode-antigravity-backend-fix"),
+                    "detail_en": "Use antigravity-proxy (DLL forwarding) or agy-powertools (built-in no-TUN proxy) if Antigravity child processes ignore system proxy settings.",
+                    "detail_zh": "若未开 TUN 模式，可用 antigravity-proxy（进程级 DLL 转发）或 agy-powertools（内置免 TUN 代理）转发流量。",
+                    "tools": pick("antigravity-proxy", "agy-powertools"),
                 }
             )
         else:
@@ -801,9 +801,9 @@ def run_doctor(
                     "severity": "info",
                     "title_en": "Windows runtime safeguards",
                     "title_zh": "Windows 运行时常见问题防护",
-                    "detail_en": "For non-TUN SOCKS5/HTTP proxying or VS Code Defender agy.exe download loops, use these targeted patches.",
-                    "detail_zh": "针对免 TUN 代理转发或 VS Code 扩展因 Defender 超时重复下载 agy.exe 的问题，可按需选用以下补丁。",
-                    "tools": pick("antigravity-proxy", "vscode-antigravity-backend-fix"),
+                    "detail_en": "For non-TUN SOCKS5/HTTP proxying on Windows, use antigravity-proxy or agy-powertools.",
+                    "detail_zh": "针对 Windows 免 TUN 代理转发，可按需选用 antigravity-proxy 或 agy-powertools。",
+                    "tools": pick("antigravity-proxy", "agy-powertools"),
                 }
             )
 

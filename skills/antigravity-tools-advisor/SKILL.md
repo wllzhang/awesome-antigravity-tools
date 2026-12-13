@@ -33,16 +33,15 @@ Prefer the native MCP server tools (`mcp_config.json` -> `scripts/mcp_server.py`
 When diagnosing common Google Antigravity environment issues, query the catalog and recommend the matching verified tool with its live health score and install hint:
 
 1. **Windows skill discovery fails for `mklink /J` or `mklink /D` links**: Recommend `antigravity-junction-skill-fix` (v2.1+ hybrid dual-mode `skills.json` Manifest + zero-pollution workspace NTFS HardLink bridge).
-2. **VS Code official extension keeps re-downloading ~202 MB `agy.exe` (Windows Defender timeout)**: Recommend `vscode-antigravity-backend-fix`.
-3. **Antigravity ignores system proxy without TUN mode on Windows / Desktop**: Compare `antigravity-proxy` (Windows DLL injection) and `agy-beautify` (modular Desktop plugin with no-TUN system proxy launcher).
-4. **Desktop 2.0 themes, optical UI, context/quota cockpits, and `agy` CLI statuslines / TUI**: Compare `antigravity-codex-theme`, `chuanban-antigravity-theme-patch`, `agy-beautify`, `agy-max`, `agy-context-dashboard`, `antigravity-context-viewer`, `agy-powertools`, `agy-capsule`, `obsidian-prism`, `vscode-antigravity-cockpit`, `antigravity-panel`, `agy-hud`, `agy-powerline`, and `agy-tui` (Rust terminal TUI for `agy acp`).
-5. **Community plugin discovery and lock-safe plugin installation**: Recommend `agy-market` (community plugin marketplace Sidebar with SHA-256 verification, GitHub URL preflight, and batch updates).
-6. **Multi-account switching and isolated sandboxes**: Compare `Antigravity-Manager`, `AntigravityManager`, `agy-switch`, `agy-auth`, and `paragravity`.
-7. **MCP turn/token acceleration and KV cache optimization**: Compare `agy-fast` and `Antigravity-agy-dart`.
-8. **Localization & RTL layout fixes**: Compare `chuanban-antigravity-theme-patch`, `antigravity2-cn`, `Antigravity-zh-CN`, `antigravity-chinese`, `Antigravity-Chinese-Localization`, `agy-desktop-exo`, and `antigravity-rtl`.
-9. **Expose `agy acp` / Enterprise Gateway or connect external ACP hosts**: Compare `liftgate`, `agy-gyro`, `ACP-Ant`, `antigravity-acp`, `refined-antigravity-acp`, `opencode-antigravity-acp` (OpenCode), `paseo-antigravity` / `paseo-agy-acp` (Paseo), `pi-antigravity-acp-provider` (Pi), and `astrbot_plugin_antigravity_acp` (AstrBot).
-10. **Google Flow image/video generation (Veo 3.1, Nano Banana, Omni) over OpenAI/Gemini APIs**: Recommend `flow2api`.
-11. **Remote mobile / web control of local `agy` & Antigravity sessions**: Compare `agy-remote-wecom` (WeCom on macOS) and `porta` (self-hosted mobile PWA).
+2. **Antigravity ignores system proxy without TUN mode on Windows / Desktop**: Compare `antigravity-proxy` (Windows DLL injection), `agy-powertools` (built-in no-TUN proxy & workbench suite), and `agy-beautify` (modular Desktop plugin with no-TUN system proxy launcher).
+3. **Desktop 2.0 themes, optical UI, context/quota cockpits, and `agy` CLI statuslines / TUI**: Compare `agy-powertools`, `antigravity-codex-theme`, `chuanban-antigravity-theme-patch`, `antigrative-dashboard` (compact model-row HUD), `agy-family` (Pro/Ultra family-group quota board), `agy-beautify`, `agy-max`, `agy-context-dashboard`, `antigravity-context-viewer`, `Antigravity Context Intelligence`, `agy-capsule`, `obsidian-prism`, `vscode-antigravity-cockpit`, `antigravity-panel`, `agy-hud`, `agy-powerline`, and `agy-tui` (Rust terminal TUI for `agy acp`).
+4. **Community plugin discovery and lock-safe plugin installation**: Recommend `agy-market` (community plugin marketplace Sidebar with SHA-256 verification, GitHub URL preflight, and batch updates).
+5. **Multi-account switching**: Compare `Antigravity-Manager`, `AntigravityManager`, `agy-powertools`, `agy-switch`, `agy-switcher`, and `agy-auth`.
+6. **MCP turn/token acceleration, context compression, and workflow routing**: Compare `agy-fast`, `antigravity-plugin-context-mode` (local context bloat filter), `Antigravity-agy-dart` (KV cache & recovery), `Antigravity-agy-cmd` (task routing, auto-Boost, Stop-hook retries), and `Compaction Guard`.
+7. **Localization & RTL layout fixes**: Compare `antigravity-langpack` (zero-ASAR-patch persistent 15-locale pack), `agy-powertools` (13 UI locales), `chuanban-antigravity-theme-patch`, `antigravity2-cn`, `antigravity-chinese`, `Antigravity-Chinese-Localization`, and `antigravity-rtl`.
+8. **Expose `agy acp` / Enterprise Gateway or connect external ACP hosts**: Compare `liftgate`, `agy-gyro`, `ACP-Ant`, `agy-bot` (official ACP multi-agent IM workbench), `refined-antigravity-acp`, `opencode-antigravity-acp` (OpenCode), `paseo-antigravity` / `paseo-agy-acp` (Paseo), `pi-antigravity-acp-provider` (Pi), and `astrbot_plugin_antigravity_acp` (AstrBot).
+9. **Google Flow image/video generation (Veo 3.1, Nano Banana, Omni) over OpenAI/Gemini APIs**: Recommend `flow2api`.
+10. **Remote mobile / web control of local `agy` & Antigravity sessions**: Compare `porta` (self-hosted mobile PWA), `agy-bot` (Tailscale PWA + macOS app), and `agy-remote-wecom` (WeCom on macOS).
 
 ## Output Rules
 

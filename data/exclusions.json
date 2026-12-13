@@ -183,6 +183,62 @@
       "reason_en": "Pure Markdown rule plugin (plugin/rules/AGENTS.md plus plugin.json manifest) with zero executable code, hooks, MCP servers, or runtime tools.",
       "reason_zh": "纯 Markdown 规则集插件（仅含 plugin/rules/AGENTS.md 与 plugin.json 清单），无任何可执行代码、Hook、MCP 或运行时工具（仓库代码语言统计为空）。",
       "excluded_at": "2026-12-01"
+    },
+    {
+      "repo": "cli117/antigravity-hakimi",
+      "category": "region-bypass",
+      "reason_en": "Custom macOS client builder explicitly advertising Google Antigravity account region unlocking across Desktop, CLI, VS Code, and Linux.",
+      "reason_zh": "定制版 macOS 客户端构建工具，明确提供覆盖桌面端、CLI、VS Code 与 Linux 的账号地区解锁功能，触发区域绕过排除条款。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "Minglink/Antigravity-jailbreak",
+      "category": "tos-risk-proxy",
+      "reason_en": "Jailbreak and binary/prompt armor-breaking patch system for Antigravity 2.x outside legitimate engineering tooling boundaries.",
+      "reason_zh": "面向 Antigravity 2.x 的越狱破甲与护栏绕过补丁系统，超出正常工程工具收录边界。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "QNIX-Dev/eligibility-antigravity-patcher",
+      "category": "region-bypass",
+      "reason_en": "Cross-platform eligibility patcher designed to bypass Google Antigravity account eligibility and regional access restrictions.",
+      "reason_zh": "跨平台账号资格与地区限制绕过补丁工具，违反禁止区域/资格绕过的收录准则。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "aklkbqx/agy-swap",
+      "category": "tos-risk-proxy",
+      "reason_en": "Implements automated multi-account quota handoff rotation (--auto-swap) whose README explicitly warns of VERIFY checks and Google account bans.",
+      "reason_zh": "实现跨账号配额自动轮换接力（--auto-swap），其 README 明确警告多账号轮换可能触发 VERIFY 验证或封号风控。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "MIMICTE/Antigravity-zh-CN",
+      "category": "pruned-stale",
+      "reason_en": "Pruned during catalog audit after stalling at Antigravity v2.21.1 (>65 days inactive) and being superseded by active Antigravity 2.40+ localization suites.",
+      "reason_zh": "在目录审计中因停留在旧版 v2.21.1（停更超 65 天）且已被支持 2.40+ 的新一代汉化方案替代而清退。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "shubzkothekar/antigravity-acp",
+      "category": "pruned-stale",
+      "reason_en": "Pruned during catalog audit after >75 days of inactivity while official agy acp and actively maintained ACP adapters cover the workflow.",
+      "reason_zh": "在目录审计中因停更超 75 天且已被官方原生 agy acp 与更活跃的同类适配器替代而清退。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "HeshamNoaman/vscode-antigravity-backend-fix",
+      "category": "pruned-stale",
+      "reason_en": "Pruned during catalog audit as an unversioned legacy workaround script for early VS Code agy.exe download timeout issues.",
+      "reason_zh": "在目录审计中因属早期 VS Code 插件 agy.exe 下载超时临时修补脚本且无发布版本、长期停更而清退。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "edison-land/paragravity",
+      "category": "pruned-stale",
+      "reason_en": "Pruned during catalog audit after >75 days of inactivity targeting legacy Antigravity multi-instance workflows.",
+      "reason_zh": "在目录审计中因停更超 75 天且仅面向旧架构多开流程而清退。",
+      "excluded_at": "2026-12-14"
     }
   ]
 }

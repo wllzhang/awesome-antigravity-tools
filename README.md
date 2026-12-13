@@ -4,9 +4,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Curated Tools](https://img.shields.io/badge/Curated-55%20Tools-4285F4.svg)](#contents)
+[![Curated Tools](https://img.shields.io/badge/Curated-54%20Tools-4285F4.svg)](#contents)
 [![Daily Health Audit](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
-[![Repository Health](https://img.shields.io/badge/Health%20Audit-55/55%20Active%20%28100%25%29-brightgreen)](health_report.md)
+[![Repository Health](https://img.shields.io/badge/Health%20Audit-54/54%20Active%20%28100%25%29-brightgreen)](health_report.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
 
 > A strictly curated, schema-validated directory of **100% native, dedicated tools, IDE extensions, runtime hotfixes, and engineering gateways** built exclusively for Google Antigravity.
@@ -26,16 +26,16 @@ Most "awesome" lists in the AI agent space are flooded with two types of noise:
 - Directly fixes critical Antigravity bugs, OS runtime limitations, or telemetry blind spots.
 - Verified daily by our automated health audit (`scripts/health-check.py`) and backed by a single-source-of-truth JSON catalog (`data/tools.json`).
 
-> **Ecosystem Pulse**: `55` curated tools across `4` categories · `102.0k` combined GitHub stars · `55/55` active (`100.0%`) · Avg Health Score: `89.0/100` ([Full Audit](health_report.md))
+> **Ecosystem Pulse**: `54` curated tools across `4` categories · `101.7k` combined GitHub stars · `54/54` active (`100.0%`) · Avg Health Score: `90.6/100` ([Full Audit](health_report.md))
 
 ---
 
 ## Contents
 
 - [Official CLI & SDKs (3)](#-official-cli--sdks)
-- [IDE Extensions & Cockpits (24)](#️-ide-extensions--cockpits)
-- [Platform Fixes & Runtime Patches (10)](#-platform-fixes--runtime-patches)
-- [Dedicated Gateways, ACP Adapters & Migration Tooling (18)](#-dedicated-gateways-acp-adapters--migration-tooling)
+- [IDE Extensions & Cockpits (23)](#️-ide-extensions--cockpits)
+- [Platform Fixes & Runtime Patches (8)](#-platform-fixes--runtime-patches)
+- [Dedicated Gateways, ACP Adapters & Migration Tooling (20)](#-dedicated-gateways-acp-adapters--migration-tooling)
 - [Badge](#️-badge)
 - [Contributing](#-contributing)
 
@@ -59,15 +59,16 @@ Extensions and desktop applications designed exclusively to monitor Antigravity 
 - [agy-beautify](https://github.com/hongyanmo/agy-beautify) - Modular Antigravity 2.0 plugin offering 12 toggleable modules: Liquid Glass/light/dark themes, dual-layer plugin conflict detection, Token/USD/TTFT call-log monitor, Office preview, auto-compact, and no-TUN system proxy launcher. `Desktop` `Theme` `Plugin` `Telemetry` `Proxy`
 - [agy-capsule](https://github.com/Lumidarin/agy-capsule) - Inline composer capsule HUD for Google Antigravity Desktop and Antigravity IDE displaying live context usage, model quotas, cache hit status, and generation speed. `Desktop` `HUD` `Quota` `Context` `JavaScript`
 - [agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) - Antigravity Desktop 2.0, IDE, and CLI dashboard displaying 8-category context breakdown, token throughput, cache hit rate, 5-hour/weekly quotas, and optional non-invasive Chinese UI localization. `Desktop` `Context` `Quota` `Localization` `Plugin`
+- [agy-family](https://github.com/xy-tuoren/agy-family) - Transparent Google AI Pro/Ultra (Antigravity) family-group usage board tracking separate Gemini and Claude 5h/weekly quota pools with 0-token overage guards, numeric-only telemetry, and Cloudflare or Docker hosting. `JavaScript` `Quota` `Telemetry` `Cloudflare` `Docker`
 - [agy-hud](https://github.com/franksde/agy-hud) - Native terminal statusline HUD plugin for Google Antigravity CLI (`agy`) displaying real-time context consumption, model quota usage, active model info, and agent status. `TypeScript` `CLI` `HUD` `Quota` `Plugin`
 - [agy-market](https://github.com/azwosile/agy-market) - Community plugin marketplace Sidebar panel and lock-safe installer for Google Antigravity with SHA-256 verification, GitHub URL preflight, and batch updates. `Desktop` `Plugin` `Marketplace` `Sidecar` `CLI`
 - [agy-max](https://github.com/wangbingnan136/agy-max) - Modular Antigravity 2.0 plugin (macOS-tested; Win/Linux untested) combining agy-fast acceleration, 53-week token telemetry, dual-ring quota gauges, multilingual UI, Prism optics, SSH remote projects, and keyring switching. `Desktop` `Plugin` `Telemetry` `Quota` `SSH`
-- [agy-meme](https://github.com/jiangnanquan/agy-meme) - Bidirectional Neko reaction stickers, Cmd/Ctrl+Shift+M inline composer picker, and Desktop-isolated zero-dependency MCP plugin (48 universal RGBA die-cut WebP stickers) for Google Antigravity Desktop. `Desktop` `Plugin` `MCP` `Node.js`
-- [agy-powerline](https://github.com/wassim-azi/agy-powerline) - Zero-dependency Powerline statusline plugin for Antigravity CLI (`agy`) featuring Gemini and Claude quota pacing, context meters, Git widgets, and 22 terminal themes. `JavaScript` `CLI` `Statusline` `Quota` `Plugin`
-- [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) - Native workbench enhancement plugin for Antigravity 2.0 adding compact layout typography, phase summaries, context and cache telemetry, session branching, and zh-CN UI. `Desktop` `Plugin` `UX` `Telemetry` `JavaScript`
+- [agy-powerline](https://github.com/wassim-azi/agy-powerline) - Zero-dependency Powerline statusline plugin for Antigravity CLI (`agy`) with Gemini/Claude quota pacing, context meters, Git widgets, 22 themes, and configurator at [agy-powerline.com](https://agy-powerline.com/). `JavaScript` `CLI` `Statusline` `Quota` `Plugin`
+- [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) - Native workbench enhancement plugin for Antigravity 2.0 with 13 UI locales, compact layout, context/cache/quota telemetry, multi-account switching, no-TUN proxy, SSH/WSL2 support, Office preview, and external Codex/Claude subagents. `Desktop` `Plugin` `UX` `Telemetry` `Localization`
 - [agy-switch](https://github.com/anglee0323/agy-switch) - Cross-platform Tauri desktop app, tray widget, and CLI synchronizing Antigravity accounts, quota-based smart switching, and token analytics across Desktop, CLI, and IDE. `Rust` `Tauri` `CLI` `Multi-Account` `Quota`
 - [agy-switcher](https://github.com/ParsifalC/agy-switcher) - Pure-local Swift CLI for switching Google Antigravity Desktop 2.x accounts (macOS & Windows) with zero network calls, non-revoking add, Keychain/DPAPI vaults, transactional rollback, and encrypted export/import. `Swift` `CLI` `Multi-Account` `Desktop` `Keychain`
 - [agy-tui](https://github.com/jswysnemc/agy-tui) - Rust terminal TUI frontend for the official agy acp CLI featuring update_steps tracking, ask_question drawers, transcript.jsonl subagent monitoring, and theme customization. `Rust` `TUI` `ACP` `Terminal` `CLI`
+- [antigrative-dashboard](https://github.com/ATtacK030130/antigrative-dashboard) - Compact inline HUD beside the Antigravity model selector showing token throughput, prompt cache hit rate, context occupancy, and hoverable 5-hour/weekly quotas across Desktop, IDE, and CLI. `Desktop` `HUD` `Context` `Quota` `Plugin`
 - [Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence) - Antigravity Desktop 2.0, CLI, and IDE context monitor with a 10-category token breakdown, cache hit rate and miss causes, learned compaction thresholds, session cost and quota, and a 4-tab agy TUI, using 0 extra LLM tokens. `Plugin` `CLI` `Context` `Telemetry` `Statusline`
 - [antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) - Desktop 2.0 enhancement plugin for Google Antigravity adding Codex light/dark themes, local SFNT font selection, 5h/7d quota HUD, 2,100+ Chinese UI translations, and live session telemetry via CDP. `Desktop` `Theme` `Localization` `Quota` `CDP`
 - [antigravity-context-viewer](https://github.com/elviscjn-cjn/antigravity-context-viewer) - Context window and token usage dashboard for Google Antigravity 2.x tracking real-time context budgets, 5h/weekly model quotas, generation speed, and CLI history. `Desktop` `CLI` `Context` `Quota` `JavaScript`
@@ -75,9 +76,7 @@ Extensions and desktop applications designed exclusively to monitor Antigravity 
 - [antigravity-panel](https://github.com/n2ns/antigravity-panel) - Quota monitor and cache manager for Google Antigravity IDE tracking Gemini, Claude, and GPT limits with usage trend analytics. `VS Code` `TypeScript` `Quota`
 - [antigravity-resets](https://github.com/NileDD/antigravity-resets) - Bilingual global quota reset telemetry dashboard for Google Antigravity with live stopwatch, 26-week heatmap, RSS/SVG badge, and email alerts. `TypeScript` `Astro` `Cloudflare` `Quota` `Telemetry`
 - [AntigravityManager](https://github.com/Draculabo/AntigravityManager) - Desktop application for managing Google accounts across Antigravity Classic, Antigravity IDE, and `agy` CLI with real-time quota views. `Desktop` `TypeScript` `Quota`
-- [gravity-hud](https://github.com/sb1733831438-maker/gravity-hud) - Unofficial Node.js status line for Antigravity CLI (agy) showing model, git, context and quota bars, plus optional live tools, subagents, and todos from the session transcript. `JavaScript` `CLI` `Statusline` `Quota` `HUD`
 - [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) - Optical UI suite for Google Antigravity Desktop featuring WebGL2 prism themes, damped-spring motion, a 512K context vial, reasoning slider, and pixel mascots. `Desktop` `UI` `WebGL2` `Plugin` `JavaScript`
-- [paragravity](https://github.com/edison-land/paragravity) - Non-invasive parallel multi-account and isolated sandbox instance manager for Google Antigravity with CLI controls and local dashboard. `Python` `CLI` `Multi-Account` `Sandbox`
 - [vscode-antigravity-cockpit](https://github.com/jlcodes99/vscode-antigravity-cockpit) - VS Code extension for real-time Antigravity model quota tracking, status bar countdowns, multi-model pinning, and capability HUDs. `VS Code` `TypeScript` `HUD`
 
 ---
@@ -86,16 +85,14 @@ Extensions and desktop applications designed exclusively to monitor Antigravity 
 
 System-level hotfixes, localization injectors, network bridges, and patches solving core Antigravity bugs and OS runtime limitations.
 
-- [agy-desktop-exo](https://github.com/jiangnanquan/agy-desktop-exo) - UX enhancements (compact wide-layout toggle, inline Office/EPUB sidebar preview) and Simplified Chinese localization for Google Antigravity Desktop. `Desktop` `Localization` `UX` `Node.js`
 - [antigravity-chinese](https://github.com/yiheng8023/antigravity-chinese) - Node.js Chinese localization and lifecycle suite for Antigravity Desktop 2.0 and the VS Code extension, featuring ASAR/menu patching, Swarm UI translation, backup/restore, and drift audits. `Desktop` `Localization` `Node.js` `Patch` `VS Code`
 - [Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) - MIT-licensed one-click Chinese localization toolkit and UI translation patch tailored for Google Antigravity IDE. `Localization` `JavaScript` `Patch`
 - [antigravity-junction-skill-fix](https://github.com/wllzhang/antigravity-junction-skill-fix) - Hybrid dual-mode Windows skill bridge pairing non-destructive skills.json Manifest mode for global skills with zero-pollution NTFS HardLink mode and externalized state for workspace skills, fixing Go 1.23+ reparse-point skips. `Windows` `PowerShell` `NTFS` `Plugin`
+- [antigravity-langpack](https://github.com/CHANPAJN/antigravity-langpack) - Zero-ASAR-patch native UI localization pack (15 offline locales, 3,300+ entries) for Google Antigravity Desktop, IDE, and VS Code extension that survives Stable and Insiders auto-updates automatically. `Localization` `Desktop` `CDP` `VS Code` `JavaScript`
 - [antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) - Transparent Windows DLL-injection proxy utility that routes Antigravity process traffic through SOCKS5/HTTP proxies without requiring TUN mode. `Windows` `C++` `Proxy`
 - [antigravity-rtl](https://github.com/mmnaderi/antigravity-rtl) - Smart Right-to-Left (RTL) layout and bidirectional typography patcher for Google Antigravity Desktop and Antigravity IDE supporting Persian, Arabic, and Hebrew. `Localization` `RTL` `JavaScript` `Patch`
-- [Antigravity-zh-CN](https://github.com/MIMICTE/Antigravity-zh-CN) - Zero-dependency Python localization patcher for Antigravity Desktop on Windows and macOS using a native ASAR parser and MutationObserver DOM injection with clean rollback. `Desktop` `Localization` `Python` `Patch`
 - [antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) - Zero-dependency Simplified and Traditional Chinese localization injector for Antigravity 2.0 Desktop using syntax-verified atomic ASAR patching and Shadow DOM code isolation. `Desktop` `Localization` `Node.js` `Patch`
 - [chuanban-antigravity-theme-patch](https://github.com/Anarcadia/chuanban-antigravity-theme-patch) - Non-invasive loopback CDP runtime patch for Antigravity Desktop 2.0 adding theme presets, CJK/serif typography, 2,371 Chinese UI translations, and read-only SQLite token telemetry without modifying app.asar. `Desktop` `Theme` `Localization` `CDP` `Telemetry`
-- [vscode-antigravity-backend-fix](https://github.com/HeshamNoaman/vscode-antigravity-backend-fix) - Hotfix for the official VS Code Antigravity extension resolving the repeated ~202 MB `agy.exe` background download loop caused by Windows Defender timeouts. `Windows` `Node.js` `PowerShell`
 
 ---
 
@@ -104,12 +101,14 @@ System-level hotfixes, localization injectors, network bridges, and patches solv
 Engineering utilities built around the official Antigravity Agent Client Protocol (`agy acp`), native plugin specifications (`plugin.json`), and companion Google AI (Flow) media API gateways.
 
 - [ACP-Ant](https://github.com/czg86389-hub/ACP-Ant) - OpenAI and Anthropic compatible API server bridging Google's official Antigravity CLI over ACP with per-account proxy and tool-calling support. `Python` `ACP` `Gateway`
+- [agy-bot](https://github.com/JerryXiong/agy-bot) - Multi-agent Telegram-style IM workbench inside Antigravity powered strictly by official `agy acp --stdio` and native Sidecar, with warm resident sessions, inline tool approvals, macOS app, and Tailscale PWA. `JavaScript` `ACP` `Plugin` `Sidecar` `PWA`
 - [agy-fast](https://github.com/INK-Q/agy-fast) - Zero-dependency, policy-compliant local MCP accelerator plugin for Google Antigravity (CLI, Desktop, and IDE) cutting agent turns, billable token quota, and upload traffic. `TypeScript` `MCP` `Plugin` `Performance`
 - [agy-gyro](https://github.com/topjohnwu/agy-gyro) - High-performance Rust local Antigravity Enterprise Gateway (`genai` wire protocol), transient HTTP 429/5xx retry proxy, and live token usage monitor. `Rust` `Gateway` `Proxy` `Telemetry`
 - [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - Control local Antigravity (agy) terminal and background agy acp sessions from WeCom on macOS over an outbound WebSocket connection, with session resume, attachments, model/mode switching, and tool-approval cards. `Node.js` `ACP` `WeCom` `Remote Control` `Hook Plugin`
-- [antigravity-acp](https://github.com/shubzkothekar/antigravity-acp) - Bun-powered Agent Client Protocol server for Google Antigravity's `agy` CLI featuring live streaming and session history replay. `TypeScript` `Bun` `ACP`
+- [Antigravity-agy-cmd](https://github.com/zou172866/Antigravity-agy-cmd) - Native Antigravity Desktop and IDE workflow plugin adding task-based multi-agent routing, automatic Boost dispatch, read-only stuck recovery, anti-bypass plan guards, Stop-hook test retries, and a sidecar panel. `JavaScript` `Plugin` `Hooks` `Sidecar` `Workflow`
 - [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) - Native Google Antigravity plugin combining automatic KV prompt-cache warm-up, SQLite FTS5 context compression, live context metering, and crashed session recovery. `JavaScript` `Plugin` `MCP` `Cache` `Context`
 - [antigravity-mcp-doctor](https://github.com/devloper961-maker/antigravity-mcp-doctor) - Zero-dependency CLI that finds every Antigravity MCP config, validates it, live-probes servers with a real initialize/tools/list handshake, and migrates Cursor, Claude and VS Code configs into mcp_config.json. `Node.js` `CLI` `MCP` `Diagnostics` `Config`
+- [antigravity-plugin-context-mode](https://github.com/Domush/antigravity-plugin-context-mode) - Zero-dependency local-first context compression plugin for Google Antigravity that intercepts verbose terminal output, build logs, and large files to cut prompt token bloat by over 90%. `JavaScript` `Plugin` `Context` `Hooks` `Performance`
 - [antigravity-skill-porter](https://github.com/Pranav-Nexus/antigravity-skill-porter) - CLI tool specifically adapting, wrapping, and validating external skills into native Antigravity plugins with `plugin.json` and tool name mapping. `CLI` `Converter` `Plugin`
 - [astrbot_plugin_antigravity_acp](https://github.com/sl251/astrbot_plugin_antigravity_acp) - AstrBot native model provider plugin bridging the official agy acp stdio protocol with thinking levels, MCP tool calls, vision input, and a WebUI diagnostics panel. `Python` `ACP` `Provider` `AstrBot` `Web`
 - [Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard) - Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned /handoff relay preventing 300k+ TTFT cliffs and 30m+ KV-cache drops, with crash-safe ConversationService reconciliation and a local log benchmark. `Python` `Hooks` `Plugin` `Context` `Benchmark`

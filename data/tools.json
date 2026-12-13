@@ -209,6 +209,32 @@
       "added_at": "2026-12-01"
     },
     {
+      "id": "agy-family",
+      "name": "agy-family",
+      "repo": "xy-tuoren/agy-family",
+      "url": "https://github.com/xy-tuoren/agy-family",
+      "category": "ide-extensions-cockpits",
+      "description_en": "Transparent Google AI Pro/Ultra (Antigravity) family-group usage board tracking separate Gemini and Claude 5h/weekly quota pools with 0-token overage guards, numeric-only telemetry, and Cloudflare or Docker hosting.",
+      "description_zh": "Google AI Pro/Ultra（Antigravity）家庭组透明用量看板，支持 Gemini 与 Claude 双池 5h/周限额独立核算及超额 0-Token 拦截提醒，仅上报纯数值零隐私泄露，支持 Cloudflare 与 Docker 部署。",
+      "exclusivity_reason_en": "Aggregates Antigravity Desktop 2.0, IDE, agy CLI, and ACP quota usage specifically for Google AI Pro/Ultra shared family-group pools.",
+      "exclusivity_reason_zh": "专门聚合统计 Antigravity Desktop 2.0、IDE、agy CLI 与独立 ACP 在 Google AI Pro/Ultra 家庭组中的双池共享额度消耗。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Web"
+      ],
+      "tags": [
+        "JavaScript",
+        "Quota",
+        "Telemetry",
+        "Cloudflare",
+        "Docker"
+      ],
+      "install_hint": "npm i -g agy-family (or deploy via Cloudflare Workers / Docker Compose)",
+      "added_at": "2026-12-14"
+    },
+    {
       "id": "agy-hud",
       "name": "agy-hud",
       "repo": "franksde/agy-hud",
@@ -284,37 +310,13 @@
       "added_at": "2026-12-01"
     },
     {
-      "id": "agy-meme",
-      "name": "agy-meme",
-      "repo": "jiangnanquan/agy-meme",
-      "url": "https://github.com/jiangnanquan/agy-meme",
-      "category": "ide-extensions-cockpits",
-      "description_en": "Bidirectional Neko reaction stickers, Cmd/Ctrl+Shift+M inline composer picker, and Desktop-isolated zero-dependency MCP plugin (48 universal RGBA die-cut WebP stickers) for Google Antigravity Desktop.",
-      "description_zh": "专为 Google Antigravity 桌面端打造的双向猫娘表情贴纸渲染、Cmd/Ctrl+Shift+M 输入框选图面板与终端静默隔离原生 MCP 插件（内置 48 张全球通用无字透明模切贴纸）。",
-      "exclusivity_reason_en": "Built exclusively on Antigravity's native plugin.json specification and Antigravity Desktop 2.0+ Electron app.asar IPC/preload overlay with automatic agy CLI process-tree isolation.",
-      "exclusivity_reason_zh": "深度基于 Antigravity 原生 plugin.json 插件规范与桌面端 app.asar 双向气泡渲染构建，具备 agy CLI 进程树自动识别静默隔离机制。",
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "tags": [
-        "Desktop",
-        "Plugin",
-        "MCP",
-        "Node.js"
-      ],
-      "install_hint": "git clone https://github.com/jiangnanquan/agy-meme && cd agy-meme && ./install.sh",
-      "added_at": "2026-11-21"
-    },
-    {
       "id": "agy-powerline",
       "name": "agy-powerline",
       "repo": "wassim-azi/agy-powerline",
       "url": "https://github.com/wassim-azi/agy-powerline",
       "category": "ide-extensions-cockpits",
-      "description_en": "Zero-dependency Powerline statusline plugin for Antigravity CLI (`agy`) featuring Gemini and Claude quota pacing, context meters, Git widgets, and 22 terminal themes.",
-      "description_zh": "零依赖的 Antigravity CLI（`agy`）Powerline 终端状态栏插件，支持 Gemini/Claude 配额消耗速率预警、上下文仪表、Git 组件与 22 套主题。",
+      "description_en": "Zero-dependency Powerline statusline plugin for Antigravity CLI (`agy`) with Gemini/Claude quota pacing, context meters, Git widgets, 22 themes, and configurator at [agy-powerline.com](https://agy-powerline.com/).",
+      "description_zh": "零依赖的 Antigravity CLI（`agy`）Powerline 终端状态栏插件，支持 Gemini/Claude 配额消耗速率预警、上下文仪表、Git 组件与 22 套主题，官网 [agy-powerline.com](https://agy-powerline.com/) 提供文档与在线配置器。",
       "exclusivity_reason_en": "Designed specifically for Google Antigravity CLI's statusline protocol and Hydrogen/Neon/Argon/Carbon/Flash quota tiers.",
       "exclusivity_reason_zh": "针对 Google Antigravity CLI 状态栏协议及专属模型档位（Hydrogen/Neon/Argon/Carbon/Flash）配额节奏定制。",
       "platforms": [
@@ -338,8 +340,8 @@
       "repo": "WhiteBr1ck/agy-powertools",
       "url": "https://github.com/WhiteBr1ck/agy-powertools",
       "category": "ide-extensions-cockpits",
-      "description_en": "Native workbench enhancement plugin for Antigravity 2.0 adding compact layout typography, phase summaries, context and cache telemetry, session branching, and zh-CN UI.",
-      "description_zh": "Antigravity 2.0 原生工作台增强插件，集成紧凑排版与阶段汇报、上下文与缓存监控、会话分支、本地用量面板及中文界面。",
+      "description_en": "Native workbench enhancement plugin for Antigravity 2.0 with 13 UI locales, compact layout, context/cache/quota telemetry, multi-account switching, no-TUN proxy, SSH/WSL2 support, Office preview, and external Codex/Claude subagents.",
+      "description_zh": "Antigravity 2.0 原生工作台增强插件，集成 13 语界面汉化、紧凑排版、上下文/缓存与双环额度监控、多账号切换、免 TUN 代理、SSH/WSL2 远端、离线 Office 预览及外部 Codex/Claude 子智能体。",
       "exclusivity_reason_en": "Built directly on Antigravity 2.0's native plugin.json, hooks.json, and auxiliary sidecar architecture.",
       "exclusivity_reason_zh": "基于 Antigravity 2.0 原生 plugin.json、生命周期钩子与侧边栏 Sidecar 架构研发。",
       "platforms": [
@@ -352,7 +354,7 @@
         "Plugin",
         "UX",
         "Telemetry",
-        "JavaScript"
+        "Localization"
       ],
       "install_hint": "Run install.ps1 (Windows) or install.sh (macOS/Linux) per repository README",
       "added_at": "2026-11-26",
@@ -432,6 +434,32 @@
       ],
       "install_hint": "cargo install --path . (or download prebuilt binary from GitHub Releases)",
       "added_at": "2026-12-01"
+    },
+    {
+      "id": "antigrative-dashboard",
+      "name": "antigrative-dashboard",
+      "repo": "ATtacK030130/antigrative-dashboard",
+      "url": "https://github.com/ATtacK030130/antigrative-dashboard",
+      "category": "ide-extensions-cockpits",
+      "description_en": "Compact inline HUD beside the Antigravity model selector showing token throughput, prompt cache hit rate, context occupancy, and hoverable 5-hour/weekly quotas across Desktop, IDE, and CLI.",
+      "description_zh": "嵌入 Antigravity 模型选择栏旁的极简 HUD 仪表条，实时显示吞吐速率、缓存命中率与上下文占用，悬停可查看 5 小时与周配额预测，支持桌面端、IDE 与 CLI。",
+      "exclusivity_reason_en": "Ships a standard Antigravity sidecar attaching via loopback renderer CDP, a dedicated Antigravity IDE VSIX, and an agy CLI statusLine adapter.",
+      "exclusivity_reason_zh": "提供 Antigravity 原生侧边插件、独立 IDE VSIX 扩展以及 agy CLI statusLine 适配器，专为 Antigravity 模型栏与配额体系定制。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Antigravity IDE"
+      ],
+      "tags": [
+        "Desktop",
+        "HUD",
+        "Context",
+        "Quota",
+        "Plugin"
+      ],
+      "install_hint": "git clone https://github.com/ATtacK030130/antigrative-dashboard.git && python manage.py install",
+      "added_at": "2026-12-14"
     },
     {
       "id": "antigravity-context-intelligence",
@@ -604,31 +632,6 @@
       "added_at": "2026-11-18"
     },
     {
-      "id": "gravity-hud",
-      "name": "gravity-hud",
-      "repo": "sb1733831438-maker/gravity-hud",
-      "url": "https://github.com/sb1733831438-maker/gravity-hud",
-      "category": "ide-extensions-cockpits",
-      "description_en": "Unofficial Node.js status line for Antigravity CLI (agy) showing model, git, context and quota bars, plus optional live tools, subagents, and todos from the session transcript.",
-      "description_zh": "非官方的 Antigravity CLI（agy）状态栏，显示模型、Git、上下文与配额进度条，可选读取会话记录中的实时工具、子代理与待办。",
-      "exclusivity_reason_en": "Built solely as a custom statusLine command for Google Antigravity CLI (agy); it reads agy's status-line JSON and session transcript, and is not a multi-agent tool.",
-      "exclusivity_reason_zh": "专门作为 Google Antigravity CLI（agy）的自定义 statusLine 命令编写，只读取 agy 的状态栏 JSON 与会话记录，并非跨平台通用插件。",
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "tags": [
-        "JavaScript",
-        "CLI",
-        "Statusline",
-        "Quota",
-        "HUD"
-      ],
-      "install_hint": "npx github:sb1733831438-maker/gravity-hud install",
-      "added_at": "2026-12-04"
-    },
-    {
       "id": "obsidian-prism",
       "name": "obsidian-prism",
       "repo": "RMvdesi/obsidian-prism",
@@ -654,30 +657,6 @@
       "featured": true
     },
     {
-      "id": "paragravity",
-      "name": "paragravity",
-      "repo": "edison-land/paragravity",
-      "url": "https://github.com/edison-land/paragravity",
-      "category": "ide-extensions-cockpits",
-      "description_en": "Non-invasive parallel multi-account and isolated sandbox instance manager for Google Antigravity with CLI controls and local dashboard.",
-      "description_zh": "无侵入式 Google Antigravity 多账号并行与独立沙箱多开管理器，支持同时运行多个隔离实例。",
-      "exclusivity_reason_en": "Isolates Google Antigravity profile directories and runtime sandboxes specifically for concurrent multi-account sessions.",
-      "exclusivity_reason_zh": "针对 Google Antigravity 本地配置目录与运行环境实现无侵入多实例沙箱隔离。",
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "tags": [
-        "Python",
-        "CLI",
-        "Multi-Account",
-        "Sandbox"
-      ],
-      "install_hint": "Install via Homebrew or run install.sh per repository README",
-      "added_at": "2026-11-26"
-    },
-    {
       "id": "vscode-antigravity-cockpit",
       "name": "vscode-antigravity-cockpit",
       "repo": "jlcodes99/vscode-antigravity-cockpit",
@@ -699,29 +678,6 @@
       "install_hint": "Install from VS Code Marketplace / Open VSX or GitHub Releases",
       "added_at": "2026-11-17",
       "featured": true
-    },
-    {
-      "id": "agy-desktop-exo",
-      "name": "agy-desktop-exo",
-      "repo": "jiangnanquan/agy-desktop-exo",
-      "url": "https://github.com/jiangnanquan/agy-desktop-exo",
-      "category": "platform-fixes-runtime-patches",
-      "description_en": "UX enhancements (compact wide-layout toggle, inline Office/EPUB sidebar preview) and Simplified Chinese localization for Google Antigravity Desktop.",
-      "description_zh": "面向 Google Antigravity 桌面端的体验增强（紧凑加宽布局开关、Office/EPUB 侧边栏速览）与简体中文汉化引擎。",
-      "exclusivity_reason_en": "Built exclusively for Antigravity Desktop 2.0+ Electron app.asar patching with strict content isolation and inside-out macOS codesigning.",
-      "exclusivity_reason_zh": "专为 Antigravity 2.0+ 桌面端 app.asar 定向注入与 macOS 由内而外重签名打造。",
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "tags": [
-        "Desktop",
-        "Localization",
-        "UX",
-        "Node.js"
-      ],
-      "added_at": "2026-11-20"
     },
     {
       "id": "antigravity-chinese",
@@ -798,6 +754,34 @@
       "featured": true
     },
     {
+      "id": "antigravity-langpack",
+      "name": "antigravity-langpack",
+      "repo": "CHANPAJN/antigravity-langpack",
+      "url": "https://github.com/CHANPAJN/antigravity-langpack",
+      "category": "platform-fixes-runtime-patches",
+      "description_en": "Zero-ASAR-patch native UI localization pack (15 offline locales, 3,300+ entries) for Google Antigravity Desktop, IDE, and VS Code extension that survives Stable and Insiders auto-updates automatically.",
+      "description_zh": "零 app.asar 修改的 Google Antigravity 原生多语言界面包（15 种离线语言、3,300+ 词条），一次安装即可在桌面端、IDE 与 VS Code 扩展每次自动更新后持久生效。",
+      "exclusivity_reason_en": "Attaches over local CDP without altering app.asar to live-translate Google Antigravity Desktop, IDE, Settings, Marketplace, and Swarm panels across updates.",
+      "exclusivity_reason_zh": "通过本机 CDP 无侵入挂载实时翻译 Antigravity 桌面端、IDE、设置页、插件市场与 Swarm 面板，不修改 app.asar 且兼容客户端升级。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Antigravity IDE",
+        "VS Code"
+      ],
+      "tags": [
+        "Localization",
+        "Desktop",
+        "CDP",
+        "VS Code",
+        "JavaScript"
+      ],
+      "install_hint": "Run install.ps1 (Windows) or install.sh (macOS/Linux) per repository README",
+      "added_at": "2026-12-14",
+      "featured": true
+    },
+    {
       "id": "antigravity-proxy",
       "name": "antigravity-proxy",
       "repo": "yuaotian/antigravity-proxy",
@@ -844,30 +828,6 @@
       ],
       "install_hint": "npx antigravity-rtl",
       "added_at": "2026-11-26"
-    },
-    {
-      "id": "antigravity-zh-cn",
-      "name": "Antigravity-zh-CN",
-      "repo": "MIMICTE/Antigravity-zh-CN",
-      "url": "https://github.com/MIMICTE/Antigravity-zh-CN",
-      "category": "platform-fixes-runtime-patches",
-      "description_en": "Zero-dependency Python localization patcher for Antigravity Desktop on Windows and macOS using a native ASAR parser and MutationObserver DOM injection with clean rollback.",
-      "description_zh": "零外部依赖的 Python 开源汉化补丁，通过原生 ASAR 解析器与 MutationObserver 动态 DOM 拦截为 Windows 和 macOS 版 Antigravity 桌面端提供中文界面及完整还原。",
-      "exclusivity_reason_en": "Unpacks Antigravity Desktop app.asar via a custom Python ASAR parser and injects MutationObserver DOM and menu translations into preload.js and menu.js.",
-      "exclusivity_reason_zh": "使用纯 Python 原生 ASAR 解析器解包 Antigravity 桌面端 app.asar，并向 preload.js 与 menu.js 注入 DOM 及菜单汉化逻辑。",
-      "platforms": [
-        "Windows",
-        "macOS"
-      ],
-      "tags": [
-        "Desktop",
-        "Localization",
-        "Python",
-        "Patch"
-      ],
-      "install_hint": "git clone https://github.com/MIMICTE/Antigravity-zh-CN.git && cd Antigravity-zh-CN && python Antigravity-Patcher.py",
-      "added_at": "2026-12-01",
-      "featured": true
     },
     {
       "id": "antigravity2-cn",
@@ -921,28 +881,6 @@
       "featured": true
     },
     {
-      "id": "vscode-antigravity-backend-fix",
-      "name": "vscode-antigravity-backend-fix",
-      "repo": "HeshamNoaman/vscode-antigravity-backend-fix",
-      "url": "https://github.com/HeshamNoaman/vscode-antigravity-backend-fix",
-      "category": "platform-fixes-runtime-patches",
-      "description_en": "Hotfix for the official VS Code Antigravity extension resolving the repeated ~202 MB `agy.exe` background download loop caused by Windows Defender timeouts.",
-      "description_zh": "官方 VS Code 插件热修补工具，彻底解决 Windows Defender 超时引发的每次启动重复下载 ~202MB `agy.exe` 的网络拥堵与进程锁死问题。",
-      "exclusivity_reason_en": "Patches the official VS Code Antigravity extension's `agy.exe` binary extraction and startup verification timeout.",
-      "exclusivity_reason_zh": "专治官方 VS Code Antigravity 扩展因 Defender 扫描超时导致的 `agy.exe` 无限重复下载故障。",
-      "platforms": [
-        "Windows",
-        "VS Code"
-      ],
-      "tags": [
-        "Windows",
-        "Node.js",
-        "PowerShell"
-      ],
-      "install_hint": "Follow automated patch script in repository README",
-      "added_at": "2026-11-17"
-    },
-    {
       "id": "acp-ant",
       "name": "ACP-Ant",
       "repo": "czg86389-hub/ACP-Ant",
@@ -962,6 +900,33 @@
       ],
       "install_hint": "Clone repo and install Python dependencies per README",
       "added_at": "2026-11-18"
+    },
+    {
+      "id": "agy-bot",
+      "name": "agy-bot",
+      "repo": "JerryXiong/agy-bot",
+      "url": "https://github.com/JerryXiong/agy-bot",
+      "category": "dedicated-gateways-migration",
+      "description_en": "Multi-agent Telegram-style IM workbench inside Antigravity powered strictly by official `agy acp --stdio` and native Sidecar, with warm resident sessions, inline tool approvals, macOS app, and Tailscale PWA.",
+      "description_zh": "严格基于官方 `agy acp --stdio` 与原生 Sidecar 构建的 Antigravity 内置多智能体 Telegram 风格 IM 工作台，支持常驻热会话、内联工具审批、独立 macOS 应用及 Tailscale 移动端 PWA。",
+      "exclusivity_reason_en": "Operates exclusively over unmodified official Google Antigravity `agy acp --stdio` and plugin.json Sidecar interfaces with zero OAuth extraction.",
+      "exclusivity_reason_zh": "严格通过未修改的 Google Antigravity 官方 `agy acp --stdio` 与 plugin.json Sidecar 接口驱动，零 OAuth 凭据提取。",
+      "platforms": [
+        "macOS",
+        "Linux",
+        "Windows",
+        "Mobile",
+        "Web"
+      ],
+      "tags": [
+        "JavaScript",
+        "ACP",
+        "Plugin",
+        "Sidecar",
+        "PWA"
+      ],
+      "install_hint": "git clone https://github.com/JerryXiong/agy-bot ~/.gemini/config/plugins/agy-bot",
+      "added_at": "2026-12-14"
     },
     {
       "id": "agy-fast",
@@ -1037,25 +1002,30 @@
       "added_at": "2026-11-24"
     },
     {
-      "id": "antigravity-acp",
-      "name": "antigravity-acp",
-      "repo": "shubzkothekar/antigravity-acp",
-      "url": "https://github.com/shubzkothekar/antigravity-acp",
+      "id": "antigravity-agy-cmd",
+      "name": "Antigravity-agy-cmd",
+      "repo": "zou172866/Antigravity-agy-cmd",
+      "url": "https://github.com/zou172866/Antigravity-agy-cmd",
       "category": "dedicated-gateways-migration",
-      "description_en": "Bun-powered Agent Client Protocol server for Google Antigravity's `agy` CLI featuring live streaming and session history replay.",
-      "description_zh": "基于 Bun 构建的 Google Antigravity `agy` CLI ACP 服务端，支持实时流式输出与会话历史回放。",
-      "exclusivity_reason_en": "Dedicated ACP server bridge written specifically for driving `agy` CLI sessions from ACP editors.",
-      "exclusivity_reason_zh": "专为驱动 `agy` CLI 并提供流式回放的独立 ACP 服务端。",
+      "description_en": "Native Antigravity Desktop and IDE workflow plugin adding task-based multi-agent routing, automatic Boost dispatch, read-only stuck recovery, anti-bypass plan guards, Stop-hook test retries, and a sidecar panel.",
+      "description_zh": "Google Antigravity 桌面端与 IDE 原生工作流插件，提供任务级多智能体自动路由、已批准计划自动派工 Boost、卡壳只读排查、防绕过审批守卫、Stop 钩子测试自动续跑及右侧面板。",
+      "exclusivity_reason_en": "Built exclusively around Google Antigravity plugin.json, Stop lifecycle hooks, slash-command routing, and sidecar://agy-cmd/panel/ UI.",
+      "exclusivity_reason_zh": "完全基于 Google Antigravity 原生 plugin.json、Stop 生命周期钩子、内置指令路由与 sidecar://agy-cmd/panel/ 面板研发。",
       "platforms": [
-        "Cross-Platform"
+        "Windows",
+        "macOS",
+        "Linux",
+        "Antigravity IDE"
       ],
       "tags": [
-        "TypeScript",
-        "Bun",
-        "ACP"
+        "JavaScript",
+        "Plugin",
+        "Hooks",
+        "Sidecar",
+        "Workflow"
       ],
-      "install_hint": "Run with Bun following repository instructions",
-      "added_at": "2026-11-18"
+      "install_hint": "Run install.ps1 (Windows) or install.sh (macOS/Linux) per repository README",
+      "added_at": "2026-12-14"
     },
     {
       "id": "antigravity-agy-dart",
@@ -1107,6 +1077,31 @@
       ],
       "added_at": "2026-12-07",
       "install_hint": "npx github:devloper961-maker/antigravity-mcp-doctor#v0.2.0 find"
+    },
+    {
+      "id": "antigravity-plugin-context-mode",
+      "name": "antigravity-plugin-context-mode",
+      "repo": "Domush/antigravity-plugin-context-mode",
+      "url": "https://github.com/Domush/antigravity-plugin-context-mode",
+      "category": "dedicated-gateways-migration",
+      "description_en": "Zero-dependency local-first context compression plugin for Google Antigravity that intercepts verbose terminal output, build logs, and large files to cut prompt token bloat by over 90%.",
+      "description_zh": "专为 Google Antigravity 打造的零依赖本地上下文压缩插件，自动拦截冗长终端输出、构建日志与大文件灌入历史会话，降低 90% 以上提示词 Token 膨胀。",
+      "exclusivity_reason_en": "Built specifically as a Google Antigravity plugin with native lifecycle hooks targeting Antigravity conversation context windows.",
+      "exclusivity_reason_zh": "专为 Google Antigravity 原生插件与生命周期 Hook 构建，定向优化其对话上下文窗口体积。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "JavaScript",
+        "Plugin",
+        "Context",
+        "Hooks",
+        "Performance"
+      ],
+      "install_hint": "npx antigravity-plugin-context-mode install",
+      "added_at": "2026-12-14"
     },
     {
       "id": "antigravity-skill-porter",
