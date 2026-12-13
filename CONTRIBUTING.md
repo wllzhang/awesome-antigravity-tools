@@ -31,23 +31,23 @@ Every tool lives in its own small file under **`data/tools/<id>.json`**. You nev
 1. Open [`data/tools/`](data/tools/) and click **Add file → Create new file** (or edit an existing `data/tools/<id>.json`).
 2. Name the file **`<id>.json`** (lowercase kebab-case matching the `"id"` field, e.g., `my-agy-tool.json`) and paste:
 
-```json
-{
-  "id": "my-agy-tool",
-  "name": "my-agy-tool",
-  "repo": "owner/my-agy-tool",
-  "url": "https://github.com/owner/my-agy-tool",
-  "category": "ide-extensions-cockpits",
-  "description_en": "Concise objective English description ending with a period.",
-  "description_zh": "简明客观的中文描述，以中文句号结尾。",
-  "exclusivity_reason_en": "Explain why it is built exclusively for Google Antigravity.",
-  "exclusivity_reason_zh": "说明为何该项目 100% 专为 Google Antigravity 打造。",
-  "platforms": ["Windows", "macOS", "Linux"],
-  "tags": ["TypeScript", "CLI", "Plugin"],
-  "install_hint": "npm install -g my-agy-tool",
-  "added_at": "2026-12-14"
-}
-```
+   ```json
+   {
+     "id": "my-agy-tool",
+     "name": "my-agy-tool",
+     "repo": "owner/my-agy-tool",
+     "url": "https://github.com/owner/my-agy-tool",
+     "category": "ide-extensions-cockpits",
+     "description_en": "Concise objective English description ending with a period.",
+     "description_zh": "简明客观的中文描述，以中文句号结尾。",
+     "exclusivity_reason_en": "Explain why it is built exclusively for Google Antigravity.",
+     "exclusivity_reason_zh": "说明为何该项目 100% 专为 Google Antigravity 打造。",
+     "platforms": ["Windows", "macOS", "Linux"],
+     "tags": ["TypeScript", "CLI", "Plugin"],
+     "install_hint": "npm install -g my-agy-tool",
+     "added_at": "2026-12-14"
+   }
+   ```
 
 3. Field rules:
    - `category`: one of `official-cli-sdks`, `ide-extensions-cockpits`, `platform-fixes-runtime-patches`, `dedicated-gateways-migration`.
