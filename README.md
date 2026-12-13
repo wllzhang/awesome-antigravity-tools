@@ -137,6 +137,6 @@ If your tool is featured in this list, add this badge to your README:
 
 ## 🤝 Contributing
 
-Contributions are welcome! To submit or update a tool, edit only [`data/tools.json`](data/tools.json) and open a Pull Request — GitHub Actions automatically sorts entries and regenerates both READMEs, badges, and the web explorer on merge.
+Contributions are welcome! To submit or update a tool, add or edit a single file in [`data/tools/`](data/tools/) (`data/tools/<your-tool-id>.json`) and open a Pull Request — zero merge conflicts across concurrent PRs, and GitHub Actions automatically assembles `data/tools.json`, both READMEs, badges, and the web explorer on merge.
 
 Please read our [Contributing Guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before submitting a pull request or issue.

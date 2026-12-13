@@ -1,0 +1,25 @@
+{
+  "id": "antigravity2-cn",
+  "name": "antigravity2-cn",
+  "repo": "qqxpee/antigravity2-cn",
+  "url": "https://github.com/qqxpee/antigravity2-cn",
+  "category": "platform-fixes-runtime-patches",
+  "description_en": "Zero-dependency Simplified and Traditional Chinese localization injector for Antigravity 2.0 Desktop using syntax-verified atomic ASAR patching and Shadow DOM code isolation.",
+  "description_zh": "专为 Antigravity 2.0 Electron 新架构打造的零依赖简繁中文汉化注入引擎，采用语法校验原子替换与 Shadow DOM 代码区严格隔离，支持一键无损还原。",
+  "exclusivity_reason_en": "Purpose-built ASAR dynamic bundle injector targeting Antigravity 2.0 Desktop main process menus, Swarm sidecars, and settings UI.",
+  "exclusivity_reason_zh": "专门针对 Antigravity 2.0 桌面端 app.asar 主进程弹窗、Swarm 伴生面板与设置页构建动态汉化注入。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Desktop",
+    "Localization",
+    "Node.js",
+    "Patch"
+  ],
+  "install_hint": "Run platform one-click install script (.bat / .command / .sh) per repository README",
+  "added_at": "2026-11-26",
+  "featured": true
+}

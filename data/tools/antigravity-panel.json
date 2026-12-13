@@ -1,0 +1,22 @@
+{
+  "id": "antigravity-panel",
+  "name": "antigravity-panel",
+  "repo": "n2ns/antigravity-panel",
+  "url": "https://github.com/n2ns/antigravity-panel",
+  "category": "ide-extensions-cockpits",
+  "description_en": "Quota monitor and cache manager for Google Antigravity IDE tracking Gemini, Claude, and GPT limits with usage trend analytics.",
+  "description_zh": "专为 Google Antigravity IDE 打造的配额监控与缓存管理面板，支持多模型额度、周限额与趋势统计。",
+  "exclusivity_reason_en": "Reads Google Antigravity IDE local quota telemetry and cache directories directly.",
+  "exclusivity_reason_zh": "直接对接 Google Antigravity IDE 本地配额数据与缓存目录。",
+  "platforms": [
+    "VS Code",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "VS Code",
+    "TypeScript",
+    "Quota"
+  ],
+  "added_at": "2026-11-18",
+  "install_hint": "Install VSIX from GitHub Releases or VS Code Marketplace"
+}

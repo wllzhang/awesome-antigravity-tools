@@ -6,32 +6,32 @@ Curated, schema-validated index, daily health audit engine, and interactive stat
 
 - **Strict Exclusivity Gate**: Only include open-source software built specifically for Google Antigravity (`agy`, `agy acp`, Antigravity Desktop 2.0, Antigravity IDE, `plugin.json`, or companion Google Flow APIs). Reject generic cross-agent tools, region/sanctions bypassers, OAuth/ToS-risk free-tier proxies, and bare `SKILL.md` prompt packs; record permanent exclusions in `data/exclusions.json`.
 - **Zero External Dependencies**: All Python tooling under `scripts/` uses the Python >=3.10 standard library only, and `docs/` uses zero-framework vanilla HTML/CSS/ES modules (`tests/test_web.mjs` runs via `node:test`).
-- **Single-File Source of Truth**: Edit `data/tools.json` (governed by `data/catalog.schema.json`) and `data/exclusions.json`. Never hand-edit derived files (`README.md`, `README.zh-CN.md`, `COMPARISON.md`, `data/badges/*`, `data/exports/*`, `docs/catalog-bundle.json`, `docs/feed.xml`, `docs/sitemap.xml`, `docs/robots.txt`, `docs/llms.txt`, `docs/logo.svg`, `.github/ISSUE_TEMPLATE/submit_tool.yml` category dropdown).
-- **One-File PR Workflow**: External PRs only need to edit `data/tools.json` (no local script run needed). PR CI (`lint-and-links.yml`) runs an ephemeral `aat_cli.py sync` preview before tests and Markdown lint; on merge to `main`, `pages.yml` automatically sorts `data/tools.json`, commits regenerated artifacts (`[skip ci]`), and deploys GitHub Pages.
+- **One-Tool-One-File Source of Truth**: Canonical human-edited catalog sources live in `data/categories.json`, `data/tools/<id>.json` (one JSON file per tool; filename stem must match `id`), and `data/exclusions.json`. Never hand-edit assembled or derived files (`data/tools.json`, `README.md`, `README.zh-CN.md`, `COMPARISON.md`, `data/badges/*`, `data/exports/*`, `docs/catalog-bundle.json`, `docs/feed.xml`, `docs/sitemap.xml`, `docs/robots.txt`, `docs/llms.txt`, `docs/logo.svg`, `.github/ISSUE_TEMPLATE/submit_tool.yml` category dropdown).
+- **Zero-Conflict Concurrent PR Workflow**: External PRs add or edit a single `data/tools/<id>.json` file (no local script run needed and zero conflicts across concurrent PRs). PR CI (`lint-and-links.yml`) validates `data/tools/*.json` + `data/exclusions.json` and runs an ephemeral `aat_cli.py sync` preview before tests and Markdown lint; on merge to `main`, `pages.yml` automatically assembles `data/tools.json`, commits regenerated artifacts (`[skip ci]`), and deploys GitHub Pages.
 
 ## Architecture Map
 
-- `data/` — Canonical catalog (`tools.json`, `catalog.schema.json`), rejected repository ledger (`exclusions.json`), live telemetry (`health_snapshot.json`, `health_history.json`), Shields.io JSON badges (`badges/`), and exports (`exports/tools.csv`, `exports/catalog.jsonld`).
+- `data/` — Canonical per-tool sources (`categories.json`, `tools/<id>.json`), schema (`catalog.schema.json`), rejected repository ledger (`exclusions.json`), assembled catalog (`tools.json`), live telemetry (`health_snapshot.json`, `health_history.json`), Shields.io JSON badges (`badges/`), and exports (`exports/tools.csv`, `exports/catalog.jsonld`).
 - `scripts/` — Zero-dependency tooling:
   - `aat_cli.py`: Maintainer CLI (`list`, `search`, `recommend`, `compare`, `doctor`, `info`, `stats`, `add`, `remove`, `sync`, `verify`).
-  - `validate_catalog.py`: Schema, exclusions zero-overlap, formatting, alphabetical order, and sync linter (`--fix-order`, `--check-sync`, `--strict-warnings`).
+  - `validate_catalog.py`: Per-tool directory assembler, schema & filename-id validator, exclusions zero-overlap linter, and sync checker (`--fix-order`, `--check-sync`, `--strict-warnings`).
   - `health-check.py`: GitHub REST API health scorer (0–100), 90-day history tracker, and bilingual audit report generator (`health_report.md`, `health_report.zh-CN.md`).
   - `discover_candidates.py`: On-demand local GitHub radar scoring emerging Antigravity-exclusive repositories while filtering `data/exclusions.json` and policy risks.
   - `generate_docs.py`, `generate_badges.py`, `export_catalog.py`, `build_site.py`, `parse_submission.py`: Deterministic artifact generators and submission parser.
 - `docs/` — GitHub Pages static web explorer (`index.html`, `app.js`, `catalog-logic.js`, `insights.js`, `styles.css`) plus generated bundles (`catalog-bundle.json`, `llms.txt`, `feed.xml`, `sitemap.xml`, `robots.txt`, `logo.svg`).
 - `.github/workflows/` — 3 focused CI workflows:
-  - `lint-and-links.yml`: PR/push catalog validation, ephemeral sync preview, unit/web tests, Markdown lint, and link check.
-  - `pages.yml`: On `main` push, auto-syncs derived artifacts (committing `[skip ci]` if changed) and deploys `docs/` to GitHub Pages.
+  - `lint-and-links.yml`: PR/push per-tool catalog validation, ephemeral sync preview, unit/web tests, Markdown lint, and link check.
+  - `pages.yml`: On `main` push, assembles `data/tools.json`, auto-syncs derived artifacts (committing `[skip ci]` if changed), and deploys `docs/` to GitHub Pages.
   - `health-check.yml`: Daily 02:00 UTC health/star/dead-link audit, artifact refresh, and GitHub Pages deploy.
 - `tests/` — Offline Python (`test_tooling.py`, `test_site_artifacts.py`) and Node.js (`test_web.mjs`) test suites.
 
 ## Canonical Commands
 
 ```bash
-# Sync all derived docs, badges, exports, and docs/ artifacts locally (optional for PRs; auto-run on merge)
+# Assemble data/tools.json from data/tools/*.json and sync all derived artifacts locally (auto-run on merge)
 python scripts/aat_cli.py sync
 
-# Strict schema + exclusions zero-overlap + byte-level artifact sync verification
+# Strict schema + exclusions zero-overlap + assembled catalog & artifact sync verification
 python scripts/aat_cli.py verify --check-sync --strict-warnings
 
 # Refresh live GitHub telemetry snapshot + 90-day history
@@ -46,5 +46,5 @@ node --test tests/test_web.mjs
 ## Key CI & Contract Invariants
 
 - **DOM & i18n Parity (`tests/test_site_artifacts.py`)**: Every `document.getElementById("...")` in `docs/app.js` must exist in `docs/index.html`, and every `data-i18n="..."` attribute in `docs/index.html` must exist in both `I18N.en` and `I18N.zh` inside `docs/app.js`. All frontend DOM updates must remain free of `innerHTML` / `outerHTML` / `insertAdjacentHTML`.
-- **Catalog & Exclusions Integrity (`scripts/validate_catalog.py`)**: `description_en` must be 15–240 chars starting uppercase and ending with `.` (no promotional hyperbole or bare URLs); `description_zh` must be 8–160 chars ending with `。`; `tools` are canonically sorted by category and lowercase `name` on sync; `data/exclusions.json` must maintain zero overlap with `data/tools.json`.
-- **Workflow Contracts (`.github/workflows/`)**: Any new generated artifact emitted by `build_site.py`, `generate_docs.py`, `generate_badges.py`, or `export_catalog.py` must be staged in both `pages.yml` and `health-check.yml`.
+- **Per-Tool Catalog & Exclusions Integrity (`scripts/validate_catalog.py`)**: Every `data/tools/<id>.json` filename stem must match its `id`; `description_en` must be 15–240 chars starting uppercase and ending with `.` (no promotional hyperbole or bare URLs); `description_zh` must be 8–160 chars ending with `。`; `data/exclusions.json` must maintain zero overlap with active tools.
+- **Workflow Contracts (`.github/workflows/`)**: Any new generated artifact emitted by `build_site.py`, `generate_docs.py`, `generate_badges.py`, or `export_catalog.py` must be staged in both `pages.yml` and `health-check.yml`, and `pages.yml` must also stage `data/tools.json`.

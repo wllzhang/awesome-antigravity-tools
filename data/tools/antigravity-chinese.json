@@ -1,0 +1,26 @@
+{
+  "id": "antigravity-chinese",
+  "name": "antigravity-chinese",
+  "repo": "yiheng8023/antigravity-chinese",
+  "url": "https://github.com/yiheng8023/antigravity-chinese",
+  "category": "platform-fixes-runtime-patches",
+  "description_en": "Node.js Chinese localization and lifecycle suite for Antigravity Desktop 2.0 and the VS Code extension, featuring ASAR/menu patching, Swarm UI translation, backup/restore, and drift audits.",
+  "description_zh": "基于 Node.js 的 Antigravity 桌面端与 VS Code 扩展中文本地化套件，提供 ASAR 与菜单补丁、Swarm 界面翻译、备份还原及词库漂移审计工具。",
+  "exclusivity_reason_en": "Patches Antigravity Desktop app.asar, Swarm frames (core/swarm-frame-patch.js), CDP runtime, and the official Antigravity VS Code extension with reversible backups.",
+  "exclusivity_reason_zh": "针对 Antigravity Desktop 的 app.asar、Swarm 视图 (core/swarm-frame-patch.js)、CDP 运行时及官方 VS Code 扩展提供可逆汉化补丁。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "VS Code"
+  ],
+  "tags": [
+    "Desktop",
+    "Localization",
+    "Node.js",
+    "Patch",
+    "VS Code"
+  ],
+  "install_hint": "git clone https://github.com/yiheng8023/antigravity-chinese.git && cd antigravity-chinese && npm install && node cli.js install",
+  "added_at": "2026-12-01"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "agy-market",
+  "name": "agy-market",
+  "repo": "azwosile/agy-market",
+  "url": "https://github.com/azwosile/agy-market",
+  "category": "ide-extensions-cockpits",
+  "description_en": "Community plugin marketplace Sidebar panel and lock-safe installer for Google Antigravity with SHA-256 verification, GitHub URL preflight, and batch updates.",
+  "description_zh": "面向 Google Antigravity 的社区插件市场侧边栏与锁安全安装器，支持 SHA-256 校验、GitHub 链接预检安装与批量更新。",
+  "exclusivity_reason_en": "Implements Antigravity plugin.json and sidecar://agy-market/market_pane/ Sidebar UI, supporting .antigravity-plugin layouts and vault-parking toggles.",
+  "exclusivity_reason_zh": "原生实现 Antigravity plugin.json 与 sidecar://agy-market/market_pane/ 侧边栏界面，支持插件清单解析与启停管理。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Desktop",
+    "Plugin",
+    "Marketplace",
+    "Sidecar",
+    "CLI"
+  ],
+  "install_hint": "npx --yes github:azwosile/agy-market",
+  "added_at": "2026-12-01"
+}

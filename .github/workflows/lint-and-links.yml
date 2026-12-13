@@ -63,8 +63,8 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Render Preview READMEs for Link Check
-        run: python scripts/generate_docs.py
+      - name: Assemble Catalog & Render Preview READMEs for Link Check
+        run: python scripts/aat_cli.py sync
 
       - name: Link Checker with Lychee
         uses: lycheeverse/lychee-action@v1

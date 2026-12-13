@@ -1,0 +1,23 @@
+{
+  "id": "antigravity-proxy",
+  "name": "antigravity-proxy",
+  "repo": "yuaotian/antigravity-proxy",
+  "url": "https://github.com/yuaotian/antigravity-proxy",
+  "category": "platform-fixes-runtime-patches",
+  "description_en": "Transparent Windows DLL-injection proxy utility that routes Antigravity process traffic through SOCKS5/HTTP proxies without requiring TUN mode.",
+  "description_zh": "专为 Antigravity 打造的 Windows 免 TUN 强制代理工具，基于 DLL 注入实现进程级 SOCKS5/HTTP 流量转发。",
+  "exclusivity_reason_en": "Targets Antigravity's Windows child processes (including language server binaries) that ignore system proxy settings.",
+  "exclusivity_reason_zh": "针对 Antigravity Windows 底层子进程忽略系统代理的痛点进行定向进程劫持。",
+  "platforms": [
+    "Windows",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "Windows",
+    "C++",
+    "Proxy"
+  ],
+  "install_hint": "Download release package and launch Antigravity through antigravity-proxy",
+  "added_at": "2026-11-18",
+  "featured": true
+}

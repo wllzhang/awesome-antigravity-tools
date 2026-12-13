@@ -567,6 +567,9 @@ def _save_validated_catalog(
     snapshot_path: Path,
     sync_docs: bool,
     success_message: str,
+    *,
+    added_entry: dict[str, Any] | None = None,
+    removed_id: str | None = None,
 ) -> int:
     validate_catalog = _import_sibling("validate_catalog")
 
@@ -579,6 +582,24 @@ def _save_validated_catalog(
     for w in warnings:
         print(f"[WARN] {w}")
 
+    use_per_tool = (
+        catalog_path.resolve() == DEFAULT_CATALOG.resolve()
+        and validate_catalog.has_per_tool_sources()
+    )
+    if use_per_tool:
+        tools_dir = validate_catalog.DEFAULT_TOOLS_DIR
+        if added_entry is not None:
+            tool_file = tools_dir / f"{added_entry['id']}.json"
+            tool_file.write_text(
+                json.dumps(added_entry, indent=2, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+                newline="\n",
+            )
+        if removed_id is not None:
+            tool_file = tools_dir / f"{removed_id}.json"
+            if tool_file.exists():
+                tool_file.unlink()
+
     catalog_path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
     print(success_message)
 
@@ -587,8 +608,17 @@ def _save_validated_catalog(
     return 0
 
 
+def _load_mutable_catalog(catalog_path: Path) -> dict[str, Any]:
+    validate_catalog = _import_sibling("validate_catalog")
+    if catalog_path.resolve() == DEFAULT_CATALOG.resolve() and validate_catalog.has_per_tool_sources():
+        assembled, errors = validate_catalog.assemble_catalog_from_dir()
+        if assembled is not None and not errors:
+            return assembled
+    return json.loads(catalog_path.read_text(encoding="utf-8"))
+
+
 def cmd_add(args: argparse.Namespace) -> int:
-    catalog = json.loads(args.catalog.read_text(encoding="utf-8"))
+    catalog = _load_mutable_catalog(args.catalog)
     repo = args.repo.strip().removeprefix("https://github.com/").strip("/").removesuffix(".git")
     if "/" not in repo:
         print(f"[ERROR] Invalid repo slug: {repo}", file=sys.stderr)
@@ -630,12 +660,17 @@ def cmd_add(args: argparse.Namespace) -> int:
 
     catalog["tools"].append(entry)
     return _save_validated_catalog(
-        catalog, args.catalog, args.snapshot, args.sync_docs, f"[+] Added '{name}' ({repo}) to {args.catalog}"
+        catalog,
+        args.catalog,
+        args.snapshot,
+        args.sync_docs,
+        f"[+] Added '{name}' ({repo}) to {args.catalog}",
+        added_entry=entry,
     )
 
 
 def cmd_remove(args: argparse.Namespace) -> int:
-    catalog = json.loads(args.catalog.read_text(encoding="utf-8"))
+    catalog = _load_mutable_catalog(args.catalog)
     target = args.tool.strip().lower()
     tools = catalog.get("tools", [])
     idx_to_remove = next(
@@ -658,6 +693,7 @@ def cmd_remove(args: argparse.Namespace) -> int:
         args.snapshot,
         args.sync_docs,
         f"[+] Removed '{removed['name']}' ({removed['repo']}) from {args.catalog}",
+        removed_id=removed["id"],
     )
 
 
@@ -926,9 +962,18 @@ def sync_all_derived_artifacts(catalog_path: Path, snapshot_path: Path) -> int:
     generate_docs = _import_sibling("generate_docs")
     validate_catalog = _import_sibling("validate_catalog")
 
-    catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
-    catalog = validate_catalog.sort_catalog_tools(catalog)
-    catalog_path.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    if catalog_path.resolve() == DEFAULT_CATALOG.resolve() and validate_catalog.has_per_tool_sources():
+        ok, catalog, errors = validate_catalog.sync_assembled_catalog(catalog_path, check_only=False)
+        if not ok or catalog is None:
+            for e in errors:
+                print(f"[ERROR] {e}", file=sys.stderr)
+            return 1
+    else:
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+        catalog = validate_catalog.sort_catalog_tools(catalog)
+        catalog_path.write_text(
+            json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n"
+        )
 
     if catalog_path.resolve() == DEFAULT_CATALOG.resolve():
         validate_catalog.sync_issue_template_categories(catalog)

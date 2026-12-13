@@ -1,0 +1,21 @@
+{
+  "id": "refined-antigravity-acp",
+  "name": "refined-antigravity-acp",
+  "repo": "simonepri/refined-antigravity-acp",
+  "url": "https://github.com/simonepri/refined-antigravity-acp",
+  "category": "dedicated-gateways-migration",
+  "description_en": "Drop-in refined Google Antigravity ACP binary wrapper resolving protocol compatibility quirks for external ACP clients.",
+  "description_zh": "开箱即用的 Google Antigravity ACP 协议增强封装二进制，修复第三方 ACP 客户端接入时的兼容性边界问题。",
+  "exclusivity_reason_en": "Wraps and normalizes Google Antigravity's native ACP protocol stream specifically.",
+  "exclusivity_reason_zh": "专门封装并规范化 Google Antigravity 原生 ACP 协议流。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "ACP",
+    "Wrapper"
+  ],
+  "install_hint": "Install via npm/npx per repository README",
+  "added_at": "2026-11-18"
+}

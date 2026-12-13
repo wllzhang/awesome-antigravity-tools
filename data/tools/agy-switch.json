@@ -1,0 +1,27 @@
+{
+  "id": "agy-switch",
+  "name": "agy-switch",
+  "repo": "anglee0323/agy-switch",
+  "url": "https://github.com/anglee0323/agy-switch",
+  "category": "ide-extensions-cockpits",
+  "description_en": "Cross-platform Tauri desktop app, tray widget, and CLI synchronizing Antigravity accounts, quota-based smart switching, and token analytics across Desktop, CLI, and IDE.",
+  "description_zh": "跨平台 Antigravity 多客户端账号切换与用量统计工具（桌面端、系统托盘与终端 CLI），支持桌面 App、`agy` CLI、IDE 与 VS Code 扩展凭据同步及低额度智能切号。",
+  "exclusivity_reason_en": "Synchronizes credentials and quota-aware switching across Antigravity Desktop, agy CLI, Antigravity IDE 2.6+, and VS Code extension.",
+  "exclusivity_reason_zh": "深度适配 Antigravity 桌面端、agy CLI、独立 IDE 与 VS Code 扩展四端凭据存储与联动切号。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "VS Code",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "Rust",
+    "Tauri",
+    "CLI",
+    "Multi-Account",
+    "Quota"
+  ],
+  "install_hint": "Download installer from GitHub Releases or install via Homebrew Cask",
+  "added_at": "2026-11-26"
+}

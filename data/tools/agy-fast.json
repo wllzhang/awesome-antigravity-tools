@@ -1,0 +1,26 @@
+{
+  "id": "agy-fast",
+  "name": "agy-fast",
+  "repo": "INK-Q/agy-fast",
+  "url": "https://github.com/INK-Q/agy-fast",
+  "category": "dedicated-gateways-migration",
+  "description_en": "Zero-dependency, policy-compliant local MCP accelerator plugin for Google Antigravity (CLI, Desktop, and IDE) cutting agent turns, billable token quota, and upload traffic.",
+  "description_zh": "面向 Google Antigravity（CLI、桌面端与 IDE）的零依赖合规本地 MCP 加速插件，显著降低对话轮次、Token 配额消耗与上传流量且不破坏原生 Diff。",
+  "exclusivity_reason_en": "Packaged strictly around Google Antigravity's native plugin.json, hooks.json, and MCP tool-call batching bottlenecks.",
+  "exclusivity_reason_zh": "严格基于 Google Antigravity 原生 plugin.json 与 hooks.json 规范构建，定向优化其高频工具调用往返开销。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "TypeScript",
+    "MCP",
+    "Plugin",
+    "Performance"
+  ],
+  "install_hint": "Run install.ps1 (Windows) or install.sh (macOS/Linux) per repository README",
+  "added_at": "2026-11-26",
+  "featured": true
+}

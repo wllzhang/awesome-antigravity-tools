@@ -1,0 +1,24 @@
+{
+  "id": "antigravity-chinese-localization",
+  "name": "Antigravity-Chinese-Localization",
+  "repo": "antigravity-cn-community/Antigravity-Chinese-Localization",
+  "url": "https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization",
+  "category": "platform-fixes-runtime-patches",
+  "description_en": "MIT-licensed one-click Chinese localization toolkit and UI translation patch tailored for Google Antigravity IDE.",
+  "description_zh": "MIT 开源协议的 Antigravity IDE 一键中文汉化工具包，精准覆盖客户端界面与菜单词条。",
+  "exclusivity_reason_en": "Targets Antigravity IDE's bundled UI string tables and resource packages exclusively.",
+  "exclusivity_reason_zh": "专为 Antigravity IDE 客户端界面资源与词条结构定制的汉化补丁。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "Localization",
+    "JavaScript",
+    "Patch"
+  ],
+  "install_hint": "Run localization script per repository README",
+  "added_at": "2026-11-18"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "antigravity-junction-skill-fix",
+  "name": "antigravity-junction-skill-fix",
+  "repo": "wllzhang/antigravity-junction-skill-fix",
+  "url": "https://github.com/wllzhang/antigravity-junction-skill-fix",
+  "category": "platform-fixes-runtime-patches",
+  "description_en": "Hybrid dual-mode Windows skill bridge pairing non-destructive skills.json Manifest mode for global skills with zero-pollution NTFS HardLink mode and externalized state for workspace skills, fixing Go 1.23+ reparse-point skips.",
+  "description_zh": "Windows 混合双模式技能桥接插件：全局技能（~/.gemini/config/skills）采用无损 skills.json 清单模式，工作区技能（.agents/skills）采用零污染外置状态 NTFS 硬链接模式，解决 Go 1.23+ 语言服务器忽略目录联接与符号链接的问题。",
+  "exclusivity_reason_en": "Resolves the Antigravity Go 1.23+ language server (`language_server.exe`) Windows reparse-point skip bug via a native `SessionStart` plugin hook combining global `~/.gemini/config/skills.json` manifests and zero-pollution workspace NTFS hardlinks.",
+  "exclusivity_reason_zh": "通过 Antigravity 原生 `SessionStart` 插件钩子结合全局 `~/.gemini/config/skills.json` 清单与外置状态工作区 NTFS 硬链接，专治其 Go 1.23+ 语言服务器在 Windows 跳过重解析点的缺陷。",
+  "platforms": [
+    "Windows",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "Windows",
+    "PowerShell",
+    "NTFS",
+    "Plugin"
+  ],
+  "install_hint": "git clone https://github.com/wllzhang/antigravity-junction-skill-fix.git && pwsh -ExecutionPolicy Bypass -File .\\antigravity-junction-skill-fix\\install.ps1",
+  "added_at": "2026-11-17",
+  "featured": true
+}

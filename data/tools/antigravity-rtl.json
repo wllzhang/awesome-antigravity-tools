@@ -1,0 +1,25 @@
+{
+  "id": "antigravity-rtl",
+  "name": "antigravity-rtl",
+  "repo": "mmnaderi/antigravity-rtl",
+  "url": "https://github.com/mmnaderi/antigravity-rtl",
+  "category": "platform-fixes-runtime-patches",
+  "description_en": "Smart Right-to-Left (RTL) layout and bidirectional typography patcher for Google Antigravity Desktop and Antigravity IDE supporting Persian, Arabic, and Hebrew.",
+  "description_zh": "面向 Google Antigravity 桌面端与 IDE 的智能从右至左（RTL）双向排版与字体补丁，原生适配波斯语、阿拉伯语与希伯来语。",
+  "exclusivity_reason_en": "Patches Antigravity Desktop and IDE chat/markdown rendering CSS and DOM layout specifically for bidirectional RTL scripts.",
+  "exclusivity_reason_zh": "专门修复 Antigravity 桌面端与 IDE 对话流及 Markdown 界面的 RTL 双向文字排版缺陷。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "Localization",
+    "RTL",
+    "JavaScript",
+    "Patch"
+  ],
+  "install_hint": "npx antigravity-rtl",
+  "added_at": "2026-11-26"
+}

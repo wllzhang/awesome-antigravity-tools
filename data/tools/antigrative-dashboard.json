@@ -1,0 +1,26 @@
+{
+  "id": "antigrative-dashboard",
+  "name": "antigrative-dashboard",
+  "repo": "ATtacK030130/antigrative-dashboard",
+  "url": "https://github.com/ATtacK030130/antigrative-dashboard",
+  "category": "ide-extensions-cockpits",
+  "description_en": "Compact inline HUD beside the Antigravity model selector showing token throughput, prompt cache hit rate, context occupancy, and hoverable 5-hour/weekly quotas across Desktop, IDE, and CLI.",
+  "description_zh": "嵌入 Antigravity 模型选择栏旁的极简 HUD 仪表条，实时显示吞吐速率、缓存命中率与上下文占用，悬停可查看 5 小时与周配额预测，支持桌面端、IDE 与 CLI。",
+  "exclusivity_reason_en": "Ships a standard Antigravity sidecar attaching via loopback renderer CDP, a dedicated Antigravity IDE VSIX, and an agy CLI statusLine adapter.",
+  "exclusivity_reason_zh": "提供 Antigravity 原生侧边插件、独立 IDE VSIX 扩展以及 agy CLI statusLine 适配器，专为 Antigravity 模型栏与配额体系定制。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "Desktop",
+    "HUD",
+    "Context",
+    "Quota",
+    "Plugin"
+  ],
+  "install_hint": "git clone https://github.com/ATtacK030130/antigrative-dashboard.git && python manage.py install",
+  "added_at": "2026-12-14"
+}

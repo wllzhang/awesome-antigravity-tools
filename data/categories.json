@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "repository": "wllzhang/awesome-antigravity-tools",
+  "categories": [
+    {
+      "id": "official-cli-sdks",
+      "icon": "🚀",
+      "name_en": "Official CLI & SDKs",
+      "name_zh": "官方 CLI 与开发套件",
+      "description_en": "First-party command-line harnesses, SDKs, and official plugins maintained by Google (`google-antigravity` and `google-deepmind`) for terminal workflows and programmatic agent orchestration.",
+      "description_zh": "由 Google 官方（`google-antigravity` 与 `google-deepmind`）维护的终端命令行工具、SDK 与官方原生插件，支持命令行编排与程序化 Agent 开发。"
+    },
+    {
+      "id": "ide-extensions-cockpits",
+      "icon": "🖥️",
+      "name_en": "IDE Extensions & Cockpits",
+      "name_zh": "IDE 扩展与专属控制台",
+      "description_en": "Extensions and desktop applications designed exclusively to monitor Antigravity model quotas, manage accounts, and provide HUD telemetry.",
+      "description_zh": "专为 Antigravity 模型配额监控、状态栏倒计时与账号管理打造的桌面应用与扩展。"
+    },
+    {
+      "id": "platform-fixes-runtime-patches",
+      "icon": "🔧",
+      "name_en": "Platform Fixes & Runtime Patches",
+      "name_zh": "平台补丁与底层运行时修复",
+      "description_en": "System-level hotfixes, localization injectors, network bridges, and patches solving core Antigravity bugs and OS runtime limitations.",
+      "description_zh": "正面攻克 Antigravity 官方客户端特定缺陷、汉化注入、无 TUN 代理、符号链接失效与进程死锁的底层工具。"
+    },
+    {
+      "id": "dedicated-gateways-migration",
+      "icon": "🔌",
+      "name_en": "Dedicated Gateways, ACP Adapters & Migration Tooling",
+      "name_zh": "专用网关、ACP 适配器与迁移工具",
+      "description_en": "Engineering utilities built around the official Antigravity Agent Client Protocol (`agy acp`), native plugin specifications (`plugin.json`), and companion Google AI (Flow) media API gateways.",
+      "description_zh": "围绕 Antigravity 官方核心协议（`agy acp`）、原生插件规范（`plugin.json`）以及 Google AI（Flow）生态配套媒体网关打造的高性能工程工具。"
+    }
+  ]
+}

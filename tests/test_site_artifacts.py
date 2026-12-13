@@ -21,6 +21,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 import build_site
 import export_catalog
 import generate_badges
+import validate_catalog
 
 
 class TestSiteArtifacts(unittest.TestCase):
@@ -147,6 +148,49 @@ class TestSiteArtifacts(unittest.TestCase):
         lint_wf = (REPO_ROOT / ".github" / "workflows" / "lint-and-links.yml").read_text(encoding="utf-8")
         self.assertIn("python scripts/validate_catalog.py", lint_wf)
         self.assertIn("python scripts/aat_cli.py sync", lint_wf)
+
+    def test_per_tool_directory_assembles_and_matches_tools_json(self):
+        self.assertTrue(validate_catalog.has_per_tool_sources())
+        ok, assembled, errors = validate_catalog.sync_assembled_catalog(check_only=True)
+        self.assertEqual(errors, [])
+        self.assertTrue(ok)
+        assert assembled is not None
+        tool_files = list((REPO_ROOT / "data" / "tools").glob("*.json"))
+        self.assertEqual(len(tool_files), len(assembled["tools"]))
+
+    def test_per_tool_assembler_catches_filename_id_mismatch(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            cat_file = tmp_path / "categories.json"
+            tools_dir = tmp_path / "tools"
+            tools_dir.mkdir()
+            cat_file.write_text(
+                json.dumps(
+                    {
+                        "schema_version": "1.0.0",
+                        "repository": "acme/awesome-test",
+                        "categories": [
+                            {
+                                "id": "cat-a",
+                                "icon": "X",
+                                "name_en": "Cat A",
+                                "name_zh": "分类A",
+                                "description_en": "Description for Cat A.",
+                                "description_zh": "分类A描述。",
+                            }
+                        ],
+                    }
+                ),
+                encoding="utf-8",
+            )
+            (tools_dir / "wrong-name.json").write_text(
+                json.dumps({"id": "right-id", "name": "Right", "category": "cat-a"}),
+                encoding="utf-8",
+            )
+            _, errors = validate_catalog.assemble_catalog_from_dir(cat_file, tools_dir)
+            self.assertTrue(any("filename stem" in e for e in errors), f"Expected stem mismatch error, got {errors}")
 
 
 if __name__ == "__main__":

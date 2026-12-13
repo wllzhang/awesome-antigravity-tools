@@ -1,0 +1,26 @@
+{
+  "id": "agy-capsule",
+  "name": "agy-capsule",
+  "repo": "Lumidarin/agy-capsule",
+  "url": "https://github.com/Lumidarin/agy-capsule",
+  "category": "ide-extensions-cockpits",
+  "description_en": "Inline composer capsule HUD for Google Antigravity Desktop and Antigravity IDE displaying live context usage, model quotas, cache hit status, and generation speed.",
+  "description_zh": "嵌入 Antigravity 输入框底栏的悬浮胶囊 HUD（支持桌面端与独立 IDE 扩展），实时显示上下文占用、多模型配额、缓存状态与生成速度。",
+  "exclusivity_reason_en": "Injects hoverable telemetry capsules directly into the Antigravity Desktop composer bar and ships a dedicated agy-capsule-ide extension.",
+  "exclusivity_reason_zh": "直接挂载于 Antigravity 桌面端输入框底栏，并同步提供 Antigravity IDE 专属扩展包。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "Desktop",
+    "HUD",
+    "Quota",
+    "Context",
+    "JavaScript"
+  ],
+  "install_hint": "Run install script for Desktop or install agy-capsule-ide from Open VSX",
+  "added_at": "2026-11-26"
+}

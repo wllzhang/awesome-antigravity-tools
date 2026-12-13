@@ -1,0 +1,24 @@
+{
+  "id": "agy-gyro",
+  "name": "agy-gyro",
+  "repo": "topjohnwu/agy-gyro",
+  "url": "https://github.com/topjohnwu/agy-gyro",
+  "category": "dedicated-gateways-migration",
+  "description_en": "High-performance Rust local Antigravity Enterprise Gateway (`genai` wire protocol), transient HTTP 429/5xx retry proxy, and live token usage monitor.",
+  "description_zh": "基于 Rust 构建的高性能本地 Antigravity Enterprise Gateway（`genai` 协议网关）、HTTP 429/5xx 自动重试代理与实时 Token 监控器。",
+  "exclusivity_reason_en": "Implements Google Antigravity's first-class Enterprise Gateway genai wire protocol specifically across Desktop, IDE, and CLI.",
+  "exclusivity_reason_zh": "专门实现 Google Antigravity 原生 Enterprise Gateway (genai) 传输协议以增强全端重试稳定性。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Rust",
+    "Gateway",
+    "Proxy",
+    "Telemetry"
+  ],
+  "install_hint": "Download prebuilt binary from GitHub Releases or build with Cargo",
+  "added_at": "2026-11-26"
+}

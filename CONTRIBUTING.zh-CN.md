@@ -22,17 +22,39 @@
 
 ---
 
-## ⚡ 单文件提 PR 流程（零冲突、免本地跑脚本）
+## ⚡ 一工具一文件提 PR（并发零冲突、免本地跑脚本）
 
-**您只需要修改 [`data/tools.json`](data/tools.json) 这一个文件**，甚至可以直接在 GitHub 网页里编辑提交！
+每款工具独立存放在 **`data/tools/<id>.json`**，您完全不需要改动 `data/tools.json`、`README.md` 或任何生成文件——**即使同时开启几十个 PR 并连续合并，也 100% 零冲突**！
 
-1. 在 [`data/tools.json`](data/tools.json) 中新增或修改一条 JSON（格式见 [`data/catalog.schema.json`](data/catalog.schema.json)）。
-   - **请勿手动修改派生文件**（`README.md`、`README.zh-CN.md`、`COMPARISON.md`、`data/badges/*`、`data/exports/*`、`docs/*`）。
-   - 无需手动按字母排序，也无需本地安装 Python 运行生成脚本：PR 阶段 CI 会自动进行虚拟同步校验，**合并到 `main` 后 GitHub Actions 会自动排序并重新生成双语 README 与网页目录**，彻底避免与每日健康巡检冲突。
-2. 字段格式注意：
+### 最快方式：直接在 GitHub 网页新建文件
+
+1. 打开 [`data/tools/`](data/tools/) 目录，点击 **Add file → Create new file**（更新已有工具则直接编辑对应 `.json`）。
+2. 文件名设为 **`<id>.json`**（与 JSON 内 `"id"` 字段一致，小写连字符格式，例如 `my-agy-tool.json`），填入以下模板：
+
+```json
+{
+  "id": "my-agy-tool",
+  "name": "my-agy-tool",
+  "repo": "owner/my-agy-tool",
+  "url": "https://github.com/owner/my-agy-tool",
+  "category": "ide-extensions-cockpits",
+  "description_en": "Concise objective English description ending with a period.",
+  "description_zh": "简明客观的中文描述，以中文句号结尾。",
+  "exclusivity_reason_en": "Explain why it is built exclusively for Google Antigravity.",
+  "exclusivity_reason_zh": "说明为何该项目 100% 专为 Google Antigravity 打造。",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "tags": ["TypeScript", "CLI", "Plugin"],
+  "install_hint": "npm install -g my-agy-tool",
+  "added_at": "2026-12-14"
+}
+```
+
+3. 字段要求：
+   - `category` 可选值：`official-cli-sdks`、`ide-extensions-cockpits`、`platform-fixes-runtime-patches`、`dedicated-gateways-migration`。
    - `description_en`：15–240 字符，大写开头、英文句号 `.` 结尾；如含网址请写成 Markdown 链接 `[文本](https://...)`（不要写裸链接）。
    - `description_zh`：8–160 字符，以中文句号 `。` 结尾。
-3. 提交 Pull Request 即可！
+   - **请勿手动修改派生文件**（`data/tools.json`、`README.md`、`README.zh-CN.md`、`COMPARISON.md`、`data/badges/*`、`data/exports/*`、`docs/*`）。PR 阶段 CI 会自动虚拟聚合校验，**合并进 `main` 后 GitHub Actions 会自动聚合排序并同步中英文 README 与网页站点**。
+4. 点击 **Propose changes** 发起 Pull Request 即可！
 
 ### 可选：使用本地 CLI（适合维护者）
 

@@ -20,6 +20,8 @@ from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_CATALOG = REPO_ROOT / "data" / "tools.json"
+DEFAULT_CATEGORIES = REPO_ROOT / "data" / "categories.json"
+DEFAULT_TOOLS_DIR = REPO_ROOT / "data" / "tools"
 DEFAULT_EXCLUSIONS = REPO_ROOT / "data" / "exclusions.json"
 DEFAULT_SCHEMA = REPO_ROOT / "data" / "catalog.schema.json"
 DEFAULT_ISSUE_TEMPLATE = REPO_ROOT / ".github" / "ISSUE_TEMPLATE" / "submit_tool.yml"
@@ -356,6 +358,114 @@ def sort_catalog_tools(data: dict[str, Any]) -> dict[str, Any]:
     return data
 
 
+def has_per_tool_sources(
+    categories_path: Path = DEFAULT_CATEGORIES,
+    tools_dir: Path = DEFAULT_TOOLS_DIR,
+) -> bool:
+    return categories_path.is_file() and tools_dir.is_dir()
+
+
+def assemble_catalog_from_dir(
+    categories_path: Path = DEFAULT_CATEGORIES,
+    tools_dir: Path = DEFAULT_TOOLS_DIR,
+) -> tuple[dict[str, Any] | None, list[str]]:
+    """Assemble canonical catalog dict from data/categories.json + data/tools/*.json."""
+    errors: list[str] = []
+    if not categories_path.is_file():
+        return None, [f"Categories file not found: {categories_path}"]
+    if not tools_dir.is_dir():
+        return None, [f"Per-tool directory not found: {tools_dir}"]
+
+    try:
+        cat_meta = json.loads(categories_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        return None, [f"Invalid JSON in {categories_path}: {exc}"]
+
+    if not isinstance(cat_meta, dict):
+        return None, [f"{categories_path} root must be a JSON object."]
+
+    expected_meta_keys = {"schema_version", "repository", "categories"}
+    missing_meta = expected_meta_keys - set(cat_meta.keys())
+    extra_meta = set(cat_meta.keys()) - expected_meta_keys
+    if missing_meta:
+        errors.append(f"{categories_path} missing keys: {sorted(missing_meta)}")
+    if extra_meta:
+        errors.append(f"{categories_path} unexpected keys: {sorted(extra_meta)}")
+
+    tool_files = sorted(tools_dir.glob("*.json"))
+    if not tool_files:
+        errors.append(f"No tool JSON files found in {tools_dir}.")
+
+    tools: list[dict[str, Any]] = []
+    for tool_file in tool_files:
+        try:
+            item = json.loads(tool_file.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            errors.append(f"Invalid JSON in {tool_file.name}: {exc}")
+            continue
+        if not isinstance(item, dict):
+            errors.append(f"{tool_file.name}: tool entry must be a JSON object.")
+            continue
+        tid = item.get("id")
+        if tid != tool_file.stem:
+            errors.append(f"{tool_file.name}: filename stem '{tool_file.stem}' must match tool id {tid!r}.")
+        tools.append(item)
+
+    catalog: dict[str, Any] = {
+        "schema_version": cat_meta.get("schema_version"),
+        "repository": cat_meta.get("repository"),
+        "categories": cat_meta.get("categories"),
+        "tools": tools,
+    }
+    if isinstance(catalog.get("categories"), list):
+        cat_rank = {
+            c.get("id"): i
+            for i, c in enumerate(catalog["categories"])
+            if isinstance(c, dict) and isinstance(c.get("id"), str)
+        }
+        catalog["tools"] = sorted(
+            tools,
+            key=lambda t: (
+                cat_rank.get(t.get("category", ""), 999),
+                str(t.get("name", "")).lower(),
+                str(t.get("id", "")).lower(),
+            ),
+        )
+    return catalog, errors
+
+
+def sync_assembled_catalog(
+    catalog_path: Path = DEFAULT_CATALOG,
+    categories_path: Path = DEFAULT_CATEGORIES,
+    tools_dir: Path = DEFAULT_TOOLS_DIR,
+    *,
+    check_only: bool = False,
+) -> tuple[bool, dict[str, Any] | None, list[str]]:
+    """Write or verify assembled data/tools.json from per-tool sources."""
+    catalog, errors = assemble_catalog_from_dir(categories_path, tools_dir)
+    if errors or catalog is None:
+        return False, catalog, errors
+
+    rendered = json.dumps(catalog, indent=2, ensure_ascii=False) + "\n"
+    if check_only:
+        if not catalog_path.exists():
+            print(f"[FAIL] Missing assembled catalog: {catalog_path}", file=sys.stderr)
+            return False, catalog, []
+        current = catalog_path.read_text(encoding="utf-8").replace("\r\n", "\n")
+        if current != rendered:
+            print(
+                f"[FAIL] Out of sync: {catalog_path} (run `python scripts/aat_cli.py sync`)",
+                file=sys.stderr,
+            )
+            return False, catalog, []
+        print(f"[OK] Assembled catalog in sync: {catalog_path}")
+        return True, catalog, []
+
+    catalog_path.write_text(rendered, encoding="utf-8", newline="\n")
+    print(f"[+] Assembled {catalog_path} from {len(catalog['tools'])} files in {tools_dir}")
+    return True, catalog, []
+
+
 _CATEGORY_BLOCK_RE = re.compile(
     r"(  - type: dropdown\n    id: category\n[\s\S]*?      options:\n)((?:        - .*\n)+)"
 )
@@ -411,15 +521,37 @@ def main() -> int:
     parser.add_argument("--strict-warnings", action="store_true", help="Treat warnings as errors")
     args = parser.parse_args()
 
-    if not args.catalog.exists():
-        print(f"[ERROR] Catalog not found: {args.catalog}", file=sys.stderr)
-        return 1
+    use_per_tool = args.catalog.resolve() == DEFAULT_CATALOG.resolve() and has_per_tool_sources()
+    assembly_errors: list[str] = []
 
-    try:
-        catalog = json.loads(args.catalog.read_text(encoding="utf-8"))
-    except json.JSONDecodeError as exc:
-        print(f"[ERROR] Invalid JSON in {args.catalog}: {exc}", file=sys.stderr)
-        return 1
+    if use_per_tool:
+        catalog, assembly_errors = assemble_catalog_from_dir(DEFAULT_CATEGORIES, DEFAULT_TOOLS_DIR)
+        if catalog is None:
+            for e in assembly_errors:
+                print(f"[ERROR] {e}", file=sys.stderr)
+            return 1
+        if args.fix_order and not assembly_errors:
+            args.catalog.write_text(
+                json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n"
+            )
+            print(f"[+] Rebuilt canonical {args.catalog} from {DEFAULT_TOOLS_DIR}")
+    else:
+        if not args.catalog.exists():
+            print(f"[ERROR] Catalog not found: {args.catalog}", file=sys.stderr)
+            return 1
+
+        try:
+            catalog = json.loads(args.catalog.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            print(f"[ERROR] Invalid JSON in {args.catalog}: {exc}", file=sys.stderr)
+            return 1
+
+        if args.fix_order and isinstance(catalog, dict) and isinstance(catalog.get("tools"), list):
+            catalog = sort_catalog_tools(catalog)
+            args.catalog.write_text(
+                json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n"
+            )
+            print(f"[+] Canonicalized tool order in {args.catalog}")
 
     if args.schema.exists():
         try:
@@ -428,12 +560,8 @@ def main() -> int:
             print(f"[ERROR] Invalid JSON in schema {args.schema}: {exc}", file=sys.stderr)
             return 1
 
-    if args.fix_order and isinstance(catalog, dict) and isinstance(catalog.get("tools"), list):
-        catalog = sort_catalog_tools(catalog)
-        args.catalog.write_text(json.dumps(catalog, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
-        print(f"[+] Canonicalized tool order in {args.catalog}")
-
     errors, warnings = validate_catalog_data(catalog)
+    errors = assembly_errors + errors
 
     exclusions_path = args.exclusions
     if exclusions_path is None and args.catalog.resolve() == DEFAULT_CATALOG.resolve() and DEFAULT_EXCLUSIONS.exists():
@@ -461,6 +589,12 @@ def main() -> int:
             sys.path.insert(0, str(Path(__file__).resolve().parent))
             import generate_docs
 
+        ok_assembled = True
+        if use_per_tool:
+            ok_assembled, _, _ = sync_assembled_catalog(
+                args.catalog, DEFAULT_CATEGORIES, DEFAULT_TOOLS_DIR, check_only=True
+            )
+
         snapshot = generate_docs.load_json(generate_docs.DEFAULT_SNAPSHOT)
         ok_en = generate_docs.write_or_check(
             REPO_ROOT / "README.md", generate_docs.render_readme_en(catalog, snapshot), check_only=True
@@ -475,7 +609,7 @@ def main() -> int:
                 print(tpl_msg)
             else:
                 print(f"[FAIL] {tpl_msg}", file=sys.stderr)
-        sync_ok = ok_en and ok_zh and ok_tpl
+        sync_ok = ok_assembled and ok_en and ok_zh and ok_tpl
 
     if errors or not sync_ok or (args.strict_warnings and warnings):
         print(f"[FAIL] Validation failed ({len(errors)} errors, {len(warnings)} warnings).", file=sys.stderr)

@@ -1,0 +1,26 @@
+{
+  "id": "antigravity-agy-dart",
+  "name": "Antigravity-agy-dart",
+  "repo": "zou172866/Antigravity-agy-dart",
+  "url": "https://github.com/zou172866/Antigravity-agy-dart",
+  "category": "dedicated-gateways-migration",
+  "description_en": "Native Google Antigravity plugin combining automatic KV prompt-cache warm-up, SQLite FTS5 context compression, live context metering, and crashed session recovery.",
+  "description_zh": "Google Antigravity 原生性能优化插件，集成 KV 提示词缓存自动预热保活、FTS5 上下文降噪、实时上下文监控与崩溃会话恢复。",
+  "exclusivity_reason_en": "Built exclusively on Antigravity's plugin.json, lifecycle hooks, MCP server, and sidecar specifications.",
+  "exclusivity_reason_zh": "完全围绕 Antigravity 原生 plugin.json、生命周期钩子、MCP 与 Sidecar 规范研发。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "JavaScript",
+    "Plugin",
+    "MCP",
+    "Cache",
+    "Context"
+  ],
+  "install_hint": "Run install.ps1 (Windows) or install.sh (macOS/Linux) per repository README",
+  "added_at": "2026-11-26"
+}

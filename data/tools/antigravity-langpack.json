@@ -1,0 +1,28 @@
+{
+  "id": "antigravity-langpack",
+  "name": "antigravity-langpack",
+  "repo": "CHANPAJN/antigravity-langpack",
+  "url": "https://github.com/CHANPAJN/antigravity-langpack",
+  "category": "platform-fixes-runtime-patches",
+  "description_en": "Zero-ASAR-patch native UI localization pack (15 offline locales, 3,300+ entries) for Google Antigravity Desktop, IDE, and VS Code extension that survives Stable and Insiders auto-updates automatically.",
+  "description_zh": "零 app.asar 修改的 Google Antigravity 原生多语言界面包（15 种离线语言、3,300+ 词条），一次安装即可在桌面端、IDE 与 VS Code 扩展每次自动更新后持久生效。",
+  "exclusivity_reason_en": "Attaches over local CDP without altering app.asar to live-translate Google Antigravity Desktop, IDE, Settings, Marketplace, and Swarm panels across updates.",
+  "exclusivity_reason_zh": "通过本机 CDP 无侵入挂载实时翻译 Antigravity 桌面端、IDE、设置页、插件市场与 Swarm 面板，不修改 app.asar 且兼容客户端升级。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Antigravity IDE",
+    "VS Code"
+  ],
+  "tags": [
+    "Localization",
+    "Desktop",
+    "CDP",
+    "VS Code",
+    "JavaScript"
+  ],
+  "install_hint": "Run install.ps1 (Windows) or install.sh (macOS/Linux) per repository README",
+  "added_at": "2026-12-14",
+  "featured": true
+}

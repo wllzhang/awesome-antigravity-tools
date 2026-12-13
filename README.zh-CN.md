@@ -137,6 +137,6 @@
 
 ## 🤝 参与贡献
 
-欢迎提交您的专有工具！提 PR **只需修改 [`data/tools.json`](data/tools.json) 这一个文件**（无需在本地运行生成脚本），合并到 `main` 后 GitHub Actions 会自动排序并同步中英文 README、徽章与交互式网页。
+欢迎提交您的专有工具！提 PR **只需在 [`data/tools/`](data/tools/) 下新增或修改对应的单个文件**（`data/tools/<工具id>.json`，并发 PR 零冲突、无需本地跑脚本），合并到 `main` 后 GitHub Actions 会自动聚合 `data/tools.json` 并同步中英文 README、徽章与交互式网页。
 
 在提交前请阅读我们的 [贡献指南](CONTRIBUTING.zh-CN.md) 与 [行为准则](CODE_OF_CONDUCT.md)。

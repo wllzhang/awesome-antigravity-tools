@@ -22,17 +22,39 @@ Thank you for contributing to **awesome-antigravity-tools**! We curate strictly 
 
 ---
 
-## ⚡ One-File Pull Request Workflow (Zero Merge Conflicts)
+## ⚡ One-Tool-One-File PR Workflow (Zero Concurrent Merge Conflicts)
 
-**You only need to edit [`data/tools.json`](data/tools.json)** — you can even do it directly in GitHub's web editor!
+Every tool lives in its own small file under **`data/tools/<id>.json`**. You never touch `data/tools.json`, `README.md`, or any generated artifact — so **dozens of PRs can be open and merged concurrently with zero merge conflicts**!
 
-1. Add or update your entry in [`data/tools.json`](data/tools.json) (validated against [`data/catalog.schema.json`](data/catalog.schema.json)).
-   - **Do NOT edit generated files** (`README.md`, `README.zh-CN.md`, `COMPARISON.md`, `data/badges/*`, `data/exports/*`, `docs/*`).
-   - Don't worry about alphabetical ordering or running Python scripts locally — PR CI runs an ephemeral sync preview to validate everything, and GitHub Actions automatically sorts `data/tools.json` and regenerates both READMEs and the web explorer right after merge.
-2. Make sure:
-   - `description_en` is 15–240 chars, starts uppercase, ends with `.`, and uses Markdown links `[label](https://...)` rather than bare URLs.
-   - `description_zh` is 8–160 chars and ends with `。`.
-3. Open a Pull Request!
+### Fastest Way: Directly in GitHub Web UI
+
+1. Open [`data/tools/`](data/tools/) and click **Add file → Create new file** (or edit an existing `data/tools/<id>.json`).
+2. Name the file **`<id>.json`** (lowercase kebab-case matching the `"id"` field, e.g., `my-agy-tool.json`) and paste:
+
+```json
+{
+  "id": "my-agy-tool",
+  "name": "my-agy-tool",
+  "repo": "owner/my-agy-tool",
+  "url": "https://github.com/owner/my-agy-tool",
+  "category": "ide-extensions-cockpits",
+  "description_en": "Concise objective English description ending with a period.",
+  "description_zh": "简明客观的中文描述，以中文句号结尾。",
+  "exclusivity_reason_en": "Explain why it is built exclusively for Google Antigravity.",
+  "exclusivity_reason_zh": "说明为何该项目 100% 专为 Google Antigravity 打造。",
+  "platforms": ["Windows", "macOS", "Linux"],
+  "tags": ["TypeScript", "CLI", "Plugin"],
+  "install_hint": "npm install -g my-agy-tool",
+  "added_at": "2026-12-14"
+}
+```
+
+3. Field rules:
+   - `category`: one of `official-cli-sdks`, `ide-extensions-cockpits`, `platform-fixes-runtime-patches`, `dedicated-gateways-migration`.
+   - `description_en`: 15–240 chars, starts uppercase, ends with `.`, and uses Markdown links `[label](https://...)` rather than bare URLs.
+   - `description_zh`: 8–160 chars, ends with `。`.
+   - **Do NOT edit generated files** (`data/tools.json`, `README.md`, `README.zh-CN.md`, `COMPARISON.md`, `data/badges/*`, `data/exports/*`, `docs/*`). PR CI runs an ephemeral sync check automatically, and merging to `main` automatically aggregates everything and deploys GitHub Pages.
+4. Click **Propose changes** and open your Pull Request!
 
 ### Optional: Local CLI Helper (for Maintainers)
 
@@ -56,7 +78,7 @@ Prefer not to open a PR? Use our [Tool Submission Form](https://github.com/wllzh
 
 ## 🧹 Automated Health Check & Deprecation Policy
 
-Every day at 02:00 UTC, `.github/workflows/health-check.yml` audits every repository in `data/tools.json`:
+Every day at 02:00 UTC, `.github/workflows/health-check.yml` audits every curated repository:
 - **0–100 Health Score**: Computed from freshness (45 pts), community stars (25 pts), license clarity (15 pts), and release/metadata signals (15 pts).
 - **Retirement Rules**:
   - `DEAD` (404 / disabled): Immediate removal.

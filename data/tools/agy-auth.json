@@ -1,0 +1,23 @@
+{
+  "id": "agy-auth",
+  "name": "agy-auth",
+  "repo": "fikrilal/agy-auth",
+  "url": "https://github.com/fikrilal/agy-auth",
+  "category": "ide-extensions-cockpits",
+  "description_en": "Lightweight Go CLI utility for fast multi-account profile management and credential switching across Google Antigravity CLI (`agy`) and Desktop.",
+  "description_zh": "基于 Go 编写的轻量级命令行多账号管理工具，支持在 Google Antigravity CLI（`agy`）与桌面端之间快速切换登录身份。",
+  "exclusivity_reason_en": "Manages Google Antigravity CLI and Desktop local OAuth session profiles directly.",
+  "exclusivity_reason_zh": "专为 Google Antigravity CLI 与桌面端的本地会话配置切换而设计。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Go",
+    "CLI",
+    "Multi-Account"
+  ],
+  "install_hint": "Install via npm, Go, or prebuilt binaries from GitHub Releases",
+  "added_at": "2026-11-26"
+}
