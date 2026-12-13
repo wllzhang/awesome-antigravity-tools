@@ -17,15 +17,24 @@ Thank you for contributing to **awesome-antigravity-tools**! We curate strictly 
 ### ❌ What We Reject
 - **Bare Markdown Prompt Collections (`SKILL.md`)** without executable engineering tooling.
 - **Generic Multi-Agent Tools** designed for Claude Code / Cursor / Codex that merely mention Antigravity as one of many targets.
+- **Region Bypassers & ToS-Risk OAuth Proxies** that extract embedded Google OAuth credentials, spoof private endpoints, or perform automated 429 multi-account rotation.
 - **Closed-Source, Archived, or Unmaintained Projects** without clear installation documentation or working code.
 
 ---
 
-## 🗂️ Single Source of Truth Architecture
+## ⚡ One-File Pull Request Workflow (Zero Merge Conflicts)
 
-This repository uses **`data/tools.json`** (validated against [`data/catalog.schema.json`](data/catalog.schema.json)) as the canonical data source. Both `README.md` and `README.zh-CN.md` are generated deterministically — **never hand-edit the README files directly**.
+**You only need to edit [`data/tools.json`](data/tools.json)** — you can even do it directly in GitHub's web editor!
 
-### Fastest Way to Add a Tool (CLI)
+1. Add or update your entry in [`data/tools.json`](data/tools.json) (validated against [`data/catalog.schema.json`](data/catalog.schema.json)).
+   - **Do NOT edit generated files** (`README.md`, `README.zh-CN.md`, `COMPARISON.md`, `data/badges/*`, `data/exports/*`, `docs/*`).
+   - Don't worry about alphabetical ordering or running Python scripts locally — PR CI runs an ephemeral sync preview to validate everything, and GitHub Actions automatically sorts `data/tools.json` and regenerates both READMEs and the web explorer right after merge.
+2. Make sure:
+   - `description_en` is 15–240 chars, starts uppercase, ends with `.`, and uses Markdown links `[label](https://...)` rather than bare URLs.
+   - `description_zh` is 8–160 chars and ends with `。`.
+3. Open a Pull Request!
+
+### Optional: Local CLI Helper (for Maintainers)
 
 ```bash
 python scripts/aat_cli.py add \
@@ -36,37 +45,23 @@ python scripts/aat_cli.py add \
   --reason-en "Explain why it is built exclusively for Google Antigravity." \
   --reason-zh "说明为何该项目 100% 专为 Google Antigravity 打造。" \
   --platforms "Windows,macOS,Linux" \
-  --tags "Rust,CLI,ACP" \
-  --sync-docs
+  --tags "Rust,CLI,ACP"
 ```
-
-### Manual JSON Edit Workflow
-
-1. Fork and create a branch (`git checkout -b add-my-tool`).
-2. Add your entry to `data/tools.json`.
-3. Canonicalize ordering and regenerate all derived artifacts (bilingual READMEs, badges, exports, and web bundle):
-   ```bash
-   python scripts/aat_cli.py sync
-   python scripts/aat_cli.py verify --check-sync --strict-warnings
-   ```
-4. Open a Pull Request!
 
 ### Or Submit via GitHub Issue
 
-Prefer not to open a PR? Use our [Tool Submission Form](https://github.com/wllzhang/awesome-antigravity-tools/issues/new/choose). Our automated triage workflow validates your submission and prepares a ready-to-merge `data/tools.json` snippet.
+Prefer not to open a PR? Use our [Tool Submission Form](https://github.com/wllzhang/awesome-antigravity-tools/issues/new/choose).
 
 ---
 
-## 🧹 Automated Health Check, Scoring & Deprecation Policy
+## 🧹 Automated Health Check & Deprecation Policy
 
 Every day at 02:00 UTC, `.github/workflows/health-check.yml` audits every repository in `data/tools.json`:
 - **0–100 Health Score**: Computed from freshness (45 pts), community stars (25 pts), license clarity (15 pts), and release/metadata signals (15 pts).
-- **Rolling 90-Day History**: Aggregate trends and status transitions are recorded in `data/health_history.json`.
 - **Retirement Rules**:
   - `DEAD` (404 / disabled): Immediate removal.
   - `ARCHIVED`: Automatically tagged `` `[Archived]` `` in generated READMEs and flagged for maintainer review.
-  - `VERY_STALE` (>365 days inactive): Flagged in automated health-audit issues for deprecation review.
-  - `STALE` (>180 days inactive): Highlighted in `health_report.md` for observation.
+  - `STALE` (>180 days) / `VERY_STALE` (>365 days): Flagged in `health_report.md` for deprecation review.
 
 ---
 

@@ -137,8 +137,6 @@ If your tool is featured in this list, add this badge to your README:
 
 ## 🤝 Contributing
 
-Contributions are welcome! All entries are managed in [`data/tools.json`](data/tools.json) and rendered deterministically into both English and Chinese READMEs via `python scripts/generate_docs.py`.
-
-> **Tip**: This repository also ships as a native Antigravity plugin ([`plugin.json`](plugin.json) + `antigravity-tools-advisor` skill) and CLI (`python scripts/aat_cli.py recommend "<intent>"`, `doctor`, `search <query>`).
+Contributions are welcome! To submit or update a tool, edit only [`data/tools.json`](data/tools.json) and open a Pull Request — GitHub Actions automatically sorts entries and regenerates both READMEs, badges, and the web explorer on merge.
 
 Please read our [Contributing Guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before submitting a pull request or issue.

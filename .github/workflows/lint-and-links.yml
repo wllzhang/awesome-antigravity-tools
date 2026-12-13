@@ -10,8 +10,8 @@ on:
     - cron: '0 8 * * 1'
 
 jobs:
-  catalog-and-tests:
-    name: Catalog Validation & Test Suite
+  validate-and-test:
+    name: Validate Catalog, Sync Preview & Tests
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
@@ -23,12 +23,17 @@ jobs:
           python-version: '3.12'
 
       - name: Set up Node.js
-        uses: actions/setup-node@v7
+        uses: actions/setup-node@v6
         with:
           node-version: '22'
 
-      - name: Validate Catalog Schema & Full Artifact Sync
-        run: python scripts/aat_cli.py verify --check-sync --strict-warnings
+      - name: Validate Catalog Schema & Exclusions
+        run: python scripts/validate_catalog.py
+
+      - name: Ephemeral Sync Preview & Strict Verify
+        run: |
+          python scripts/aat_cli.py sync
+          python scripts/aat_cli.py verify --check-sync --strict-warnings
 
       - name: Run Python Unit & Integration Tests
         run: python -m unittest discover -s tests -v
@@ -40,12 +45,26 @@ jobs:
           node --check docs/app.js
           node --test tests/test_web.mjs
 
+      - name: Lint Generated Markdown
+        uses: DavidAnson/markdownlint-cli2-action@v16
+        with:
+          globs: |
+            *.md
+
   link-check:
     name: External Link Check
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Render Preview READMEs for Link Check
+        run: python scripts/generate_docs.py
 
       - name: Link Checker with Lychee
         uses: lycheeverse/lychee-action@v1
@@ -54,16 +73,3 @@ jobs:
           fail: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-  markdown-lint:
-    name: Markdown Lint
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v7
-
-      - name: Lint Markdown Files
-        uses: DavidAnson/markdownlint-cli2-action@v16
-        with:
-          globs: |
-            *.md

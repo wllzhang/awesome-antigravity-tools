@@ -1,18 +1,18 @@
-name: Deploy Web Explorer to GitHub Pages
+name: Sync Catalog & Deploy GitHub Pages
 
 on:
   push:
     branches: [main]
     paths:
-      - 'docs/**'
       - 'data/**'
-      - 'scripts/build_site.py'
+      - 'docs/**'
+      - 'scripts/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
 permissions:
   actions: read
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build:
+  sync-and-build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
@@ -32,8 +32,39 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Verify Site Bundle
-        run: python scripts/build_site.py --check
+      - name: Sync & Verify Derived Catalog Artifacts
+        run: |
+          python scripts/aat_cli.py sync
+          python scripts/aat_cli.py verify --check-sync --strict-warnings
+
+      - name: Commit Auto-Synced Artifacts (if changed)
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/tools.json README.md README.zh-CN.md COMPARISON.md \
+            .github/ISSUE_TEMPLATE/submit_tool.yml data/badges/ data/exports/ \
+            docs/catalog-bundle.json docs/feed.xml docs/sitemap.xml docs/robots.txt \
+            docs/llms.txt docs/logo.svg docs/.nojekyll
+          if git diff --staged --quiet; then
+            echo "[+] Catalog artifacts are already in sync."
+          else
+            git commit -m "chore(sync): auto-generate docs, badges, exports, and web bundle [skip ci]"
+            pushed=false
+            for attempt in 1 2 3 4; do
+              if git push origin HEAD:main; then
+                pushed=true
+                break
+              fi
+              echo "[!] git push attempt $attempt failed; retrying in $((attempt * 3))s..."
+              sleep $((attempt * 3))
+              git fetch origin main
+              git rebase origin/main
+            done
+            if [ "$pushed" != "true" ]; then
+              echo "[ERROR] Failed to push synced artifacts after 4 attempts."
+              exit 1
+            fi
+          fi
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
@@ -45,7 +76,7 @@ jobs:
           include-hidden-files: 'true'
 
   deploy:
-    needs: build
+    needs: sync-and-build
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
