@@ -3,7 +3,7 @@
   "name": "agy-beautify",
   "repo": "hongyanmo/agy-beautify",
   "url": "https://github.com/hongyanmo/agy-beautify",
-  "category": "ide-extensions-cockpits",
+  "category": "desktop-workbenches-themes",
   "description_en": "Modular Antigravity 2.0 plugin offering 12 toggleable modules: Liquid Glass/light/dark themes, dual-layer plugin conflict detection, Token/USD/TTFT call-log monitor, Office preview, auto-compact, and no-TUN system proxy launcher.",
   "description_zh": "面向 Antigravity 2.0 的 12 模块可插拔美化与监控套件，提供液态玻璃主题、双层插件冲突检测、Token/首字 TTFT 调用监控、Office 预览、自动压缩与免 TUN 代理启动器。",
   "exclusivity_reason_en": "Installs as an Antigravity plugin.json package reading local Antigravity SQLite logs, resources/app.asar version metadata, and ~/.gemini/config/plugins.",

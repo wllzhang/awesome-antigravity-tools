@@ -3,7 +3,7 @@
   "name": "Compaction Guard",
   "repo": "Riho-He/antigravity-compaction-guard",
   "url": "https://github.com/Riho-He/antigravity-compaction-guard",
-  "category": "dedicated-gateways-migration",
+  "category": "performance-workflow-plugins",
   "description_en": "Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned /handoff relay preventing 300k+ TTFT cliffs and 30m+ KV-cache drops, with crash-safe ConversationService reconciliation and a local log benchmark.",
   "description_zh": "纯 Python 3.9+ 标准库零依赖上下文守护与 SHA-256 固定版本 /handoff 接力插件，在 260k/300k 首字延迟悬崖与 30 分钟缓存失效前预警，支持崩溃安全会话对账与只读本地日志自测报告卡。",
   "exclusivity_reason_en": "Built exclusively for Google Antigravity's native plugin.json manifest, PreInvocation/SessionStart lifecycle hooks, and local ConversationService session relay.",

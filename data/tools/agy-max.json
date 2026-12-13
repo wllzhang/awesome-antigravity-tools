@@ -3,7 +3,7 @@
   "name": "agy-max",
   "repo": "wangbingnan136/agy-max",
   "url": "https://github.com/wangbingnan136/agy-max",
-  "category": "ide-extensions-cockpits",
+  "category": "desktop-workbenches-themes",
   "description_en": "Modular Antigravity 2.0 plugin (macOS-tested; Win/Linux untested) combining agy-fast acceleration, 53-week token telemetry, dual-ring quota gauges, multilingual UI, Prism optics, SSH remote projects, and keyring switching.",
   "description_zh": "面向 Antigravity 2.0 的模块化工作台插件（macOS 实测，Win/Linux 未充分测试），集成 agy-fast 加速、53 周用量看板、双环额度监控、多语言汉化、光学主题、单窗口 SSH 远端工程与本地凭据库切换。",
   "exclusivity_reason_en": "Built natively on Antigravity plugin.json, hooks.json, mcp_config.json, sidePanelV2, local CDP mounting, and Antigravity SQLite/JSONL session stores.",

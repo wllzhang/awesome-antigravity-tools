@@ -3,7 +3,7 @@
   "name": "antigravity-plugin-context-mode",
   "repo": "Domush/antigravity-plugin-context-mode",
   "url": "https://github.com/Domush/antigravity-plugin-context-mode",
-  "category": "dedicated-gateways-migration",
+  "category": "performance-workflow-plugins",
   "description_en": "Zero-dependency local-first context compression plugin for Google Antigravity that intercepts verbose terminal output, build logs, and large files to cut prompt token bloat by over 90%.",
   "description_zh": "专为 Google Antigravity 打造的零依赖本地上下文压缩插件，自动拦截冗长终端输出、构建日志与大文件灌入历史会话，降低 90% 以上提示词 Token 膨胀。",
   "exclusivity_reason_en": "Built specifically as a Google Antigravity plugin with native lifecycle hooks targeting Antigravity conversation context windows.",

@@ -3,7 +3,7 @@
   "name": "antigravity-skill-porter",
   "repo": "Pranav-Nexus/antigravity-skill-porter",
   "url": "https://github.com/Pranav-Nexus/antigravity-skill-porter",
-  "category": "dedicated-gateways-migration",
+  "category": "network-fixes-utilities",
   "description_en": "CLI tool specifically adapting, wrapping, and validating external skills into native Antigravity plugins with `plugin.json` and tool name mapping.",
   "description_zh": "专门用于将外部技能代码适配并打包为规范 Antigravity 原生插件（自动补全 `plugin.json` 与生命周期配置）的转换脚手架。",
   "exclusivity_reason_en": "Targets Antigravity's native `plugin.json` manifest format and tool namespace mapping directly.",

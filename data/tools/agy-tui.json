@@ -3,7 +3,7 @@
   "name": "agy-tui",
   "repo": "jswysnemc/agy-tui",
   "url": "https://github.com/jswysnemc/agy-tui",
-  "category": "ide-extensions-cockpits",
+  "category": "cli-terminal-hud",
   "description_en": "Rust terminal TUI frontend for the official agy acp CLI featuring update_steps tracking, ask_question drawers, transcript.jsonl subagent monitoring, and theme customization.",
   "description_zh": "基于 Rust 的官方 agy acp 终端 TUI 前端，提供 update_steps 追踪、ask_question 抽屉、transcript.jsonl 子代理监控与多套主题配色。",
   "exclusivity_reason_en": "Zero-config frontend spawning agy acp directly, parsing Antigravity-specific update_steps, ask_question (elicitation/create), SKILL.md completions, and local subagent transcript.jsonl logs.",

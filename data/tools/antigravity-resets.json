@@ -3,7 +3,7 @@
   "name": "antigravity-resets",
   "repo": "NileDD/antigravity-resets",
   "url": "https://github.com/NileDD/antigravity-resets",
-  "category": "ide-extensions-cockpits",
+  "category": "quota-context-telemetry",
   "description_en": "Bilingual global quota reset telemetry dashboard for Google Antigravity with live stopwatch, 26-week heatmap, RSS/SVG badge, and email alerts.",
   "description_zh": "专为 Google Antigravity 打造的全球配额重置实时遥测面板，提供正向秒表、26 周热力图、RSS/SVG 徽章与邮件重置提醒。",
   "exclusivity_reason_en": "100% dedicated to tracking global Google Antigravity quota resets via official X signals, Cloudflare Workers AI semantic classification, and D1 telemetry.",

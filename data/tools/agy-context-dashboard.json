@@ -3,7 +3,7 @@
   "name": "agy-context-dashboard",
   "repo": "wycocoyu/agy-context-dashboard",
   "url": "https://github.com/wycocoyu/agy-context-dashboard",
-  "category": "ide-extensions-cockpits",
+  "category": "quota-context-telemetry",
   "description_en": "Antigravity Desktop 2.0, IDE, and CLI dashboard displaying 8-category context breakdown, token throughput, cache hit rate, 5-hour/weekly quotas, and optional non-invasive Chinese UI localization.",
   "description_zh": "面向 Antigravity Desktop 2.0、IDE 与 CLI 的上下文构成、Token 速率、缓存命中率与配额监控仪表盘，支持无侵入宿主界面汉化。",
   "exclusivity_reason_en": "Ships an Antigravity plugin.json sidecar attaching via local renderer CDP, a dedicated IDE .vsix extension, and CLI statusline reading local daemon quotas.",

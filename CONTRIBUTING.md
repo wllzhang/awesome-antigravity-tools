@@ -37,7 +37,7 @@ Every tool lives in its own small file under **`data/tools/<id>.json`**. You nev
      "name": "my-agy-tool",
      "repo": "owner/my-agy-tool",
      "url": "https://github.com/owner/my-agy-tool",
-     "category": "ide-extensions-cockpits",
+     "category": "desktop-workbenches-themes",
      "description_en": "Concise objective English description ending with a period.",
      "description_zh": "简明客观的中文描述，以中文句号结尾。",
      "exclusivity_reason_en": "Explain why it is built exclusively for Google Antigravity.",
@@ -50,7 +50,7 @@ Every tool lives in its own small file under **`data/tools/<id>.json`**. You nev
    ```
 
 3. Field rules:
-   - `category`: one of `official-cli-sdks`, `ide-extensions-cockpits`, `platform-fixes-runtime-patches`, `dedicated-gateways-migration`.
+   - `category`: one of `official-cli-sdks`, `desktop-workbenches-themes`, `localization-rtl`, `quota-context-telemetry`, `cli-terminal-hud`, `multi-account-managers`, `performance-workflow-plugins`, `acp-gateways-integrations`, `remote-control-im`, `network-fixes-utilities`.
    - `description_en`: 15–240 chars, starts uppercase, ends with `.`, and uses Markdown links `[label](https://...)` rather than bare URLs.
    - `description_zh`: 8–160 chars, ends with `。`.
    - **Do NOT edit generated files** (`data/tools.json`, `README.md`, `README.zh-CN.md`, `COMPARISON.md`, `data/badges/*`, `data/exports/*`, `docs/*`). PR CI runs an ephemeral sync check automatically, and merging to `main` automatically aggregates everything and deploys GitHub Pages.
@@ -61,7 +61,7 @@ Every tool lives in its own small file under **`data/tools/<id>.json`**. You nev
 ```bash
 python scripts/aat_cli.py add \
   --repo "owner/repo" \
-  --category "ide-extensions-cockpits" \
+  --category "desktop-workbenches-themes" \
   --desc-en "Concise objective English description ending with a period." \
   --desc-zh "简明客观的中文描述，以中文句号结尾。" \
   --reason-en "Explain why it is built exclusively for Google Antigravity." \

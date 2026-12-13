@@ -34,9 +34,15 @@ body:
       description: Select the canonical catalog category.
       options:
         - "Official CLI & SDKs"
-        - "IDE Extensions & Cockpits"
-        - "Platform Fixes & Runtime Patches"
-        - "Dedicated Gateways, ACP Adapters & Migration Tooling"
+        - "Desktop Workbenches & Themes"
+        - "Localization & RTL Patches"
+        - "Quota, Context & Usage Telemetry"
+        - "CLI Statuslines & TUI"
+        - "Multi-Account Managers"
+        - "Performance, Context & Workflow"
+        - "ACP Gateways & Client Integrations"
+        - "Remote Control & IM Workbenches"
+        - "Proxy, System Fixes & Utilities"
     validations:
       required: true
 

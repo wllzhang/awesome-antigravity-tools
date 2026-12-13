@@ -319,7 +319,7 @@ def render_aat_commands(candidates: list[dict[str, Any]]) -> str:
                     f"# {c['full_name']} (score={c['score']}, stars={c['stars']}, pushed={c['pushed_at']})",
                     "python scripts/aat_cli.py add \\",
                     f"  --repo \"{repo_safe}\" \\",
-                    "  --category \"ide-extensions-cockpits\" \\",
+                    "  --category \"desktop-workbenches-themes\" \\",
                     f"  --desc-en \"{desc_safe}\" \\",
                     "  --desc-zh \"专为 Google Antigravity 打造的工程工具。\" \\",
                     "  --reason-en \"Built exclusively for Google Antigravity runtime workflows.\" \\",

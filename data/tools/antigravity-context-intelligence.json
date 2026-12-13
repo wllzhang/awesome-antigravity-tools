@@ -3,7 +3,7 @@
   "name": "Antigravity Context Intelligence",
   "repo": "souhhcong/antigravity-context-intelligence",
   "url": "https://github.com/souhhcong/antigravity-context-intelligence",
-  "category": "ide-extensions-cockpits",
+  "category": "quota-context-telemetry",
   "description_en": "Antigravity Desktop 2.0, CLI, and IDE context monitor with a 10-category token breakdown, cache hit rate and miss causes, learned compaction thresholds, session cost and quota, and a 4-tab agy TUI, using 0 extra LLM tokens.",
   "description_zh": "面向 Antigravity Desktop 2.0、CLI 与 IDE 的上下文监控：10 类 Token 拆分、缓存命中率与未命中原因、自学习压缩阈值、会话成本与配额、4 标签页 agy TUI，默认遥测零额外 LLM Token。",
   "exclusivity_reason_en": "Ships an Antigravity plugin.json UI sidecar with skills and hooks, an agy CLI statusLine and TUI, and an Antigravity IDE extension, all reading local Antigravity session data.",

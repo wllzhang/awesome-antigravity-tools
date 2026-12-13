@@ -3,7 +3,7 @@
   "name": "paseo-agy-acp",
   "repo": "tiezbro/paseo-agy-acp",
   "url": "https://github.com/tiezbro/paseo-agy-acp",
-  "category": "dedicated-gateways-migration",
+  "category": "acp-gateways-integrations",
   "description_en": "Apache-2.0 Paseo provider powered by the official `agy acp` kernel enabling dual Antigravity Pro account coexistence, mode mapping, admission queuing, and skill discovery.",
   "description_zh": "基于官方 `agy acp` 内核的 Apache-2.0 Paseo 适配器，支持与内置客户端共存登录第二个 Antigravity Pro 账号、模式映射与技能发现。",
   "exclusivity_reason_en": "Built directly on Google Antigravity's official agy acp kernel to isolate secondary Antigravity Pro credentials in Paseo.",

@@ -3,7 +3,7 @@
   "name": "chuanban-antigravity-theme-patch",
   "repo": "Anarcadia/chuanban-antigravity-theme-patch",
   "url": "https://github.com/Anarcadia/chuanban-antigravity-theme-patch",
-  "category": "platform-fixes-runtime-patches",
+  "category": "desktop-workbenches-themes",
   "description_en": "Non-invasive loopback CDP runtime patch for Antigravity Desktop 2.0 adding theme presets, CJK/serif typography, 2,371 Chinese UI translations, and read-only SQLite token telemetry without modifying app.asar.",
   "description_zh": "面向 Antigravity 桌面版的无侵入本地 CDP 运行时补丁，提供多套配色主题、字体混排优化、2,371 条中文界面汉化及本地 SQLite 只读 Token 统计，不修改 app.asar。",
   "exclusivity_reason_en": "Injects CSS, DOM localization, and read-only SQLite session telemetry into Antigravity Desktop 2.0 (2.34.0-2.36.0+) over loopback CDP (127.0.0.1) without altering app.asar.",

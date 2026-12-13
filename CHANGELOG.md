@@ -2,6 +2,23 @@
 
 All notable changes to **awesome-antigravity-tools** are documented in this file.
 
+## [2.3.0] - 2026-12-14
+
+A major usability, taxonomy, and contributor-experience upgrade focused on zero-conflict concurrent PRs, 10 scenario-driven categories, and a lean 3-workflow CI architecture.
+
+### Added
+- **One-Tool-One-File Catalog Architecture (`data/categories.json` + `data/tools/<id>.json`)**: Split canonical catalog sources into 54 independent per-tool JSON files so concurrent Pull Requests never conflict on a shared monolith. `data/tools.json`, bilingual READMEs, badges, exports, and the GitHub Pages web bundle are deterministically assembled and synced automatically on merge via `.github/workflows/pages.yml`.
+- **10 Scenario-Driven Categories**: Replaced the 4 broad buckets with 10 clean Jobs-To-Be-Done categories (`official-cli-sdks`, `desktop-workbenches-themes`, `localization-rtl`, `quota-context-telemetry`, `cli-terminal-hud`, `multi-account-managers`, `performance-workflow-plugins`, `acp-gateways-integrations`, `remote-control-im`, and `network-fixes-utilities`).
+- **Curated 6 Verified Antigravity-Exclusive Additions**: Added `antigravity-langpack`, `antigravity-plugin-context-mode`, `antigrative-dashboard`, `Antigravity-agy-cmd`, `agy-family`, and `agy-bot`.
+- **Expanded Exclusions Ledger (`data/exclusions.json`, 26 → 34 Entries)**: Recorded 4 high-star policy rejections (`antigravity-hakimi`, `Antigravity-jailbreak`, `eligibility-antigravity-patcher`, `agy-swap`) and 4 pruned legacy entries.
+
+### Changed
+- **Catalog Quality Audit & Entry Refreshes (55 → 54 Tools, Avg Health Score 89.0 → 90.6/100)**: Pruned 7 stale, superseded, or low-signal entries (`Antigravity-zh-CN`, `antigravity-acp`, `vscode-antigravity-backend-fix`, `agy-desktop-exo`, `paragravity`, `gravity-hud`, `agy-meme`), refreshed `WhiteBr1ck/agy-powertools` to its v2.20.6 feature set, and incorporated PR #11 (`wassim-azi/agy-powerline` website link with MD034-compliant Markdown formatting).
+- **Frictionless PR CI & Auto-Sync Pipeline**: `.github/workflows/lint-and-links.yml` validates per-tool JSON files and runs an ephemeral `aat_cli.py sync` preview before running tests and Markdown lint; `.github/workflows/pages.yml` automatically commits assembled artifacts (`[skip ci]`) and deploys GitHub Pages upon merge.
+
+### Removed
+- **Unused Packaging, MCP Server, Plugin Shell & Redundant Workflows**: Removed unused `pyproject.toml`, `setup.py`, `MANIFEST.in`, `mcp_config.json`, `plugin.json`, `Makefile`, `scripts/dev.ps1`, `scripts/mcp_server.py`, `tests/test_mcp_server.py`, `skills/`, `.github/workflows/discovery-radar.yml`, and `.github/workflows/submission-triage.yml` (net -1,415 lines).
+
 ## [2.2.0] - 2026-12-01
 
 A major ecosystem catalog expansion, curatorial policy hardening, self-contained PyPI wheel distribution, and CI Node 24 modernization release.

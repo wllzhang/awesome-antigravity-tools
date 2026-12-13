@@ -3,7 +3,7 @@
   "name": "antigravity-panel",
   "repo": "n2ns/antigravity-panel",
   "url": "https://github.com/n2ns/antigravity-panel",
-  "category": "ide-extensions-cockpits",
+  "category": "quota-context-telemetry",
   "description_en": "Quota monitor and cache manager for Google Antigravity IDE tracking Gemini, Claude, and GPT limits with usage trend analytics.",
   "description_zh": "专为 Google Antigravity IDE 打造的配额监控与缓存管理面板，支持多模型额度、周限额与趋势统计。",
   "exclusivity_reason_en": "Reads Google Antigravity IDE local quota telemetry and cache directories directly.",

@@ -37,7 +37,7 @@
      "name": "my-agy-tool",
      "repo": "owner/my-agy-tool",
      "url": "https://github.com/owner/my-agy-tool",
-     "category": "ide-extensions-cockpits",
+     "category": "desktop-workbenches-themes",
      "description_en": "Concise objective English description ending with a period.",
      "description_zh": "简明客观的中文描述，以中文句号结尾。",
      "exclusivity_reason_en": "Explain why it is built exclusively for Google Antigravity.",
@@ -50,7 +50,7 @@
    ```
 
 3. 字段要求：
-   - `category` 可选值：`official-cli-sdks`、`ide-extensions-cockpits`、`platform-fixes-runtime-patches`、`dedicated-gateways-migration`。
+   - `category` 可选值：`official-cli-sdks`、`desktop-workbenches-themes`、`localization-rtl`、`quota-context-telemetry`、`cli-terminal-hud`、`multi-account-managers`、`performance-workflow-plugins`、`acp-gateways-integrations`、`remote-control-im`、`network-fixes-utilities`。
    - `description_en`：15–240 字符，大写开头、英文句号 `.` 结尾；如含网址请写成 Markdown 链接 `[文本](https://...)`（不要写裸链接）。
    - `description_zh`：8–160 字符，以中文句号 `。` 结尾。
    - **请勿手动修改派生文件**（`data/tools.json`、`README.md`、`README.zh-CN.md`、`COMPARISON.md`、`data/badges/*`、`data/exports/*`、`docs/*`）。PR 阶段 CI 会自动虚拟聚合校验，**合并进 `main` 后 GitHub Actions 会自动聚合排序并同步中英文 README 与网页站点**。
@@ -61,7 +61,7 @@
 ```bash
 python scripts/aat_cli.py add \
   --repo "owner/repo" \
-  --category "ide-extensions-cockpits" \
+  --category "desktop-workbenches-themes" \
   --desc-en "Concise objective English description ending with a period." \
   --desc-zh "简明客观的中文描述，以中文句号结尾。" \
   --reason-en "Explain why it is built exclusively for Google Antigravity." \

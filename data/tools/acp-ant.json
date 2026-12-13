@@ -3,7 +3,7 @@
   "name": "ACP-Ant",
   "repo": "czg86389-hub/ACP-Ant",
   "url": "https://github.com/czg86389-hub/ACP-Ant",
-  "category": "dedicated-gateways-migration",
+  "category": "acp-gateways-integrations",
   "description_en": "OpenAI and Anthropic compatible API server bridging Google's official Antigravity CLI over ACP with per-account proxy and tool-calling support.",
   "description_zh": "基于 Google 官方 Antigravity CLI ACP 协议构建的 OpenAI/Anthropic 兼容 API 服务，支持多账号独立代理与工具调用。",
   "exclusivity_reason_en": "Drives Google's official `agy` CLI strictly through its Agent Client Protocol interface.",

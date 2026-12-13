@@ -3,7 +3,7 @@
   "name": "agy-switcher",
   "repo": "ParsifalC/agy-switcher",
   "url": "https://github.com/ParsifalC/agy-switcher",
-  "category": "ide-extensions-cockpits",
+  "category": "multi-account-managers",
   "description_en": "Pure-local Swift CLI for switching Google Antigravity Desktop 2.x accounts (macOS & Windows) with zero network calls, non-revoking add, Keychain/DPAPI vaults, transactional rollback, and encrypted export/import.",
   "description_zh": "面向 Google Antigravity Desktop 2.x 的纯本地 Swift CLI 多账号切换工具（macOS / Windows），零网络请求、无号池不分发，支持无损添号、Keychain/DPAPI 加密、事务回滚与跨设备迁移。",
   "exclusivity_reason_en": "Purpose-built for Google Antigravity Desktop 2.x credential stores (macOS Keychain gemini/antigravity, Windows Credential Manager gemini:antigravity, jetski-standalone-oauth-token) and language_server lifecycle.",

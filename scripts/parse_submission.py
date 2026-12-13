@@ -33,6 +33,16 @@ GITHUB_URL_RE = re.compile(r"https?://(?:www\.)?github\.com/([A-Za-z0-9_.-]+)/([
 
 CATEGORY_ALIASES = {
     "official cli & sdks": "official-cli-sdks",
+    "desktop workbenches & themes": "desktop-workbenches-themes",
+    "localization & rtl patches": "localization-rtl",
+    "quota, context & usage telemetry": "quota-context-telemetry",
+    "cli statuslines & tui": "cli-terminal-hud",
+    "multi-account managers": "multi-account-managers",
+    "performance, context & workflow": "performance-workflow-plugins",
+    "acp gateways & client integrations": "acp-gateways-integrations",
+    "remote control & im workbenches": "remote-control-im",
+    "proxy, system fixes & utilities": "network-fixes-utilities",
+    # Legacy aliases preserved for backward compatibility
     "ide extensions & cockpits": "ide-extensions-cockpits",
     "ide extensions & huds": "ide-extensions-cockpits",
     "platform fixes & runtime patches": "platform-fixes-runtime-patches",

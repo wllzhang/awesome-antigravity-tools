@@ -3,7 +3,7 @@
   "name": "antigravity-mcp-doctor",
   "repo": "devloper961-maker/antigravity-mcp-doctor",
   "url": "https://github.com/devloper961-maker/antigravity-mcp-doctor",
-  "category": "dedicated-gateways-migration",
+  "category": "network-fixes-utilities",
   "description_en": "Zero-dependency CLI that finds every Antigravity MCP config, validates it, live-probes servers with a real initialize/tools/list handshake, and migrates Cursor, Claude and VS Code configs into mcp_config.json.",
   "description_zh": "零依赖 CLI：定位并校验 Antigravity MCP 配置，以真实 initialize/tools/list 握手实测每个服务器，并将 Cursor、Claude 与 VS Code 配置迁移为 mcp_config.json。",
   "exclusivity_reason_en": "Built for Antigravity's documented config paths, mcpServers schema and serverUrl transport; it validates and migrates configs for Antigravity's MCP surface rather than wrapping a generic MCP API.",

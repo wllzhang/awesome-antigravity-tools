@@ -6,33 +6,81 @@
       "id": "official-cli-sdks",
       "icon": "🚀",
       "name_en": "Official CLI & SDKs",
-      "name_zh": "官方 CLI 与开发套件",
+      "name_zh": "官方套件",
       "description_en": "First-party command-line harnesses, SDKs, and official plugins maintained by Google (`google-antigravity` and `google-deepmind`) for terminal workflows and programmatic agent orchestration.",
-      "description_zh": "由 Google 官方（`google-antigravity` 与 `google-deepmind`）维护的终端命令行工具、SDK 与官方原生插件，支持命令行编排与程序化 Agent 开发。"
+      "description_zh": "由 Google 官方（`google-antigravity` 与 `google-deepmind`）维护的终端命令行工具、SDK 与官方原生插件。"
     },
     {
-      "id": "ide-extensions-cockpits",
-      "icon": "🖥️",
-      "name_en": "IDE Extensions & Cockpits",
-      "name_zh": "IDE 扩展与专属控制台",
-      "description_en": "Extensions and desktop applications designed exclusively to monitor Antigravity model quotas, manage accounts, and provide HUD telemetry.",
-      "description_zh": "专为 Antigravity 模型配额监控、状态栏倒计时与账号管理打造的桌面应用与扩展。"
+      "id": "desktop-workbenches-themes",
+      "icon": "🎨",
+      "name_en": "Desktop Workbenches & Themes",
+      "name_zh": "桌面工作台与主题",
+      "description_en": "All-in-one Antigravity Desktop 2.0 enhancement plugins, optical and Codex-style UI themes, typography tweaks, and community plugin marketplaces.",
+      "description_zh": "面向 Antigravity Desktop 2.0 的全能工作台增强插件、光学与 Codex 风格主题皮肤及社区插件市场。"
     },
     {
-      "id": "platform-fixes-runtime-patches",
-      "icon": "🔧",
-      "name_en": "Platform Fixes & Runtime Patches",
-      "name_zh": "平台补丁与底层运行时修复",
-      "description_en": "System-level hotfixes, localization injectors, network bridges, and patches solving core Antigravity bugs and OS runtime limitations.",
-      "description_zh": "正面攻克 Antigravity 官方客户端特定缺陷、汉化注入、无 TUN 代理、符号链接失效与进程死锁的底层工具。"
+      "id": "localization-rtl",
+      "icon": "🌐",
+      "name_en": "Localization & RTL Patches",
+      "name_zh": "多语言本地化与排版",
+      "description_en": "Zero-ASAR-patch multilingual UI packs, Simplified and Traditional Chinese localization engines, and Right-to-Left (RTL) bidirectional layout patches for Antigravity Desktop, IDE, and VS Code.",
+      "description_zh": "面向 Antigravity 桌面端、IDE 与 VS Code 的零补丁多语言包、简繁中文汉化引擎及 RTL 双向文字排版补丁。"
     },
     {
-      "id": "dedicated-gateways-migration",
+      "id": "quota-context-telemetry",
+      "icon": "📊",
+      "name_en": "Quota, Context & Usage Telemetry",
+      "name_zh": "配额与上下文监控",
+      "description_en": "Dedicated HUDs, dashboards, and IDE extensions tracking 5-hour/weekly model quotas, context window breakdowns, prompt cache hit rates, family-group pools, and reset cycles.",
+      "description_zh": "专注于 5 小时/周模型配额、上下文占用拆解、提示词缓存命中率、家庭组用量核算与重置追踪的监控面板与 HUD。"
+    },
+    {
+      "id": "cli-terminal-hud",
+      "icon": "💻",
+      "name_en": "CLI Statuslines & TUI",
+      "name_zh": "CLI 终端状态栏与 TUI",
+      "description_en": "Native terminal statuslines, Powerline quota pacing meters, and rich TUI frontends built exclusively for the official `agy` CLI and `agy acp`.",
+      "description_zh": "专为官方 `agy` 终端命令行打造的 Powerline 状态栏、配额节奏指示器与交互式 TUI 前端。"
+    },
+    {
+      "id": "multi-account-managers",
+      "icon": "👥",
+      "name_en": "Multi-Account Managers",
+      "name_zh": "多账号管理与切换",
+      "description_en": "Desktop apps, tray utilities, and local Keychain/DPAPI CLIs for managing and switching Google accounts cleanly across Antigravity Desktop, IDE, and `agy` CLI.",
+      "description_zh": "支持跨 Antigravity 桌面端、IDE 与 `agy` CLI 的本地多账号凭据隔离、安全切号与同步管理工具。"
+    },
+    {
+      "id": "performance-workflow-plugins",
+      "icon": "⚡",
+      "name_en": "Performance, Context & Workflow",
+      "name_zh": "性能加速与工作流插件",
+      "description_en": "Native Antigravity plugins and lifecycle hooks that cut prompt token bloat, keep KV prompt caches warm, guard against compaction cliffs, and automate multi-agent routing and retries.",
+      "description_zh": "原生提效引擎插件与生命周期钩子，涵盖 MCP 回合加速、KV 缓存保活、上下文压缩降噪、自动 Boost 路由与防压缩悬崖接力。"
+    },
+    {
+      "id": "acp-gateways-integrations",
       "icon": "🔌",
-      "name_en": "Dedicated Gateways, ACP Adapters & Migration Tooling",
-      "name_zh": "专用网关、ACP 适配器与迁移工具",
-      "description_en": "Engineering utilities built around the official Antigravity Agent Client Protocol (`agy acp`), native plugin specifications (`plugin.json`), and companion Google AI (Flow) media API gateways.",
-      "description_zh": "围绕 Antigravity 官方核心协议（`agy acp`）、原生插件规范（`plugin.json`）以及 Google AI（Flow）生态配套媒体网关打造的高性能工程工具。"
+      "name_en": "ACP Gateways & Client Integrations",
+      "name_zh": "ACP 网关与外部客户端集成",
+      "description_en": "Compliant OpenAI/Anthropic API gateways, Enterprise Gateway (`genai`) proxies, external ACP host providers (OpenCode, Paseo, Pi, AstrBot), and companion Google Flow media gateways.",
+      "description_zh": "基于官方 `agy acp` / Enterprise Gateway (`genai`) 协议构建的 API 网关、OpenCode/Paseo/Pi/AstrBot 外部宿主适配器及 Google Flow 配套媒体网关。"
+    },
+    {
+      "id": "remote-control-im",
+      "icon": "📱",
+      "name_en": "Remote Control & IM Workbenches",
+      "name_zh": "远程控制与 IM 协作",
+      "description_en": "Self-hosted mobile PWAs, Telegram-style multi-agent IM sidecars, and messaging bridges for monitoring and controlling local Antigravity sessions from anywhere.",
+      "description_zh": "自托管移动端 PWA 伴侣、内置多智能体 Telegram 风格 IM 工作台及企微等远程会话控制桥接工具。"
+    },
+    {
+      "id": "network-fixes-utilities",
+      "icon": "🔧",
+      "name_en": "Proxy, System Fixes & Utilities",
+      "name_zh": "网络代理、底层修复与开发工具",
+      "description_en": "Targeted OS-level runtime fixes and developer utilities covering Windows non-TUN DLL proxies, NTFS junction/hardlink skill discovery bridges, MCP diagnostics, and plugin migration.",
+      "description_zh": "攻克底层系统与运维痛点的工程工具，包括 Windows 免 TUN 代理注入、NTFS 联接/硬链接技能修复、MCP 诊断与原生插件转换脚手架。"
     }
   ]
 }

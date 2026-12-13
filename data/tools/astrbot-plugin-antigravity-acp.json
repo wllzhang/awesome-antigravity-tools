@@ -3,7 +3,7 @@
   "name": "astrbot_plugin_antigravity_acp",
   "repo": "sl251/astrbot_plugin_antigravity_acp",
   "url": "https://github.com/sl251/astrbot_plugin_antigravity_acp",
-  "category": "dedicated-gateways-migration",
+  "category": "acp-gateways-integrations",
   "description_en": "AstrBot native model provider plugin bridging the official agy acp stdio protocol with thinking levels, MCP tool calls, vision input, and a WebUI diagnostics panel.",
   "description_zh": "将官方 agy acp stdio 协议接入 AstrBot 的原生模型提供商插件，支持思考档位、MCP 工具调用、图像输入与 WebUI 运行监控面板。",
   "exclusivity_reason_en": "Communicates exclusively with the local official agy CLI via stdio ACP protocol, bridging AstrBot chat, vision, and tool calls without OAuth extraction or account rotation.",

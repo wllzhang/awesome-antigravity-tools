@@ -3,7 +3,7 @@
   "name": "AntigravityManager",
   "repo": "Draculabo/AntigravityManager",
   "url": "https://github.com/Draculabo/AntigravityManager",
-  "category": "ide-extensions-cockpits",
+  "category": "multi-account-managers",
   "description_en": "Desktop application for managing Google accounts across Antigravity Classic, Antigravity IDE, and `agy` CLI with real-time quota views.",
   "description_zh": "面向 Antigravity Classic、Antigravity IDE 与 `agy` CLI 的多客户端账号管理桌面端，支持实时配额查看与无缝切换。",
   "exclusivity_reason_en": "Built specifically around Antigravity Classic, Antigravity IDE, and `agy` CLI local account and quota storage.",

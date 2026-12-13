@@ -3,7 +3,7 @@
   "name": "vscode-antigravity-cockpit",
   "repo": "jlcodes99/vscode-antigravity-cockpit",
   "url": "https://github.com/jlcodes99/vscode-antigravity-cockpit",
-  "category": "ide-extensions-cockpits",
+  "category": "quota-context-telemetry",
   "description_en": "VS Code extension for real-time Antigravity model quota tracking, status bar countdowns, multi-model pinning, and capability HUDs.",
   "description_zh": "Antigravity 标杆级 VS Code 扩展，支持多模型配额实时监控、状态栏倒计时提示、多模型置顶及模型能力 HUD。",
   "exclusivity_reason_en": "Purpose-built HUD and quota dashboard tailored exclusively to Antigravity's model catalog and reset windows.",

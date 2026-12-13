@@ -3,7 +3,7 @@
   "name": "opencode-antigravity-acp",
   "repo": "system1970/opencode-antigravity-acp",
   "url": "https://github.com/system1970/opencode-antigravity-acp",
-  "category": "dedicated-gateways-migration",
+  "category": "acp-gateways-integrations",
   "description_en": "OpenCode Desktop and CLI plugin connecting Antigravity models via the official agy acp stdio protocol with Code Mode MCP, Pure ACP opt-out, and plain-text cross-model handoff.",
   "description_zh": "面向 OpenCode 桌面端与 CLI 的插件，通过官方 agy acp stdio 协议接入 Antigravity 模型，支持 Code Mode、Pure ACP 与纯文本跨模型上下文交接。",
   "exclusivity_reason_en": "Spawns the official local agy acp --stdio --process-per-session binary with ACP authenticate() and session/new lifecycle without token extraction or header spoofing.",

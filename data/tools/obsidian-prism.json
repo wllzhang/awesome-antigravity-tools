@@ -3,7 +3,7 @@
   "name": "obsidian-prism",
   "repo": "RMvdesi/obsidian-prism",
   "url": "https://github.com/RMvdesi/obsidian-prism",
-  "category": "ide-extensions-cockpits",
+  "category": "desktop-workbenches-themes",
   "description_en": "Optical UI suite for Google Antigravity Desktop featuring WebGL2 prism themes, damped-spring motion, a 512K context vial, reasoning slider, and pixel mascots.",
   "description_zh": "专为 Google Antigravity 桌面端打造的原生光学界面套件，内置四套深浅棱镜主题、512K 呼吸上下文试管、推理档位滑块与像素桌宠。",
   "exclusivity_reason_en": "Targets Google Antigravity Desktop's workbench DOM, plugin.json sidecars, and reasoning level controls directly.",
