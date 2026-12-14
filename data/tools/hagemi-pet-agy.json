@@ -1,0 +1,25 @@
+{
+  "id": "hagemi-pet-agy",
+  "name": "Hagemi Pet for Antigravity",
+  "repo": "KCFindstr/hagemi-pet-agy",
+  "url": "https://github.com/KCFindstr/hagemi-pet-agy",
+  "category": "desktop-workbenches-themes",
+  "description_en": "Native Antigravity Desktop companion pet plugin and sidecar that animates live agent actions inside your window, waves when agents await input, and chats via your existing Antigravity models with zero extra API keys.",
+  "description_zh": "专为 Antigravity 桌面端打造的原生伴生桌宠插件，实时演绎智能体读写代码、执行命令与绘图动作，卡住待确认时主动招手提醒，并复用现有 Antigravity 模型对话。",
+  "exclusivity_reason_en": "Built exclusively on Antigravity Desktop `plugin.json`, sidecar hooks, and native Antigravity model routing.",
+  "exclusivity_reason_zh": "基于 Antigravity 桌面端原生 `plugin.json`、Sidecar 进程与内置模型路由机制开发。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "JavaScript",
+    "Desktop",
+    "Plugin",
+    "Sidecar",
+    "UX"
+  ],
+  "install_hint": "Install via Antigravity plugin directory per repository README",
+  "added_at": "2026-12-14"
+}

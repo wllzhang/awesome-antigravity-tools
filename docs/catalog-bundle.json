@@ -1,31 +1,31 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-13T16:55:50Z",
+  "generated_at": "2026-12-14T14:28:59Z",
   "repository": "wllzhang/awesome-antigravity-tools",
   "site_url": "https://wllzhang.github.io/awesome-antigravity-tools/",
   "summary": {
-    "total_tools": 54,
+    "total_tools": 62,
     "total_categories": 10,
-    "healthy_tools": 54,
+    "healthy_tools": 62,
     "health_ratio_pct": 100.0,
-    "total_stars": 101702,
-    "total_forks": 9530,
-    "average_health_score": 90.6,
+    "total_stars": 105033,
+    "total_forks": 9702,
+    "average_health_score": 90.2,
     "by_status": {
-      "HEALTHY": 54
+      "HEALTHY": 62
     },
     "by_language": [
       {
         "name": "JavaScript",
-        "count": 26
+        "count": 29
       },
       {
         "name": "TypeScript",
-        "count": 11
+        "count": 14
       },
       {
         "name": "Python",
-        "count": 7
+        "count": 9
       },
       {
         "name": "Rust",
@@ -55,19 +55,19 @@
     "by_platform": [
       {
         "name": "macOS",
-        "count": 41
+        "count": 49
       },
       {
         "name": "Windows",
-        "count": 39
+        "count": 47
       },
       {
         "name": "Linux",
-        "count": 38
+        "count": 45
       },
       {
         "name": "Antigravity IDE",
-        "count": 15
+        "count": 16
       },
       {
         "name": "Cross-Platform",
@@ -89,14 +89,26 @@
     "top_tags": [
       {
         "name": "Plugin",
-        "count": 20
+        "count": 23
       },
       {
         "name": "Desktop",
-        "count": 17
+        "count": 22
+      },
+      {
+        "name": "TypeScript",
+        "count": 15
       },
       {
         "name": "Quota",
+        "count": 13
+      },
+      {
+        "name": "JavaScript",
+        "count": 13
+      },
+      {
+        "name": "ACP",
         "count": 13
       },
       {
@@ -104,20 +116,12 @@
         "count": 12
       },
       {
-        "name": "JavaScript",
-        "count": 12
-      },
-      {
-        "name": "TypeScript",
-        "count": 12
-      },
-      {
-        "name": "ACP",
-        "count": 10
-      },
-      {
         "name": "Localization",
-        "count": 9
+        "count": 11
+      },
+      {
+        "name": "Python",
+        "count": 8
       },
       {
         "name": "Telemetry",
@@ -128,24 +132,20 @@
         "count": 8
       },
       {
-        "name": "Python",
-        "count": 6
-      },
-      {
-        "name": "Rust",
+        "name": "MCP",
         "count": 5
       },
       {
         "name": "Node.js",
-        "count": 4
+        "count": 5
       },
       {
         "name": "Patch",
-        "count": 4
+        "count": 5
       },
       {
-        "name": "VS Code",
-        "count": 4
+        "name": "Rust",
+        "count": 5
       }
     ]
   },
@@ -258,14 +258,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 84,
-        "stars": 3677,
-        "forks": 317,
-        "open_issues": 1817,
+        "stars": 3701,
+        "forks": 318,
+        "open_issues": 1841,
         "language": null,
         "license": null,
         "latest_release": "1.5.30",
         "pushed_at": "2026-12-12T08:02:15Z",
-        "days_inactive": 1
+        "days_inactive": 2
       }
     },
     {
@@ -292,8 +292,8 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 4567,
-        "forks": 1760,
+        "stars": 4587,
+        "forks": 1767,
         "open_issues": 39,
         "language": "Python",
         "license": "Apache-2.0",
@@ -330,14 +330,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 566,
+        "stars": 572,
         "forks": 53,
         "open_issues": 10,
         "language": "Python",
         "license": "Apache-2.0",
         "latest_release": null,
-        "pushed_at": "2026-12-12T01:57:53Z",
-        "days_inactive": 1
+        "pushed_at": "2026-12-14T04:34:38Z",
+        "days_inactive": 0
       }
     },
     {
@@ -367,14 +367,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 202,
+        "stars": 215,
         "forks": 8,
-        "open_issues": 4,
+        "open_issues": 5,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v2.3.2",
-        "pushed_at": "2026-12-12T07:59:49Z",
-        "days_inactive": 1
+        "latest_release": "v2.3.3",
+        "pushed_at": "2026-12-14T10:04:44Z",
+        "days_inactive": 0
       }
     },
     {
@@ -404,14 +404,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 83,
-        "stars": 115,
+        "stars": 117,
         "forks": 4,
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.2.2",
         "pushed_at": "2026-12-09T01:37:12Z",
-        "days_inactive": 4
+        "days_inactive": 5
       }
     },
     {
@@ -442,12 +442,12 @@
         "status": "HEALTHY",
         "health_score": 93,
         "stars": 244,
-        "forks": 10,
-        "open_issues": 1,
+        "forks": 11,
+        "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.6.0",
-        "pushed_at": "2026-12-13T08:48:38Z",
+        "latest_release": "v1.6.1",
+        "pushed_at": "2026-12-14T12:31:41Z",
         "days_inactive": 0
       }
     },
@@ -479,13 +479,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 6366,
-        "forks": 341,
-        "open_issues": 11,
+        "stars": 6455,
+        "forks": 347,
+        "open_issues": 27,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.20.6",
-        "pushed_at": "2026-12-13T11:51:23Z",
+        "pushed_at": "2026-12-14T13:52:41Z",
         "days_inactive": 0
       }
     },
@@ -517,14 +517,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 997,
+        "stars": 1013,
         "forks": 50,
         "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.5.11",
-        "pushed_at": "2026-12-11T03:59:00Z",
-        "days_inactive": 2
+        "latest_release": "v1.5.12",
+        "pushed_at": "2026-12-14T06:44:23Z",
+        "days_inactive": 0
       }
     },
     {
@@ -555,13 +555,50 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 1207,
+        "stars": 1212,
         "forks": 67,
         "open_issues": 3,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v6.3.16",
         "pushed_at": "2026-12-12T09:58:54Z",
+        "days_inactive": 2
+      }
+    },
+    {
+      "id": "hagemi-pet-agy",
+      "name": "Hagemi Pet for Antigravity",
+      "repo": "KCFindstr/hagemi-pet-agy",
+      "url": "https://github.com/KCFindstr/hagemi-pet-agy",
+      "category": "desktop-workbenches-themes",
+      "description_en": "Native Antigravity Desktop companion pet plugin and sidecar that animates live agent actions inside your window, waves when agents await input, and chats via your existing Antigravity models with zero extra API keys.",
+      "description_zh": "专为 Antigravity 桌面端打造的原生伴生桌宠插件，实时演绎智能体读写代码、执行命令与绘图动作，卡住待确认时主动招手提醒，并复用现有 Antigravity 模型对话。",
+      "exclusivity_reason_en": "Built exclusively on Antigravity Desktop `plugin.json`, sidecar hooks, and native Antigravity model routing.",
+      "exclusivity_reason_zh": "基于 Antigravity 桌面端原生 `plugin.json`、Sidecar 进程与内置模型路由机制开发。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "JavaScript",
+        "Desktop",
+        "Plugin",
+        "Sidecar",
+        "UX"
+      ],
+      "install_hint": "Install via Antigravity plugin directory per repository README",
+      "added_at": "2026-12-14",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 76,
+        "stars": 84,
+        "forks": 10,
+        "open_issues": 2,
+        "language": "JavaScript",
+        "license": "NOASSERTION",
+        "latest_release": "v0.2.6",
+        "pushed_at": "2026-12-13T00:55:05Z",
         "days_inactive": 1
       }
     },
@@ -592,14 +629,51 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 5559,
-        "forks": 259,
-        "open_issues": 42,
+        "stars": 5621,
+        "forks": 264,
+        "open_issues": 48,
         "language": "JavaScript",
         "license": "GPL-3.0",
         "latest_release": "v1.0.9",
-        "pushed_at": "2026-12-13T11:46:04Z",
+        "pushed_at": "2026-12-14T10:20:29Z",
         "days_inactive": 0
+      }
+    },
+    {
+      "id": "qiaomu-ui-learn-agy",
+      "name": "qiaomu-ui-learn-agy",
+      "repo": "joeseesun/qiaomu-ui-learn-agy",
+      "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
+      "category": "desktop-workbenches-themes",
+      "description_en": "Native Antigravity MCP App side-pane plugin bundling 13,500+ real UI design references, 62 bilingual interactive component specimens, 44 visual style systems, and one-click Vibe Coding replication briefs.",
+      "description_zh": "原生 Antigravity MCP App 侧边栏插件，内置 13,500+ 真实 UI 设计参考、62 个交互组件词典、44 种视觉风格体系与一键复刻 Prompt 工作台。",
+      "exclusivity_reason_en": "Packaged as a dedicated Antigravity `plugin.json` and `mcp_config.json` MCP App plugin targeting the Antigravity side pane.",
+      "exclusivity_reason_zh": "以原生 Antigravity `plugin.json` 与 `mcp_config.json` MCP App 规范封装，专供 Antigravity 侧边栏交互使用。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "TypeScript",
+        "Plugin",
+        "MCP",
+        "UI-Design",
+        "Desktop"
+      ],
+      "install_hint": "Install as an Antigravity plugin via repository README (`npm run check` verifies build)",
+      "added_at": "2026-12-14",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 90,
+        "stars": 200,
+        "forks": 19,
+        "open_issues": 1,
+        "language": "TypeScript",
+        "license": "MIT",
+        "latest_release": "v0.1.1",
+        "pushed_at": "2026-11-30T13:27:21Z",
+        "days_inactive": 14
       }
     },
     {
@@ -630,14 +704,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 353,
+        "stars": 354,
         "forks": 21,
         "open_issues": 3,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v3.3.72",
         "pushed_at": "2026-12-12T02:44:49Z",
-        "days_inactive": 1
+        "days_inactive": 2
       }
     },
     {
@@ -666,14 +740,89 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 6651,
+        "stars": 6802,
         "forks": 151,
-        "open_issues": 3,
+        "open_issues": 4,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.40.0",
         "pushed_at": "2026-12-13T15:35:05Z",
         "days_inactive": 0
+      }
+    },
+    {
+      "id": "antigravity-desktop-cn",
+      "name": "antigravity-desktop-cn",
+      "repo": "Silas-02/antigravity-desktop-cn",
+      "url": "https://github.com/Silas-02/antigravity-desktop-cn",
+      "category": "localization-rtl",
+      "description_en": "Zero-dependency native Node.js Simplified Chinese localization toolkit for Google Antigravity Desktop with strict content-isolation guards, optional context monitor, and one-click lossless restore.",
+      "description_zh": "专为 Google Antigravity 桌面端打造的零依赖原生 Node.js 简体中文汉化方案，内置严格内容隔离防误译机制、可选上下文监控与一键无损还原。",
+      "exclusivity_reason_en": "Purpose-built offline localization engine and dictionary suite targeting Google Antigravity Desktop UI bundles and menus.",
+      "exclusivity_reason_zh": "专为 Google Antigravity 桌面端界面资源与词典结构设计的离线本地化注入引擎。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Desktop",
+        "Localization",
+        "Node.js",
+        "Patch"
+      ],
+      "install_hint": "Run Windows-安装简体中文.bat, macOS-安装简体中文.command, or ./install.sh per repository README",
+      "added_at": "2026-12-14",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 97,
+        "stars": 656,
+        "forks": 16,
+        "open_issues": 0,
+        "language": "JavaScript",
+        "license": "MIT",
+        "latest_release": "v2.40.0",
+        "pushed_at": "2026-12-12T13:46:56Z",
+        "days_inactive": 2
+      }
+    },
+    {
+      "id": "antigravity-hans",
+      "name": "Antigravity-Hans",
+      "repo": "yuexps/Antigravity-Hans",
+      "url": "https://github.com/yuexps/Antigravity-Hans",
+      "category": "localization-rtl",
+      "description_en": "Single-binary Go Chinese localization tool for Google Antigravity Desktop and Antigravity IDE using zero-ASAR-patch local CDP live translation to preserve official signatures, plus static IDE patch mode and proxy launcher.",
+      "description_zh": "单文件 Go 开发的 Google Antigravity 与 Antigravity IDE 中文汉化工具，桌面端通过本机 CDP 实时翻译实现零改包保签名，IDE 端支持静态补丁与内置代理启动。",
+      "exclusivity_reason_en": "Built exclusively for Google Antigravity Desktop (v2.40+) and Antigravity IDE (v2.10+) via dedicated CDP dictionary injection and IDE workbench hooks.",
+      "exclusivity_reason_zh": "专为 Google Antigravity 桌面端与 Antigravity IDE 打造的 CDP 实时词典注入及工作台静态汉化工具。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Antigravity IDE"
+      ],
+      "tags": [
+        "Go",
+        "Desktop",
+        "IDE",
+        "Localization",
+        "Zero-Patch"
+      ],
+      "install_hint": "Download the single-file binary from GitHub Releases and launch with --app or --ide",
+      "added_at": "2026-12-14",
+      "featured": true,
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 85,
+        "stars": 1533,
+        "forks": 61,
+        "open_issues": 4,
+        "language": "JavaScript",
+        "license": null,
+        "latest_release": "v0.5.8",
+        "pushed_at": "2026-12-13T01:49:06Z",
+        "days_inactive": 1
       }
     },
     {
@@ -706,13 +855,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 227,
+        "stars": 228,
         "forks": 12,
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.11.0",
-        "pushed_at": "2026-12-13T09:13:30Z",
+        "latest_release": "v1.11.1",
+        "pushed_at": "2026-12-14T07:05:53Z",
         "days_inactive": 0
       }
     },
@@ -743,14 +892,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 450,
+        "stars": 451,
         "forks": 23,
         "open_issues": 3,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.7.0",
         "pushed_at": "2026-12-01T04:54:42Z",
-        "days_inactive": 12
+        "days_inactive": 13
       }
     },
     {
@@ -780,14 +929,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 3816,
-        "forks": 175,
+        "stars": 3841,
+        "forks": 176,
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v2.39.0_003",
-        "pushed_at": "2026-12-10T08:09:53Z",
-        "days_inactive": 3
+        "latest_release": "v2.40.0_001",
+        "pushed_at": "2026-12-14T02:13:05Z",
+        "days_inactive": 0
       }
     },
     {
@@ -818,13 +967,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 517,
+        "stars": 520,
         "forks": 23,
-        "open_issues": 1,
+        "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.9.2",
-        "pushed_at": "2026-12-13T03:01:54Z",
+        "latest_release": "v1.10.1",
+        "pushed_at": "2026-12-14T10:39:10Z",
         "days_inactive": 0
       }
     },
@@ -856,13 +1005,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 505,
-        "forks": 27,
+        "stars": 509,
+        "forks": 28,
         "open_issues": 23,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.0.32",
-        "pushed_at": "2026-12-13T16:44:38Z",
+        "latest_release": "v1.0.34",
+        "pushed_at": "2026-12-14T11:58:06Z",
         "days_inactive": 0
       }
     },
@@ -894,13 +1043,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 95,
-        "forks": 20,
+        "stars": 102,
+        "forks": 22,
         "open_issues": 1,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v0.7.8",
-        "pushed_at": "2026-12-13T15:36:53Z",
+        "latest_release": "v0.7.9",
+        "pushed_at": "2026-12-14T07:10:01Z",
         "days_inactive": 0
       }
     },
@@ -932,13 +1081,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 89,
-        "stars": 286,
+        "stars": 287,
         "forks": 13,
         "open_issues": 8,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v0.9.27",
-        "pushed_at": "2026-12-13T08:05:54Z",
+        "latest_release": null,
+        "pushed_at": "2026-12-14T07:23:54Z",
         "days_inactive": 0
       }
     },
@@ -972,12 +1121,12 @@
         "health_score": 93,
         "stars": 53,
         "forks": 3,
-        "open_issues": 7,
+        "open_issues": 8,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.5.3",
-        "pushed_at": "2026-12-12T11:39:07Z",
-        "days_inactive": 1
+        "pushed_at": "2026-12-13T17:39:10Z",
+        "days_inactive": 0
       }
     },
     {
@@ -1008,13 +1157,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 3010,
-        "forks": 191,
-        "open_issues": 6,
+        "stars": 3045,
+        "forks": 192,
+        "open_issues": 5,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.0.23",
-        "pushed_at": "2026-12-13T14:30:54Z",
+        "latest_release": "v1.0.28",
+        "pushed_at": "2026-12-14T12:38:40Z",
         "days_inactive": 0
       }
     },
@@ -1049,7 +1198,7 @@
         "license": "Apache-2.0",
         "latest_release": "v2.9.1",
         "pushed_at": "2026-12-09T09:33:35Z",
-        "days_inactive": 4
+        "days_inactive": 5
       }
     },
     {
@@ -1083,7 +1232,7 @@
         "language": "Astro",
         "license": "MIT",
         "latest_release": null,
-        "pushed_at": "2026-12-13T11:22:11Z",
+        "pushed_at": "2026-12-14T08:37:48Z",
         "days_inactive": 0
       }
     },
@@ -1119,7 +1268,7 @@
         "license": "MIT",
         "latest_release": "v2.1.53",
         "pushed_at": "2026-11-12T08:56:56Z",
-        "days_inactive": 31
+        "days_inactive": 32
       }
     },
     {
@@ -1149,7 +1298,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 138,
+        "stars": 141,
         "forks": 13,
         "open_issues": 0,
         "language": "TypeScript",
@@ -1186,14 +1335,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 133,
+        "stars": 135,
         "forks": 18,
-        "open_issues": 5,
+        "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v2.1.2",
-        "pushed_at": "2026-12-12T14:06:58Z",
-        "days_inactive": 1
+        "latest_release": "v3.0.0",
+        "pushed_at": "2026-12-14T13:47:24Z",
+        "days_inactive": 0
       }
     },
     {
@@ -1230,7 +1379,7 @@
         "license": "AGPL-3.0",
         "latest_release": "v0.3.0",
         "pushed_at": "2026-12-04T23:13:06Z",
-        "days_inactive": 8
+        "days_inactive": 9
       }
     },
     {
@@ -1258,14 +1407,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 156,
+        "stars": 157,
         "forks": 22,
         "open_issues": 1,
         "language": "Go",
         "license": "MIT",
         "latest_release": "v0.5.3",
         "pushed_at": "2026-11-23T06:41:13Z",
-        "days_inactive": 20
+        "days_inactive": 21
       }
     },
     {
@@ -1297,14 +1446,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 79,
-        "stars": 315,
-        "forks": 45,
+        "stars": 318,
+        "forks": 46,
         "open_issues": 4,
         "language": "Rust",
         "license": "NOASSERTION",
         "latest_release": "v4.10.20",
         "pushed_at": "2026-12-01T23:00:27Z",
-        "days_inactive": 11
+        "days_inactive": 12
       }
     },
     {
@@ -1332,14 +1481,51 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 83,
-        "stars": 4,
+        "stars": 5,
         "forks": 0,
         "open_issues": 0,
         "language": "Swift",
         "license": "MIT",
         "latest_release": "v0.4.2",
         "pushed_at": "2026-12-10T14:06:30Z",
-        "days_inactive": 3
+        "days_inactive": 4
+      }
+    },
+    {
+      "id": "antigravity-account-manager",
+      "name": "Antigravity Account Manager",
+      "repo": "feiyuggg/antigravity-account-manager",
+      "url": "https://github.com/feiyuggg/antigravity-account-manager",
+      "category": "multi-account-managers",
+      "description_en": "Cross-platform Electron and React zero-relogin account switcher for Google Antigravity using isolated environments and official `agy acp` browser authentication with zero credential or token extraction.",
+      "description_zh": "跨平台 Electron 与 React 开发的 Google Antigravity 免重登多账号切换器，基于目录环境隔离与官方 `agy acp` 浏览器认证，绝不读取或提取 OAuth 令牌与密钥。",
+      "exclusivity_reason_en": "Operates exclusively through official Google Antigravity CLI (`agy acp`) authentication flows and isolated Antigravity profile directories.",
+      "exclusivity_reason_zh": "严格通过官方 Google Antigravity CLI（`agy acp`）认证流程与独立配置目录隔离实现账号切换。",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "tags": [
+        "TypeScript",
+        "Electron",
+        "Multi-Account",
+        "ACP",
+        "Desktop"
+      ],
+      "install_hint": "Download release installers for macOS, Windows, or Linux from GitHub Releases",
+      "added_at": "2026-12-14",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 88,
+        "stars": 12,
+        "forks": 2,
+        "open_issues": 2,
+        "language": "TypeScript",
+        "license": "MIT",
+        "latest_release": "v1.3.0",
+        "pushed_at": "2026-12-09T03:16:23Z",
+        "days_inactive": 5
       }
     },
     {
@@ -1368,13 +1554,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 35511,
-        "forks": 3698,
-        "open_issues": 1510,
+        "stars": 35568,
+        "forks": 3701,
+        "open_issues": 1477,
         "language": "Rust",
         "license": "NOASSERTION",
         "latest_release": "v5.0.6",
-        "pushed_at": "2026-12-13T15:22:29Z",
+        "pushed_at": "2026-12-14T12:22:11Z",
         "days_inactive": 0
       }
     },
@@ -1403,14 +1589,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 2694,
-        "forks": 315,
-        "open_issues": 25,
+        "stars": 2691,
+        "forks": 316,
+        "open_issues": 26,
         "language": "TypeScript",
         "license": "NOASSERTION",
         "latest_release": "v0.36.0",
         "pushed_at": "2026-12-08T06:04:21Z",
-        "days_inactive": 5
+        "days_inactive": 6
       }
     },
     {
@@ -1441,14 +1627,51 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 5557,
-        "forks": 272,
-        "open_issues": 16,
+        "stars": 5628,
+        "forks": 273,
+        "open_issues": 15,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.3.5",
-        "pushed_at": "2026-12-13T14:58:37Z",
+        "pushed_at": "2026-12-14T04:36:05Z",
         "days_inactive": 0
+      }
+    },
+    {
+      "id": "agystack",
+      "name": "agystack",
+      "repo": "jtaroreh/agystack",
+      "url": "https://github.com/jtaroreh/agystack",
+      "category": "performance-workflow-plugins",
+      "description_en": "Closed-loop agentic engineering plugin for Google Antigravity featuring verify-driven `/loop` hillclimbing, Google Cloud Run `/cloud-swarm` parallel fleets, `watch-pr` babysitting, adversarial diff reviews, and `/deslop` context isolation.",
+      "description_zh": "面向 Google Antigravity 的闭环工程工作流与蜂群编排插件，提供验证驱动 `/loop` 爬山优化、Cloud Run 并行 `/cloud-swarm`、PR 自动值守、对抗式评审及 `/deslop` 上下文隔离。",
+      "exclusivity_reason_en": "Ships a dedicated Antigravity `plugin.json`, `hooks.json`, and Python/Bun orchestration scripts tailored to Antigravity subagents and workflows.",
+      "exclusivity_reason_zh": "通过原生 Antigravity `plugin.json`、`hooks.json` 与 Python/Bun 编排脚本深度适配 Antigravity 子智能体与工作流。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Python",
+        "Plugin",
+        "Workflow",
+        "Swarm",
+        "Hooks"
+      ],
+      "install_hint": "Clone into Antigravity plugins and run `/setup-agystack` per repository README",
+      "added_at": "2026-12-14",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 93,
+        "stars": 157,
+        "forks": 21,
+        "open_issues": 1,
+        "language": "Python",
+        "license": "MIT",
+        "latest_release": "v0.16.0",
+        "pushed_at": "2026-12-11T20:20:38Z",
+        "days_inactive": 2
       }
     },
     {
@@ -1517,14 +1740,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 406,
+        "stars": 408,
         "forks": 14,
-        "open_issues": 26,
+        "open_issues": 31,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.21.24",
-        "pushed_at": "2026-12-12T15:16:22Z",
-        "days_inactive": 1
+        "latest_release": "v1.21.25",
+        "pushed_at": "2026-12-13T18:33:26Z",
+        "days_inactive": 0
       }
     },
     {
@@ -1554,7 +1777,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 214,
+        "stars": 221,
         "forks": 16,
         "open_issues": 3,
         "language": "JavaScript",
@@ -1597,7 +1820,7 @@
         "license": "MIT",
         "latest_release": "v1.6.0",
         "pushed_at": "2026-12-03T17:10:19Z",
-        "days_inactive": 9
+        "days_inactive": 10
       }
     },
     {
@@ -1623,14 +1846,51 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 128,
+        "stars": 130,
         "forks": 22,
         "open_issues": 1,
         "language": "Python",
         "license": "MIT",
         "latest_release": "v1.5.9",
         "pushed_at": "2026-11-27T14:09:16Z",
-        "days_inactive": 16
+        "days_inactive": 17
+      }
+    },
+    {
+      "id": "agy-gateway",
+      "name": "agy-gateway",
+      "repo": "shukoilab/agy-gateway",
+      "url": "https://github.com/shukoilab/agy-gateway",
+      "category": "acp-gateways-integrations",
+      "description_en": "Stateless TypeScript HTTP/SSE gateway exposing official local `agy acp` through OpenAI Chat Completions and Anthropic Messages APIs with Reverse-MCP tool resume, warm worker hashing, and strict-prefix session resume.",
+      "description_zh": "基于官方本地 `agy acp` 构建的无状态 TypeScript HTTP/SSE 网关，暴露 OpenAI 与 Anthropic 兼容接口，支持反向 MCP 工具续跑、哈希热会话复用与严格前缀 `session/resume`。",
+      "exclusivity_reason_en": "Protocol bridge engineered specifically around official Google Antigravity `agy acp` JSON-RPC 2.0 sessions and loopback Reverse-MCP callbacks.",
+      "exclusivity_reason_zh": "专为官方 Google Antigravity `agy acp` JSON-RPC 2.0 会话生命周期与本地反向 MCP 回调设计的协议网关。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "TypeScript",
+        "ACP",
+        "Gateway",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "install_hint": "Clone repository and run with Node.js >=22 and pnpm per README",
+      "added_at": "2026-12-14",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 88,
+        "stars": 11,
+        "forks": 0,
+        "open_issues": 0,
+        "language": "TypeScript",
+        "license": "MIT",
+        "latest_release": "v4.0.26",
+        "pushed_at": "2026-12-13T02:32:51Z",
+        "days_inactive": 1
       }
     },
     {
@@ -1666,7 +1926,7 @@
         "license": "MIT",
         "latest_release": "0.2.4",
         "pushed_at": "2026-12-02T00:28:08Z",
-        "days_inactive": 11
+        "days_inactive": 12
       }
     },
     {
@@ -1698,13 +1958,13 @@
         "status": "HEALTHY",
         "health_score": 88,
         "stars": 32,
-        "forks": 5,
+        "forks": 6,
         "open_issues": 1,
         "language": "Python",
         "license": "MIT",
         "latest_release": "v0.15.2",
         "pushed_at": "2026-12-13T11:05:09Z",
-        "days_inactive": 0
+        "days_inactive": 1
       }
     },
     {
@@ -1732,14 +1992,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 96,
-        "stars": 3256,
+        "stars": 3266,
         "forks": 771,
         "open_issues": 7,
         "language": "Python",
         "license": "MIT",
         "latest_release": null,
         "pushed_at": "2026-12-11T11:30:51Z",
-        "days_inactive": 2
+        "days_inactive": 3
       }
     },
     {
@@ -1768,13 +2028,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 89,
-        "stars": 74,
+        "stars": 75,
         "forks": 11,
-        "open_issues": 3,
+        "open_issues": 1,
         "language": "Rust",
         "license": "Apache-2.0",
-        "latest_release": "v0.3.32",
-        "pushed_at": "2026-12-12T23:05:24Z",
+        "latest_release": "v0.3.36",
+        "pushed_at": "2026-12-14T11:24:54Z",
         "days_inactive": 0
       }
     },
@@ -1805,14 +2065,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 78,
-        "forks": 26,
-        "open_issues": 8,
+        "stars": 77,
+        "forks": 27,
+        "open_issues": 12,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.2.2",
         "pushed_at": "2026-12-07T12:34:23Z",
-        "days_inactive": 6
+        "days_inactive": 7
       }
     },
     {
@@ -1839,14 +2099,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 78,
-        "forks": 8,
+        "stars": 79,
+        "forks": 9,
         "open_issues": 0,
         "language": "TypeScript",
         "license": "Apache-2.0",
         "latest_release": "v3.0.1",
         "pushed_at": "2026-12-13T09:03:08Z",
-        "days_inactive": 0
+        "days_inactive": 1
       }
     },
     {
@@ -1875,13 +2135,13 @@
         "status": "HEALTHY",
         "health_score": 82,
         "stars": 68,
-        "forks": 15,
-        "open_issues": 4,
+        "forks": 16,
+        "open_issues": 5,
         "language": "TypeScript",
         "license": "NOASSERTION",
         "latest_release": "v0.13.0",
         "pushed_at": "2026-12-12T09:10:14Z",
-        "days_inactive": 1
+        "days_inactive": 2
       }
     },
     {
@@ -1907,13 +2167,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 145,
+        "stars": 147,
         "forks": 35,
-        "open_issues": 7,
+        "open_issues": 10,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.1.26",
-        "pushed_at": "2026-12-12T23:52:16Z",
+        "pushed_at": "2026-12-14T07:05:10Z",
         "days_inactive": 0
       }
     },
@@ -1946,8 +2206,8 @@
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v1.6.11",
-        "pushed_at": "2026-12-12T14:58:34Z",
-        "days_inactive": 1
+        "pushed_at": "2026-12-13T19:06:12Z",
+        "days_inactive": 0
       }
     },
     {
@@ -1981,12 +2241,12 @@
         "health_score": 89,
         "stars": 50,
         "forks": 5,
-        "open_issues": 11,
+        "open_issues": 8,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v0.3.2",
-        "pushed_at": "2026-12-12T14:44:36Z",
-        "days_inactive": 1
+        "latest_release": "v0.3.3",
+        "pushed_at": "2026-12-14T02:57:21Z",
+        "days_inactive": 0
       }
     },
     {
@@ -2021,7 +2281,7 @@
         "license": "MIT",
         "latest_release": "v0.1.0",
         "pushed_at": "2026-12-09T04:34:55Z",
-        "days_inactive": 4
+        "days_inactive": 5
       }
     },
     {
@@ -2057,7 +2317,43 @@
         "license": "MIT",
         "latest_release": "v0.16.3",
         "pushed_at": "2026-12-03T08:07:10Z",
-        "days_inactive": 10
+        "days_inactive": 11
+      }
+    },
+    {
+      "id": "qq-bot-hakimi",
+      "name": "qq-bot-hakimi",
+      "repo": "hlulu123/qq-bot-hakimi",
+      "url": "https://github.com/hlulu123/qq-bot-hakimi",
+      "category": "remote-control-im",
+      "description_en": "Native Python 3.9+ three-process async QQ assistant bridging NapCatQQ (OneBot v11) to official Antigravity CLI (`agy acp`), with SQLite FTS5 Memory Engine V3, 19 hot-reloadable plugins, 22 granular permissions, and a local Web console.",
+      "description_zh": "纯原生 Python 异步三进程 QQ 机器人，直连 NapCatQQ（OneBot v11）与官方 Antigravity CLI（`agy acp`），内置 SQLite 记忆引擎、19 项热重载插件、22 项细粒度权限与本地 Web 控制台。",
+      "exclusivity_reason_en": "Dedicated NapCatQQ bridge built exclusively around official Google Antigravity CLI (`agy acp`) sessions, isolated `BOT_AGY_HOME` sandboxes, and Antigravity MCP tooling.",
+      "exclusivity_reason_zh": "专为官方 Google Antigravity CLI（`agy acp`）会话池、`BOT_AGY_HOME` 沙箱隔离与原生 MCP 工具打造的 QQ 桥接引擎。",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "tags": [
+        "Python",
+        "ACP",
+        "QQ",
+        "IM",
+        "WebUI"
+      ],
+      "install_hint": "Configure `bot.env` and launch via the native Python supervisor or macOS/Windows package per README",
+      "added_at": "2026-12-14",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 84,
+        "stars": 36,
+        "forks": 6,
+        "open_issues": 1,
+        "language": "Python",
+        "license": "GPL-3.0",
+        "latest_release": "v2.2.0",
+        "pushed_at": "2026-12-08T09:23:35Z",
+        "days_inactive": 6
       }
     },
     {
@@ -2093,7 +2389,7 @@
         "license": "MIT",
         "latest_release": "v2.1.0",
         "pushed_at": "2026-11-30T18:40:08Z",
-        "days_inactive": 12
+        "days_inactive": 13
       }
     },
     {
@@ -2158,14 +2454,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 6901,
-        "forks": 421,
-        "open_issues": 11,
+        "stars": 6918,
+        "forks": 423,
+        "open_issues": 13,
         "language": "JavaScript",
         "license": "NOASSERTION",
         "latest_release": "v2.6.22",
         "pushed_at": "2026-12-12T12:14:46Z",
-        "days_inactive": 1
+        "days_inactive": 2
       }
     },
     {
@@ -2198,7 +2494,7 @@
         "license": "MIT",
         "latest_release": "v1.0.1",
         "pushed_at": "2026-12-06T17:36:14Z",
-        "days_inactive": 6
+        "days_inactive": 7
       }
     }
   ],
@@ -2566,6 +2862,20 @@
       "total_stars": 101702,
       "total_forks": 9530,
       "average_health_score": 90.6
+    },
+    {
+      "date": "2026-12-14",
+      "generated_at": "2026-12-14T14:28:59Z",
+      "total": 62,
+      "healthy": 62,
+      "stale": 0,
+      "very_stale": 0,
+      "archived": 0,
+      "dead": 0,
+      "health_ratio_pct": 100.0,
+      "total_stars": 105033,
+      "total_forks": 9702,
+      "average_health_score": 90.2
     }
   ]
 }

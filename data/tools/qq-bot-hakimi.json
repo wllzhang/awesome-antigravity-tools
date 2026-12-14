@@ -1,0 +1,24 @@
+{
+  "id": "qq-bot-hakimi",
+  "name": "qq-bot-hakimi",
+  "repo": "hlulu123/qq-bot-hakimi",
+  "url": "https://github.com/hlulu123/qq-bot-hakimi",
+  "category": "remote-control-im",
+  "description_en": "Native Python 3.9+ three-process async QQ assistant bridging NapCatQQ (OneBot v11) to official Antigravity CLI (`agy acp`), with SQLite FTS5 Memory Engine V3, 19 hot-reloadable plugins, 22 granular permissions, and a local Web console.",
+  "description_zh": "纯原生 Python 异步三进程 QQ 机器人，直连 NapCatQQ（OneBot v11）与官方 Antigravity CLI（`agy acp`），内置 SQLite 记忆引擎、19 项热重载插件、22 项细粒度权限与本地 Web 控制台。",
+  "exclusivity_reason_en": "Dedicated NapCatQQ bridge built exclusively around official Google Antigravity CLI (`agy acp`) sessions, isolated `BOT_AGY_HOME` sandboxes, and Antigravity MCP tooling.",
+  "exclusivity_reason_zh": "专为官方 Google Antigravity CLI（`agy acp`）会话池、`BOT_AGY_HOME` 沙箱隔离与原生 MCP 工具打造的 QQ 桥接引擎。",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "tags": [
+    "Python",
+    "ACP",
+    "QQ",
+    "IM",
+    "WebUI"
+  ],
+  "install_hint": "Configure `bot.env` and launch via the native Python supervisor or macOS/Windows package per README",
+  "added_at": "2026-12-14"
+}

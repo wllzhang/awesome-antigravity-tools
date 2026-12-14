@@ -310,6 +310,31 @@
       "featured": true
     },
     {
+      "id": "hagemi-pet-agy",
+      "name": "Hagemi Pet for Antigravity",
+      "repo": "KCFindstr/hagemi-pet-agy",
+      "url": "https://github.com/KCFindstr/hagemi-pet-agy",
+      "category": "desktop-workbenches-themes",
+      "description_en": "Native Antigravity Desktop companion pet plugin and sidecar that animates live agent actions inside your window, waves when agents await input, and chats via your existing Antigravity models with zero extra API keys.",
+      "description_zh": "专为 Antigravity 桌面端打造的原生伴生桌宠插件，实时演绎智能体读写代码、执行命令与绘图动作，卡住待确认时主动招手提醒，并复用现有 Antigravity 模型对话。",
+      "exclusivity_reason_en": "Built exclusively on Antigravity Desktop `plugin.json`, sidecar hooks, and native Antigravity model routing.",
+      "exclusivity_reason_zh": "基于 Antigravity 桌面端原生 `plugin.json`、Sidecar 进程与内置模型路由机制开发。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "JavaScript",
+        "Desktop",
+        "Plugin",
+        "Sidecar",
+        "UX"
+      ],
+      "install_hint": "Install via Antigravity plugin directory per repository README",
+      "added_at": "2026-12-14"
+    },
+    {
       "id": "obsidian-prism",
       "name": "obsidian-prism",
       "repo": "RMvdesi/obsidian-prism",
@@ -333,6 +358,31 @@
       "install_hint": "Download installer from GitHub Releases",
       "added_at": "2026-11-26",
       "featured": true
+    },
+    {
+      "id": "qiaomu-ui-learn-agy",
+      "name": "qiaomu-ui-learn-agy",
+      "repo": "joeseesun/qiaomu-ui-learn-agy",
+      "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
+      "category": "desktop-workbenches-themes",
+      "description_en": "Native Antigravity MCP App side-pane plugin bundling 13,500+ real UI design references, 62 bilingual interactive component specimens, 44 visual style systems, and one-click Vibe Coding replication briefs.",
+      "description_zh": "原生 Antigravity MCP App 侧边栏插件，内置 13,500+ 真实 UI 设计参考、62 个交互组件词典、44 种视觉风格体系与一键复刻 Prompt 工作台。",
+      "exclusivity_reason_en": "Packaged as a dedicated Antigravity `plugin.json` and `mcp_config.json` MCP App plugin targeting the Antigravity side pane.",
+      "exclusivity_reason_zh": "以原生 Antigravity `plugin.json` 与 `mcp_config.json` MCP App 规范封装，专供 Antigravity 侧边栏交互使用。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "TypeScript",
+        "Plugin",
+        "MCP",
+        "UI-Design",
+        "Desktop"
+      ],
+      "install_hint": "Install as an Antigravity plugin via repository README (`npm run check` verifies build)",
+      "added_at": "2026-12-14"
     },
     {
       "id": "antigravity-chinese",
@@ -383,6 +433,57 @@
       ],
       "install_hint": "Run localization script per repository README",
       "added_at": "2026-11-18"
+    },
+    {
+      "id": "antigravity-desktop-cn",
+      "name": "antigravity-desktop-cn",
+      "repo": "Silas-02/antigravity-desktop-cn",
+      "url": "https://github.com/Silas-02/antigravity-desktop-cn",
+      "category": "localization-rtl",
+      "description_en": "Zero-dependency native Node.js Simplified Chinese localization toolkit for Google Antigravity Desktop with strict content-isolation guards, optional context monitor, and one-click lossless restore.",
+      "description_zh": "专为 Google Antigravity 桌面端打造的零依赖原生 Node.js 简体中文汉化方案，内置严格内容隔离防误译机制、可选上下文监控与一键无损还原。",
+      "exclusivity_reason_en": "Purpose-built offline localization engine and dictionary suite targeting Google Antigravity Desktop UI bundles and menus.",
+      "exclusivity_reason_zh": "专为 Google Antigravity 桌面端界面资源与词典结构设计的离线本地化注入引擎。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Desktop",
+        "Localization",
+        "Node.js",
+        "Patch"
+      ],
+      "install_hint": "Run Windows-安装简体中文.bat, macOS-安装简体中文.command, or ./install.sh per repository README",
+      "added_at": "2026-12-14"
+    },
+    {
+      "id": "antigravity-hans",
+      "name": "Antigravity-Hans",
+      "repo": "yuexps/Antigravity-Hans",
+      "url": "https://github.com/yuexps/Antigravity-Hans",
+      "category": "localization-rtl",
+      "description_en": "Single-binary Go Chinese localization tool for Google Antigravity Desktop and Antigravity IDE using zero-ASAR-patch local CDP live translation to preserve official signatures, plus static IDE patch mode and proxy launcher.",
+      "description_zh": "单文件 Go 开发的 Google Antigravity 与 Antigravity IDE 中文汉化工具，桌面端通过本机 CDP 实时翻译实现零改包保签名，IDE 端支持静态补丁与内置代理启动。",
+      "exclusivity_reason_en": "Built exclusively for Google Antigravity Desktop (v2.40+) and Antigravity IDE (v2.10+) via dedicated CDP dictionary injection and IDE workbench hooks.",
+      "exclusivity_reason_zh": "专为 Google Antigravity 桌面端与 Antigravity IDE 打造的 CDP 实时词典注入及工作台静态汉化工具。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Antigravity IDE"
+      ],
+      "tags": [
+        "Go",
+        "Desktop",
+        "IDE",
+        "Localization",
+        "Zero-Patch"
+      ],
+      "install_hint": "Download the single-file binary from GitHub Releases and launch with --app or --ide",
+      "added_at": "2026-12-14",
+      "featured": true
     },
     {
       "id": "antigravity-langpack",
@@ -835,6 +936,31 @@
       "added_at": "2026-12-09"
     },
     {
+      "id": "antigravity-account-manager",
+      "name": "Antigravity Account Manager",
+      "repo": "feiyuggg/antigravity-account-manager",
+      "url": "https://github.com/feiyuggg/antigravity-account-manager",
+      "category": "multi-account-managers",
+      "description_en": "Cross-platform Electron and React zero-relogin account switcher for Google Antigravity using isolated environments and official `agy acp` browser authentication with zero credential or token extraction.",
+      "description_zh": "跨平台 Electron 与 React 开发的 Google Antigravity 免重登多账号切换器，基于目录环境隔离与官方 `agy acp` 浏览器认证，绝不读取或提取 OAuth 令牌与密钥。",
+      "exclusivity_reason_en": "Operates exclusively through official Google Antigravity CLI (`agy acp`) authentication flows and isolated Antigravity profile directories.",
+      "exclusivity_reason_zh": "严格通过官方 Google Antigravity CLI（`agy acp`）认证流程与独立配置目录隔离实现账号切换。",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "tags": [
+        "TypeScript",
+        "Electron",
+        "Multi-Account",
+        "ACP",
+        "Desktop"
+      ],
+      "install_hint": "Download release installers for macOS, Windows, or Linux from GitHub Releases",
+      "added_at": "2026-12-14"
+    },
+    {
       "id": "antigravity-manager",
       "name": "Antigravity-Manager",
       "repo": "lbjlaq/Antigravity-Manager",
@@ -906,6 +1032,31 @@
       "install_hint": "Run install.ps1 (Windows) or install.sh (macOS/Linux) per repository README",
       "added_at": "2026-11-26",
       "featured": true
+    },
+    {
+      "id": "agystack",
+      "name": "agystack",
+      "repo": "jtaroreh/agystack",
+      "url": "https://github.com/jtaroreh/agystack",
+      "category": "performance-workflow-plugins",
+      "description_en": "Closed-loop agentic engineering plugin for Google Antigravity featuring verify-driven `/loop` hillclimbing, Google Cloud Run `/cloud-swarm` parallel fleets, `watch-pr` babysitting, adversarial diff reviews, and `/deslop` context isolation.",
+      "description_zh": "面向 Google Antigravity 的闭环工程工作流与蜂群编排插件，提供验证驱动 `/loop` 爬山优化、Cloud Run 并行 `/cloud-swarm`、PR 自动值守、对抗式评审及 `/deslop` 上下文隔离。",
+      "exclusivity_reason_en": "Ships a dedicated Antigravity `plugin.json`, `hooks.json`, and Python/Bun orchestration scripts tailored to Antigravity subagents and workflows.",
+      "exclusivity_reason_zh": "通过原生 Antigravity `plugin.json`、`hooks.json` 与 Python/Bun 编排脚本深度适配 Antigravity 子智能体与工作流。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Python",
+        "Plugin",
+        "Workflow",
+        "Swarm",
+        "Hooks"
+      ],
+      "install_hint": "Clone into Antigravity plugins and run `/setup-agystack` per repository README",
+      "added_at": "2026-12-14"
     },
     {
       "id": "antigravity-agy-cmd",
@@ -1028,6 +1179,31 @@
       ],
       "install_hint": "Clone repo and install Python dependencies per README",
       "added_at": "2026-11-18"
+    },
+    {
+      "id": "agy-gateway",
+      "name": "agy-gateway",
+      "repo": "shukoilab/agy-gateway",
+      "url": "https://github.com/shukoilab/agy-gateway",
+      "category": "acp-gateways-integrations",
+      "description_en": "Stateless TypeScript HTTP/SSE gateway exposing official local `agy acp` through OpenAI Chat Completions and Anthropic Messages APIs with Reverse-MCP tool resume, warm worker hashing, and strict-prefix session resume.",
+      "description_zh": "基于官方本地 `agy acp` 构建的无状态 TypeScript HTTP/SSE 网关，暴露 OpenAI 与 Anthropic 兼容接口，支持反向 MCP 工具续跑、哈希热会话复用与严格前缀 `session/resume`。",
+      "exclusivity_reason_en": "Protocol bridge engineered specifically around official Google Antigravity `agy acp` JSON-RPC 2.0 sessions and loopback Reverse-MCP callbacks.",
+      "exclusivity_reason_zh": "专为官方 Google Antigravity `agy acp` JSON-RPC 2.0 会话生命周期与本地反向 MCP 回调设计的协议网关。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "TypeScript",
+        "ACP",
+        "Gateway",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "install_hint": "Clone repository and run with Node.js >=22 and pnpm per README",
+      "added_at": "2026-12-14"
     },
     {
       "id": "agy-gyro",
@@ -1311,6 +1487,30 @@
       ],
       "install_hint": "Deploy via pnpm or Docker following repository README",
       "added_at": "2026-11-26"
+    },
+    {
+      "id": "qq-bot-hakimi",
+      "name": "qq-bot-hakimi",
+      "repo": "hlulu123/qq-bot-hakimi",
+      "url": "https://github.com/hlulu123/qq-bot-hakimi",
+      "category": "remote-control-im",
+      "description_en": "Native Python 3.9+ three-process async QQ assistant bridging NapCatQQ (OneBot v11) to official Antigravity CLI (`agy acp`), with SQLite FTS5 Memory Engine V3, 19 hot-reloadable plugins, 22 granular permissions, and a local Web console.",
+      "description_zh": "纯原生 Python 异步三进程 QQ 机器人，直连 NapCatQQ（OneBot v11）与官方 Antigravity CLI（`agy acp`），内置 SQLite 记忆引擎、19 项热重载插件、22 项细粒度权限与本地 Web 控制台。",
+      "exclusivity_reason_en": "Dedicated NapCatQQ bridge built exclusively around official Google Antigravity CLI (`agy acp`) sessions, isolated `BOT_AGY_HOME` sandboxes, and Antigravity MCP tooling.",
+      "exclusivity_reason_zh": "专为官方 Google Antigravity CLI（`agy acp`）会话池、`BOT_AGY_HOME` 沙箱隔离与原生 MCP 工具打造的 QQ 桥接引擎。",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "tags": [
+        "Python",
+        "ACP",
+        "QQ",
+        "IM",
+        "WebUI"
+      ],
+      "install_hint": "Configure `bot.env` and launch via the native Python supervisor or macOS/Windows package per README",
+      "added_at": "2026-12-14"
     },
     {
       "id": "antigravity-junction-skill-fix",

@@ -1,0 +1,27 @@
+{
+  "id": "antigravity-hans",
+  "name": "Antigravity-Hans",
+  "repo": "yuexps/Antigravity-Hans",
+  "url": "https://github.com/yuexps/Antigravity-Hans",
+  "category": "localization-rtl",
+  "description_en": "Single-binary Go Chinese localization tool for Google Antigravity Desktop and Antigravity IDE using zero-ASAR-patch local CDP live translation to preserve official signatures, plus static IDE patch mode and proxy launcher.",
+  "description_zh": "单文件 Go 开发的 Google Antigravity 与 Antigravity IDE 中文汉化工具，桌面端通过本机 CDP 实时翻译实现零改包保签名，IDE 端支持静态补丁与内置代理启动。",
+  "exclusivity_reason_en": "Built exclusively for Google Antigravity Desktop (v2.40+) and Antigravity IDE (v2.10+) via dedicated CDP dictionary injection and IDE workbench hooks.",
+  "exclusivity_reason_zh": "专为 Google Antigravity 桌面端与 Antigravity IDE 打造的 CDP 实时词典注入及工作台静态汉化工具。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "Go",
+    "Desktop",
+    "IDE",
+    "Localization",
+    "Zero-Patch"
+  ],
+  "install_hint": "Download the single-file binary from GitHub Releases and launch with --app or --ide",
+  "added_at": "2026-12-14",
+  "featured": true
+}

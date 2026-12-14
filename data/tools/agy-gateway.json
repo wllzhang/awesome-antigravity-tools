@@ -1,0 +1,25 @@
+{
+  "id": "agy-gateway",
+  "name": "agy-gateway",
+  "repo": "shukoilab/agy-gateway",
+  "url": "https://github.com/shukoilab/agy-gateway",
+  "category": "acp-gateways-integrations",
+  "description_en": "Stateless TypeScript HTTP/SSE gateway exposing official local `agy acp` through OpenAI Chat Completions and Anthropic Messages APIs with Reverse-MCP tool resume, warm worker hashing, and strict-prefix session resume.",
+  "description_zh": "基于官方本地 `agy acp` 构建的无状态 TypeScript HTTP/SSE 网关，暴露 OpenAI 与 Anthropic 兼容接口，支持反向 MCP 工具续跑、哈希热会话复用与严格前缀 `session/resume`。",
+  "exclusivity_reason_en": "Protocol bridge engineered specifically around official Google Antigravity `agy acp` JSON-RPC 2.0 sessions and loopback Reverse-MCP callbacks.",
+  "exclusivity_reason_zh": "专为官方 Google Antigravity `agy acp` JSON-RPC 2.0 会话生命周期与本地反向 MCP 回调设计的协议网关。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "TypeScript",
+    "ACP",
+    "Gateway",
+    "OpenAI",
+    "Anthropic"
+  ],
+  "install_hint": "Clone repository and run with Node.js >=22 and pnpm per README",
+  "added_at": "2026-12-14"
+}

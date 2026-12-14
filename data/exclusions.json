@@ -239,6 +239,62 @@
       "reason_en": "Pruned during catalog audit after >75 days of inactivity targeting legacy Antigravity multi-instance workflows.",
       "reason_zh": "在目录审计中因停更超 75 天且仅面向旧架构多开流程而清退。",
       "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "Dgkncn/antigravity-breakarmor",
+      "category": "tos-risk-proxy",
+      "reason_en": "Armor-breaking deployment suite that performs in-place binary scrubbing on language_server.exe, freezes auto-updates, and injects coldbrew-breakout restriction-bypass rules.",
+      "reason_zh": "对 language_server.exe 执行内置限制原地等长清洗、冻结自动更新并注入 coldbrew-breakout 破甲规约的绕过套件，超出正常工程工具收录边界。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "trustybird/AvenCores-open-antigravity-patcher",
+      "category": "region-bypass",
+      "reason_en": "Mirror of Open AG Patcher targeting HTTP 403 SUBSCRIPTION_REQUIRED and regional/license restriction bypass in Antigravity IDE and CLI.",
+      "reason_zh": "Open AG Patcher 镜像仓库，用于绕过 Antigravity IDE 与 CLI 的 HTTP 403 SUBSCRIPTION_REQUIRED 及地区/许可限制。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "minhdevtry/agy-byom",
+      "category": "tos-risk-proxy",
+      "reason_en": "Includes a multi-account ChatGPT Subscription OAuth pool importing ~/.codex/auth.json with Fill-First and Round-Robin account rotation, triggering the subscription-pooling ToS risk exclusion.",
+      "reason_zh": "内置支持导入 ~/.codex/auth.json 并进行 Fill-First/Round-Robin 轮换的多账号 ChatGPT 订阅池功能，触发订阅池化与 ToS 风险排除条款。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "robbin/wanda",
+      "category": "cross-agent",
+      "reason_en": "Multi-backend personal bot hub supporting Google Antigravity, Pi Agent, Claude Code, and Codex CLIs rather than 100% Antigravity-exclusive.",
+      "reason_zh": "同时支持 Google Antigravity、Pi Agent、Claude Code 与 Codex 多后端的跨平台个人机器人中枢，不符合 100% 专有收录原则。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "firekern/zusia",
+      "category": "cross-agent",
+      "reason_en": "Generic Zotero study buddy supporting Claude Code, Codex, Antigravity, any ACP agent, and local Ollama/Unsloth models.",
+      "reason_zh": "面向 Zotero 的通用多后端学术助手，同时支持 Claude Code、Codex、Antigravity、任意 ACP 代理及 Ollama/Unsloth 本地模型。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "KouzakiUmi/dsh-google-one",
+      "category": "cross-agent",
+      "reason_en": "Removed its Antigravity subagent in v0.4.0 and now targets Gemini AI Studio, Vertex AI, and Colab tools for DeepSeek Harness.",
+      "reason_zh": "自 v0.4.0 起已移除 Antigravity 子代理，现主要面向 DeepSeek Harness 的 AI Studio、Vertex AI 与 Colab 接入。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "rominirani/antigravity-skills",
+      "category": "prompt-pack",
+      "reason_en": "Sample tutorial collection of Markdown SKILL.md examples for Antigravity and Gemini CLI without dedicated executable engineering tooling.",
+      "reason_zh": "面向 Antigravity 与 Gemini CLI 的示例 SKILL.md 教程合集，无专属可执行工程工具。",
+      "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "toonight/get-shit-done-for-antigravity",
+      "category": "prompt-pack",
+      "reason_en": "Model-agnostic GSD Markdown workflow and prompt pack port inactive for >115 days rather than dedicated Antigravity engineering software.",
+      "reason_zh": "模型无关的 GSD 提示词与工作流合集移植项目且已停更超 115 天，非专属 Antigravity 工程软件。",
+      "excluded_at": "2026-12-14"
     }
   ]
 }
