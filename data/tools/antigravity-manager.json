@@ -3,7 +3,7 @@
   "name": "Antigravity-Manager",
   "repo": "lbjlaq/Antigravity-Manager",
   "url": "https://github.com/lbjlaq/Antigravity-Manager",
-  "category": "multi-account-managers",
+  "category": "accounts-system-ops",
   "description_en": "Native desktop account manager and one-click switcher for Antigravity built with Tauri v2 (Rust) and React.",
   "description_zh": "基于 Rust (Tauri v2) + React 构建的桌面级 Antigravity 账号管理与一键切换工具。",
   "exclusivity_reason_en": "Targets Antigravity's local profile, authentication state, and account switching workflow natively.",
@@ -19,6 +19,5 @@
     "Tauri"
   ],
   "install_hint": "Download platform installer from GitHub Releases",
-  "added_at": "2026-11-17",
-  "featured": true
+  "added_at": "2026-11-17"
 }

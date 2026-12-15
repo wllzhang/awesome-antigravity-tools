@@ -36,6 +36,7 @@ ALLOWED_EXCLUSION_CATEGORIES = {
 }
 ALLOWED_EXCLUSION_TOP_KEYS = {"schema_version", "repository", "exclusions"}
 REQUIRED_EXCLUSION_KEYS = {"repo", "category", "reason_en", "reason_zh", "excluded_at"}
+OFFICIAL_ORGS = {"google-antigravity", "google-deepmind"}
 
 ALLOWED_PLATFORMS = {
     "Windows",
@@ -185,6 +186,16 @@ def validate_catalog_data(data: Any) -> tuple[list[str], list[str]]:
             errors.append(f"{label}: unknown category {cat!r}")
         else:
             by_category_names[cat].append(str(name))
+            if "official" in category_set and isinstance(repo, str) and "/" in repo:
+                repo_owner = repo.split("/", 1)[0].lower()
+                if cat == "official" and repo_owner not in OFFICIAL_ORGS:
+                    errors.append(
+                        f"{label}: category 'official' is reserved strictly for {sorted(OFFICIAL_ORGS)} repositories (got {repo_owner!r})."
+                    )
+                elif cat != "official" and repo_owner in OFFICIAL_ORGS:
+                    errors.append(
+                        f"{label}: first-party repository from {repo_owner!r} must use category 'official'."
+                    )
 
         desc_en = tool.get("description_en", "")
         if not isinstance(desc_en, str) or len(desc_en) < 15 or len(desc_en) > 240:

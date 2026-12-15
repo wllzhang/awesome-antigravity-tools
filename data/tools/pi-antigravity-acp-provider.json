@@ -3,7 +3,7 @@
   "name": "pi-antigravity-acp-provider",
   "repo": "zacbemis/pi-antigravity-acp-provider",
   "url": "https://github.com/zacbemis/pi-antigravity-acp-provider",
-  "category": "acp-gateways-integrations",
+  "category": "acp-protocol-gateways",
   "description_en": "First-class Agent Client Protocol (`agy acp`) provider extension bridging Google Antigravity CLI sessions and models natively into the Pi coding agent.",
   "description_zh": "基于官方 `agy acp` 协议构建的原生扩展，将 Google Antigravity CLI 会话与模型无缝接入 Pi 编程智能体。",
   "exclusivity_reason_en": "Communicates strictly with Google Antigravity's official agy acp server without reverse-engineered OAuth endpoints.",

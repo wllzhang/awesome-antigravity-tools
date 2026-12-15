@@ -3,7 +3,7 @@
   "name": "agystack",
   "repo": "jtaroreh/agystack",
   "url": "https://github.com/jtaroreh/agystack",
-  "category": "performance-workflow-plugins",
+  "category": "plugins-ui-extensions",
   "description_en": "Closed-loop agentic engineering plugin for Google Antigravity featuring verify-driven `/loop` hillclimbing, Google Cloud Run `/cloud-swarm` parallel fleets, `watch-pr` babysitting, adversarial diff reviews, and `/deslop` context isolation.",
   "description_zh": "面向 Google Antigravity 的闭环工程工作流与蜂群编排插件，提供验证驱动 `/loop` 爬山优化、Cloud Run 并行 `/cloud-swarm`、PR 自动值守、对抗式评审及 `/deslop` 上下文隔离。",
   "exclusivity_reason_en": "Ships a dedicated Antigravity `plugin.json`, `hooks.json`, and Python/Bun orchestration scripts tailored to Antigravity subagents and workflows.",

@@ -55,13 +55,13 @@ test("filterAndSortTools handles multi-token bilingual search and sorting", () =
 
 test("category, platform, tag, featured, and status filters compose accurately", () => {
   const winPatches = filterAndSortTools(bundle.tools, {
-    category: "network-fixes-utilities",
+    category: "accounts-system-ops",
     platform: "Windows",
     status: "HEALTHY",
   });
-  assert.ok(winPatches.length >= 3);
+  assert.ok(winPatches.length >= 2);
   for (const t of winPatches) {
-    assert.equal(t.category, "network-fixes-utilities");
+    assert.equal(t.category, "accounts-system-ops");
     assert.ok(t.platforms.includes("Windows"));
     assert.equal(t.telemetry.status, "HEALTHY");
   }
@@ -97,7 +97,7 @@ test("category, platform, tag, featured, and status filters compose accurately",
 test("URL state serialization round-trips cleanly with language, tag, featured, and compare capping", () => {
   const original = {
     query: "acp rust",
-    category: "acp-gateways-integrations",
+    category: "acp-protocol-gateways",
     platform: "Linux",
     language: "Rust",
     tag: "Gateway",

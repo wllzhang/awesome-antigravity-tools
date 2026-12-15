@@ -88,8 +88,8 @@ export function getStatusLabel(status, lang) {
   const s = (status || "UNAUDITED").toUpperCase();
   const en = {
     HEALTHY: "Healthy",
-    STALE: "Stale (>180d)",
-    VERY_STALE: "Very Stale",
+    STALE: "Stale (>90d)",
+    VERY_STALE: "Very Stale (>180d)",
     ARCHIVED: "Archived",
     DEAD: "Dead (404)",
     ERROR: "API Error",
@@ -97,8 +97,8 @@ export function getStatusLabel(status, lang) {
   };
   const zh = {
     HEALTHY: "活跃健康",
-    STALE: "观察 (>180天)",
-    VERY_STALE: "停滞 (>365天)",
+    STALE: "观察 (>90天)",
+    VERY_STALE: "停滞 (>180天)",
     ARCHIVED: "已归档",
     DEAD: "已失效",
     ERROR: "接口异常",

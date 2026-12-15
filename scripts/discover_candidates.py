@@ -319,7 +319,7 @@ def render_aat_commands(candidates: list[dict[str, Any]]) -> str:
                     f"# {c['full_name']} (score={c['score']}, stars={c['stars']}, pushed={c['pushed_at']})",
                     "python scripts/aat_cli.py add \\",
                     f"  --repo \"{repo_safe}\" \\",
-                    "  --category \"desktop-workbenches-themes\" \\",
+                    '  --category "plugins-ui-extensions" \\',
                     f"  --desc-en \"{desc_safe}\" \\",
                     "  --desc-zh \"专为 Google Antigravity 打造的工程工具。\" \\",
                     "  --reason-en \"Built exclusively for Google Antigravity runtime workflows.\" \\",
@@ -337,9 +337,9 @@ def filter_and_rank_candidates(
     items: list[dict[str, Any]],
     existing_slugs: set[str],
     *,
-    min_stars: int = 5,
-    min_score: int = 55,
-    max_days_inactive: int = 180,
+    min_stars: int = 50,
+    min_score: int = 65,
+    max_days_inactive: int = 90,
     sort_by: str = "score",
     limit: int = 20,
     now_dt: datetime | None = None,
@@ -416,9 +416,9 @@ def main() -> int:
     parser.add_argument("--catalog", type=Path, default=DEFAULT_CATALOG)
     parser.add_argument("--exclusions", type=Path, default=DEFAULT_EXCLUSIONS)
     parser.add_argument("--include-excluded", action="store_true", help="Do not filter out repos listed in data/exclusions.json")
-    parser.add_argument("--min-stars", type=int, default=5)
-    parser.add_argument("--min-score", type=int, default=55)
-    parser.add_argument("--max-days-inactive", type=int, default=180, help="Exclude repos inactive >N days (0 disables)")
+    parser.add_argument("--min-stars", type=int, default=50)
+    parser.add_argument("--min-score", type=int, default=65)
+    parser.add_argument("--max-days-inactive", type=int, default=90, help="Exclude repos inactive >N days (0 disables)")
     parser.add_argument("--sort", choices=["score", "stars", "recent"], default="score")
     parser.add_argument("--limit", type=int, default=20)
     parser.add_argument("--format", choices=["md", "json", "aat-cmd"], default="md")

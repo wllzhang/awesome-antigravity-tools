@@ -3,7 +3,7 @@
   "name": "antigravity-codex-theme",
   "repo": "nkjDSLcvanv/antigravity-codex-theme",
   "url": "https://github.com/nkjDSLcvanv/antigravity-codex-theme",
-  "category": "desktop-workbenches-themes",
+  "category": "plugins-ui-extensions",
   "description_en": "Desktop 2.0 enhancement plugin for Google Antigravity adding Codex light/dark themes, local SFNT font selection, 5h/7d quota HUD, 2,100+ Chinese UI translations, and live session telemetry via CDP.",
   "description_zh": "基于本地 CDP 注入的 Google Antigravity Desktop 2.0 增强插件，提供 Codex 昼夜主题、本机字体切换、5h/7d 模型额度面板、2100+ 中文汉化与实时会话统计。",
   "exclusivity_reason_en": "Injects modular JS/CSS into Google Antigravity Desktop 2.0 via local CDP (--remote-debugging-port=0), embedding a Codex Theme settings tab, Swarm board i18n, and agy models selector without modifying app binaries.",
@@ -21,6 +21,5 @@
     "CDP"
   ],
   "install_hint": "git clone https://github.com/nkjDSLcvanv/antigravity-codex-theme.git && cd antigravity-codex-theme && node install.mjs install",
-  "added_at": "2026-12-01",
-  "featured": true
+  "added_at": "2026-12-01"
 }

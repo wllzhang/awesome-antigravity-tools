@@ -3,7 +3,7 @@
   "name": "liftgate",
   "repo": "acking-you/liftgate",
   "url": "https://github.com/acking-you/liftgate",
-  "category": "acp-gateways-integrations",
+  "category": "acp-protocol-gateways",
   "description_en": "Run Antigravity as a local OpenAI Responses and Anthropic Messages gateway via official `agy acp` over stdio with native GPUI desktop and TUI controls.",
   "description_zh": "专为 Antigravity 官方 `agy acp`（Agent Client Protocol）通道构建的原生 API 网关与 GPUI 桌面控制中心，免除任何账号池与封号风险。",
   "exclusivity_reason_en": "Built natively on Google Antigravity's official `agy acp` stdio Agent Client Protocol.",
@@ -19,6 +19,5 @@
     "Gateway"
   ],
   "install_hint": "Build with Cargo or download binary from GitHub Releases",
-  "added_at": "2026-11-17",
-  "featured": true
+  "added_at": "2026-11-17"
 }

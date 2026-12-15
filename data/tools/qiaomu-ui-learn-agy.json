@@ -3,7 +3,7 @@
   "name": "qiaomu-ui-learn-agy",
   "repo": "joeseesun/qiaomu-ui-learn-agy",
   "url": "https://github.com/joeseesun/qiaomu-ui-learn-agy",
-  "category": "desktop-workbenches-themes",
+  "category": "plugins-ui-extensions",
   "description_en": "Native Antigravity MCP App side-pane plugin bundling 13,500+ real UI design references, 62 bilingual interactive component specimens, 44 visual style systems, and one-click Vibe Coding replication briefs.",
   "description_zh": "原生 Antigravity MCP App 侧边栏插件，内置 13,500+ 真实 UI 设计参考、62 个交互组件词典、44 种视觉风格体系与一键复刻 Prompt 工作台。",
   "exclusivity_reason_en": "Packaged as a dedicated Antigravity `plugin.json` and `mcp_config.json` MCP App plugin targeting the Antigravity side pane.",

@@ -34,15 +34,9 @@ body:
       description: Select the canonical catalog category.
       options:
         - "Official CLI & SDKs"
-        - "Desktop Workbenches & Themes"
-        - "Localization & RTL Patches"
-        - "Quota, Context & Usage Telemetry"
-        - "CLI Statuslines & TUI"
-        - "Multi-Account Managers"
-        - "Performance, Context & Workflow"
-        - "ACP Gateways & Client Integrations"
-        - "Remote Control & IM Workbenches"
-        - "Proxy, System Fixes & Utilities"
+        - "ACP Clients & Protocol Gateways"
+        - "Multi-Account & System Runtime"
+        - "Plugins, UI & Telemetry Extensions"
     validations:
       required: true
 

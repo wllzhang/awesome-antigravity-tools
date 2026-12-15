@@ -3,7 +3,7 @@
   "name": "robotics-antigravity-plugin",
   "repo": "google-deepmind/robotics-antigravity-plugin",
   "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
-  "category": "official-cli-sdks",
+  "category": "official",
   "description_en": "Official Google DeepMind Antigravity plugin suite providing Python tooling and workflows for MuJoCo simulation and real-world agentic robotics.",
   "description_zh": "Google DeepMind 官方发布的 Antigravity 机器人插件套件，提供面向 MuJoCo 仿真与真机控制的智能体工作流与工具。",
   "exclusivity_reason_en": "First-party Google DeepMind repository packaged specifically around Antigravity's native plugins.json specification.",
@@ -21,6 +21,5 @@
     "Plugin"
   ],
   "install_hint": "Clone repository and register via Antigravity plugins configuration per README",
-  "added_at": "2026-11-26",
-  "featured": true
+  "added_at": "2026-11-26"
 }

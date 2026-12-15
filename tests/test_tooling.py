@@ -181,6 +181,25 @@ class TestCatalogValidator(unittest.TestCase):
         self.assertTrue(any("promotional language" in w for w in warnings))
         self.assertTrue(any("alphabetically sorted" in w for w in warnings))
 
+    def test_enforces_official_org_category_invariant(self):
+        cat = make_sample_catalog()
+        cat["categories"].append(
+            {
+                "id": "official",
+                "icon": "🚀",
+                "name_en": "Official CLI & SDKs",
+                "name_zh": "官方套件",
+                "description_en": "Official Google Antigravity tools.",
+                "description_zh": "Google 官方 Antigravity 工具。",
+            }
+        )
+        cat["tools"][0]["category"] = "official"
+        cat["tools"][1]["repo"] = "google-antigravity/sample-cli"
+        cat["tools"][1]["url"] = "https://github.com/google-antigravity/sample-cli"
+        errors, _ = validate_catalog.validate_catalog_data(cat)
+        self.assertTrue(any("reserved strictly" in e for e in errors))
+        self.assertTrue(any("must use category 'official'" in e for e in errors))
+
 
 class TestDocsGenerator(unittest.TestCase):
     def test_renders_bilingual_with_archived_tag_and_accurate_badge(self):
@@ -196,9 +215,22 @@ class TestDocsGenerator(unittest.TestCase):
         zh = generate_docs.render_readme_zh(cat, snap)
         self.assertIn("`[Archived]` Switches Antigravity IDE profiles cleanly.", en)
         self.assertIn("`[Archived]` 一键切换 Antigravity IDE 配置文件。", zh)
+        self.assertIn("(`★1.5k`)", en)
         self.assertIn("1/2%20Active%20%2850%25%29", en)
         self.assertIn("1.8k", en)
         self.assertIn("CONTRIBUTING.zh-CN.md", zh)
+
+    def test_readme_ranks_by_stars_and_folds_overflow_into_details(self):
+        real_cat = json.loads((REPO_ROOT / "data" / "tools.json").read_text(encoding="utf-8"))
+        snap = generate_docs.load_json(REPO_ROOT / "data" / "health_snapshot.json")
+        en = generate_docs.render_readme_en(real_cat, snap)
+        zh = generate_docs.render_readme_zh(real_cat, snap)
+        self.assertIn("## 🏆 Top 10 Ranked Tools", en)
+        self.assertIn("## 🏆 全生态热门 Top 10", zh)
+        self.assertIn("<details>", en)
+        self.assertIn("<details>", zh)
+        # Verify higher-star tool appears before lower-star tool inside plugins-ui-extensions
+        self.assertLess(en.index("Antigravity-Chinese-Localization"), en.index("antigravity-context-intelligence"))
 
     def test_real_readmes_are_in_sync(self):
         real_cat = json.loads((REPO_ROOT / "data" / "tools.json").read_text(encoding="utf-8"))
@@ -885,7 +917,7 @@ CLI, Hooks
             },
         )
         mac_ids = {t["id"] for t in mac_report["recommended_tools"]}
-        self.assertIn("agy-remote-wecom", mac_ids)
+        self.assertIn("porta", mac_ids)
         self.assertIn("antigravity-cli", mac_ids)
 
         buf_doc = io.StringIO()

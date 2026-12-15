@@ -875,9 +875,9 @@ def run_doctor(
                 "severity": "info",
                 "title_en": "macOS remote & mobile session control",
                 "title_zh": "macOS 远程与移动端遥控",
-                "detail_en": "Control local `agy` & `agy acp` sessions from WeCom or a self-hosted mobile PWA.",
-                "detail_zh": "可通过企业微信机器人或自托管移动端 PWA 远程监控并操控本机 Antigravity 会话。",
-                "tools": pick("agy-remote-wecom", "porta"),
+                "detail_en": "Control local `agy` & `agy acp` sessions from a self-hosted mobile PWA or native IM sidecar.",
+                "detail_zh": "可通过自托管移动端 PWA 或原生 IM 工作台远程监控并操控本机 Antigravity 会话。",
+                "tools": pick("porta", "agy-bot"),
             }
         )
 

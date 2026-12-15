@@ -3,7 +3,7 @@
   "name": "agy-bot",
   "repo": "JerryXiong/agy-bot",
   "url": "https://github.com/JerryXiong/agy-bot",
-  "category": "remote-control-im",
+  "category": "acp-protocol-gateways",
   "description_en": "Multi-agent Telegram-style IM workbench inside Antigravity powered strictly by official `agy acp --stdio` and native Sidecar, with warm resident sessions, inline tool approvals, macOS app, and Tailscale PWA.",
   "description_zh": "严格基于官方 `agy acp --stdio` 与原生 Sidecar 构建的 Antigravity 内置多智能体 Telegram 风格 IM 工作台，支持常驻热会话、内联工具审批、独立 macOS 应用及 Tailscale 移动端 PWA。",
   "exclusivity_reason_en": "Operates exclusively over unmodified official Google Antigravity `agy acp --stdio` and plugin.json Sidecar interfaces with zero OAuth extraction.",

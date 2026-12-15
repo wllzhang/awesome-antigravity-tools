@@ -3,7 +3,7 @@
   "name": "antigravity-sdk-python",
   "repo": "google-antigravity/antigravity-sdk-python",
   "url": "https://github.com/google-antigravity/antigravity-sdk-python",
-  "category": "official-cli-sdks",
+  "category": "official",
   "description_en": "Official Apache-2.0 Python SDK for building programmatic AI agents and workflows powered directly by Google Antigravity.",
   "description_zh": "Google Antigravity 官方 Apache-2.0 Python SDK，用于以代码方式构建和编排 Antigravity AI 智能体。",
   "exclusivity_reason_en": "Official Python client library purpose-built for Google Antigravity's agent runtime.",
@@ -17,6 +17,5 @@
     "SDK"
   ],
   "install_hint": "pip install antigravity-sdk (check repo README for exact package name)",
-  "added_at": "2026-11-18",
-  "featured": true
+  "added_at": "2026-11-18"
 }

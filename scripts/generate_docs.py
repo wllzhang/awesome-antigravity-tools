@@ -98,30 +98,116 @@ def badge_color_for_ratio(ratio_pct: float) -> str:
     return "orange"
 
 
+CATEGORY_VISIBLE_LIMIT = 6
+TOP_LEADERBOARD_LIMIT = 10
+
+
+def _tool_rank_key(tool: dict[str, Any], health_map: dict[str, Any]) -> tuple[int, int, str]:
+    info = health_map.get(tool["repo"].lower(), {})
+    stars = int(info.get("stars", 0))
+    score = info.get("health_score")
+    score_val = int(score) if isinstance(score, (int, float)) else -1
+    return (-stars, -score_val, tool["name"].lower())
+
+
 def render_tool_line(tool: dict[str, Any], lang: str, health_map: dict[str, Any]) -> str:
     desc = tool["description_en"] if lang == "en" else tool["description_zh"]
     tags_str = " ".join(f"`{tag}`" for tag in tool["tags"])
     prefix = ""
+    meta_badge = ""
     repo_info = health_map.get(tool["repo"].lower())
-    if repo_info and repo_info.get("status") == "ARCHIVED":
-        prefix = "`[Archived]` "
-    return f"- [{tool['name']}]({tool['url']}) - {prefix}{desc} {tags_str}"
+    if repo_info:
+        if repo_info.get("status") == "ARCHIVED":
+            prefix = "`[Archived]` "
+        stars = int(repo_info.get("stars", 0))
+        if stars > 0:
+            meta_badge = f" (`★{format_number(stars)}`)"
+    return f"- [{tool['name']}]({tool['url']}){meta_badge} - {prefix}{desc} {tags_str}"
 
 
-def group_tools_by_category(catalog: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
+def group_tools_by_category(
+    catalog: dict[str, Any], health_map: dict[str, Any] | None = None
+) -> dict[str, list[dict[str, Any]]]:
     grouped: dict[str, list[dict[str, Any]]] = {c["id"]: [] for c in catalog["categories"]}
     for tool in catalog["tools"]:
         grouped.setdefault(tool["category"], []).append(tool)
+    hmap = health_map or {}
     for cat_id in grouped:
-        grouped[cat_id].sort(key=lambda t: t["name"].lower())
+        if hmap:
+            grouped[cat_id].sort(key=lambda t: _tool_rank_key(t, hmap))
+        else:
+            grouped[cat_id].sort(key=lambda t: t["name"].lower())
     return grouped
+
+
+def _render_leaderboard(
+    catalog: dict[str, Any], health_map: dict[str, Any], lang: str
+) -> list[str]:
+    tools = list(catalog.get("tools", []))
+    if not health_map or len(tools) < 5:
+        return []
+    cat_map = {c["id"]: c for c in catalog.get("categories", [])}
+    ranked = sorted(tools, key=lambda t: _tool_rank_key(t, health_map))[:TOP_LEADERBOARD_LIMIT]
+    if lang == "zh":
+        lines = [
+            "## 🏆 全生态热门 Top 10",
+            "",
+            "按每日自动化巡检采集的 GitHub Stars 与健康分客观排序（完整排名见 [对比矩阵](COMPARISON.md) 与 [交互式网页](https://wllzhang.github.io/awesome-antigravity-tools/?lang=zh)）。",
+            "",
+            "| # | 项目 | 分类 | Stars | 健康分 | 标签 |",
+            "| :---: | :--- | :--- | :---: | :---: | :--- |",
+        ]
+    else:
+        lines = [
+            "## 🏆 Top 10 Ranked Tools",
+            "",
+            "Objectively ranked by daily GitHub stars and health score (see [Comparison Matrix](COMPARISON.md) and [Web Explorer](https://wllzhang.github.io/awesome-antigravity-tools/) for the full interactive index).",
+            "",
+            "| # | Project | Category | Stars | Health | Tags |",
+            "| :---: | :--- | :--- | :---: | :---: | :--- |",
+        ]
+    for idx, tool in enumerate(ranked, 1):
+        info = health_map.get(tool["repo"].lower(), {})
+        stars = int(info.get("stars", 0))
+        score = info.get("health_score")
+        score_s = f"**{score}**/100" if isinstance(score, (int, float)) else "-"
+        cat = cat_map.get(tool["category"], {})
+        cat_label = (
+            f"{cat.get('icon', '')} {cat.get('name_zh', tool['category'])}".strip()
+            if lang == "zh"
+            else f"{cat.get('icon', '')} {cat.get('name_en', tool['category'])}".strip()
+        )
+        tags_s = " ".join(f"`{tg}`" for tg in tool["tags"][:3])
+        lines.append(
+            f"| {idx} | [{tool['name']}]({tool['url']}) | {cat_label} | ★{stars:,} | {score_s} | {tags_s} |"
+        )
+    lines.extend(["", "---", ""])
+    return lines
+
+
+def _render_category_items(
+    tools: list[dict[str, Any]], lang: str, health_map: dict[str, Any]
+) -> list[str]:
+    visible = tools[:CATEGORY_VISIBLE_LIMIT]
+    folded = tools[CATEGORY_VISIBLE_LIMIT:]
+    out = [render_tool_line(tool, lang, health_map) for tool in visible]
+    if folded:
+        summary_text = (
+            f"展开其余 {len(folded)} 个已验证项目（按 GitHub Stars 排序）"
+            if lang == "zh"
+            else f"Show {len(folded)} more verified tools (ranked by GitHub stars)"
+        )
+        out.extend(["", "<details>", f"<summary>{summary_text}</summary>", ""])
+        out.extend(render_tool_line(tool, lang, health_map) for tool in folded)
+        out.extend(["", "</details>"])
+    return out
 
 
 def render_readme_en(catalog: dict[str, Any], snapshot: dict[str, Any] | None) -> str:
     repo = catalog["repository"]
     summary = compute_health_summary(catalog, snapshot)
-    grouped = group_tools_by_category(catalog)
     health_map = summary["by_repo"]
+    grouped = group_tools_by_category(catalog, health_map)
 
     ratio_color = badge_color_for_ratio(summary["ratio_pct"])
     if summary["has_snapshot"]:
@@ -172,6 +258,9 @@ def render_readme_en(catalog: dict[str, Any], snapshot: dict[str, Any] | None) -
         )
 
     lines.extend(["---", "", "## Contents", ""])
+    has_leaderboard = bool(health_map) and len(catalog.get("tools", [])) >= 5
+    if has_leaderboard:
+        lines.append(f"- [Top 10 Ranked Tools](#{github_anchor('🏆 Top 10 Ranked Tools')})")
     for cat in catalog["categories"]:
         heading = f"{cat['icon']} {cat['name_en']}"
         anchor = github_anchor(heading)
@@ -187,6 +276,9 @@ def render_readme_en(catalog: dict[str, Any], snapshot: dict[str, Any] | None) -
         ]
     )
 
+    if has_leaderboard:
+        lines.extend(_render_leaderboard(catalog, health_map, "en"))
+
     for cat in catalog["categories"]:
         tools = grouped.get(cat["id"], [])
         if not tools:
@@ -195,8 +287,7 @@ def render_readme_en(catalog: dict[str, Any], snapshot: dict[str, Any] | None) -
         lines.append("")
         lines.append(cat["description_en"])
         lines.append("")
-        for tool in tools:
-            lines.append(render_tool_line(tool, "en", health_map))
+        lines.extend(_render_category_items(tools, "en", health_map))
         lines.extend(["", "---", ""])
 
     lines.extend(
@@ -227,8 +318,8 @@ def render_readme_en(catalog: dict[str, Any], snapshot: dict[str, Any] | None) -
 def render_readme_zh(catalog: dict[str, Any], snapshot: dict[str, Any] | None) -> str:
     repo = catalog["repository"]
     summary = compute_health_summary(catalog, snapshot)
-    grouped = group_tools_by_category(catalog)
     health_map = summary["by_repo"]
+    grouped = group_tools_by_category(catalog, health_map)
 
     ratio_color = badge_color_for_ratio(summary["ratio_pct"])
     if summary["has_snapshot"]:
@@ -279,6 +370,9 @@ def render_readme_zh(catalog: dict[str, Any], snapshot: dict[str, Any] | None) -
         )
 
     lines.extend(["---", "", "## 目录", ""])
+    has_leaderboard = bool(health_map) and len(catalog.get("tools", [])) >= 5
+    if has_leaderboard:
+        lines.append(f"- [🏆 全生态热门 Top 10](#{github_anchor('🏆 全生态热门 Top 10')})")
     for cat in catalog["categories"]:
         heading = f"{cat['icon']} {cat['name_zh']}"
         anchor = github_anchor(heading)
@@ -294,6 +388,9 @@ def render_readme_zh(catalog: dict[str, Any], snapshot: dict[str, Any] | None) -
         ]
     )
 
+    if has_leaderboard:
+        lines.extend(_render_leaderboard(catalog, health_map, "zh"))
+
     for cat in catalog["categories"]:
         tools = grouped.get(cat["id"], [])
         if not tools:
@@ -302,8 +399,7 @@ def render_readme_zh(catalog: dict[str, Any], snapshot: dict[str, Any] | None) -
         lines.append("")
         lines.append(cat["description_zh"])
         lines.append("")
-        for tool in tools:
-            lines.append(render_tool_line(tool, "zh", health_map))
+        lines.extend(_render_category_items(tools, "zh", health_map))
         lines.extend(["", "---", ""])
 
     lines.extend(

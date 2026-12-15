@@ -3,7 +3,7 @@
   "name": "antigravity-chinese",
   "repo": "yiheng8023/antigravity-chinese",
   "url": "https://github.com/yiheng8023/antigravity-chinese",
-  "category": "localization-rtl",
+  "category": "plugins-ui-extensions",
   "description_en": "Node.js Chinese localization and lifecycle suite for Antigravity Desktop 2.0 and the VS Code extension, featuring ASAR/menu patching, Swarm UI translation, backup/restore, and drift audits.",
   "description_zh": "基于 Node.js 的 Antigravity 桌面端与 VS Code 扩展中文本地化套件，提供 ASAR 与菜单补丁、Swarm 界面翻译、备份还原及词库漂移审计工具。",
   "exclusivity_reason_en": "Patches Antigravity Desktop app.asar, Swarm frames (core/swarm-frame-patch.js), CDP runtime, and the official Antigravity VS Code extension with reversible backups.",

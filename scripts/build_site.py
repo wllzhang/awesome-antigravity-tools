@@ -78,6 +78,23 @@ def build_catalog_bundle(
         for t in tool.get("tags", []):
             tag_counter[t] += 1
 
+    # Objectively derive `featured` when not explicitly set: official tools + Top 2 by stars per category
+    by_cat_ranked: dict[str, list[dict[str, Any]]] = {}
+    for entry in enriched_tools:
+        by_cat_ranked.setdefault(entry["category"], []).append(entry)
+    for cat_id, items in by_cat_ranked.items():
+        items.sort(
+            key=lambda e: (
+                -int(e["telemetry"]["stars"]),
+                -(e["telemetry"]["health_score"] if isinstance(e["telemetry"]["health_score"], (int, float)) else -1),
+                e["name"].lower(),
+            )
+        )
+        top_n = len(items) if cat_id == "official" else 2
+        for idx, entry in enumerate(items):
+            if "featured" not in entry:
+                entry["featured"] = idx < top_n
+
     scores = [
         t["telemetry"]["health_score"]
         for t in enriched_tools

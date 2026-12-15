@@ -3,7 +3,7 @@
   "name": "Antigravity-Chinese-Localization",
   "repo": "antigravity-cn-community/Antigravity-Chinese-Localization",
   "url": "https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization",
-  "category": "localization-rtl",
+  "category": "plugins-ui-extensions",
   "description_en": "MIT-licensed one-click Chinese localization toolkit and UI translation patch tailored for Google Antigravity IDE.",
   "description_zh": "MIT 开源协议的 Antigravity IDE 一键中文汉化工具包，精准覆盖客户端界面与菜单词条。",
   "exclusivity_reason_en": "Targets Antigravity IDE's bundled UI string tables and resource packages exclusively.",

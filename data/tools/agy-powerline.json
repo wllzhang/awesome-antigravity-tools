@@ -3,7 +3,7 @@
   "name": "agy-powerline",
   "repo": "wassim-azi/agy-powerline",
   "url": "https://github.com/wassim-azi/agy-powerline",
-  "category": "cli-terminal-hud",
+  "category": "plugins-ui-extensions",
   "description_en": "Zero-dependency Powerline statusline plugin for Antigravity CLI (`agy`) with Gemini/Claude quota pacing, context meters, Git widgets, 22 themes, and configurator at [agy-powerline.com](https://agy-powerline.com/).",
   "description_zh": "零依赖的 Antigravity CLI（`agy`）Powerline 终端状态栏插件，支持 Gemini/Claude 配额消耗速率预警、上下文仪表、Git 组件与 22 套主题，官网 [agy-powerline.com](https://agy-powerline.com/) 提供文档与在线配置器。",
   "exclusivity_reason_en": "Designed specifically for Google Antigravity CLI's statusline protocol and Hydrogen/Neon/Argon/Carbon/Flash quota tiers.",

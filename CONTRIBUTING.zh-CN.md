@@ -8,17 +8,18 @@
 
 ## 🎯 收录门槛（纯粹性原则）
 
-### ✅ 欢迎收录
-- **官方 CLI 与开发套件**：Google 官方维护的命令行工具、SDK 与原生插件。
-- **IDE 扩展与专属控制台**：专为 Antigravity 打造的配额监控、上下文 HUD、主题增强与本地多账号管理工具。
-- **平台补丁与底层运行时修复**：解决 Antigravity 客户端特定缺陷、多语言汉化、无 TUN 代理、Windows 联接兼容等问题的底层工程补丁。
-- **专用网关、ACP 适配器与迁移工具**：围绕官方 `agy acp` 协议、原生 `plugin.json` 插件规范或 Google Flow 配套媒体网关研发的工程工具。
+### ✅ 客观准入标准（不做主观重叠裁决）
+为保证榜单长期稳定、客观透明、零扯皮，所有项目均按 **客观硬阈值 + 可验证源码证据** 评审：
+- **社区热度门槛**：至少 **50 GitHub Stars**（仅 `google-antigravity` / `google-deepmind` 官方仓库与维护者核心修复豁免）。
+- **活跃可执行工程**：近 **90 天内** 有真实代码推送、非 fork/archived、GitHub API 主语言非空且非纯 Markdown/HTML，并具备清晰安装说明。
+- **100% Antigravity 专有**：专为 Antigravity 桌面端、IDE、`agy` CLI、`agy acp`、`plugin.json` 或 Google Flow API 构建；不将 ≥2 个竞品 Agent 列为对等主目标（专做单一宿主的 1 对 1 适配器如 Paseo/OpenCode/Pi 插件允许收录）。
+- **按排行展示，不主观去重**：只要合规且达到 50★ 门槛即客观收录；README 内按 **Stars 降序（次序按健康分）** 自动排序，每个分类直接展示 Top 6，其余自动折叠进 `<details>`。
 
-### ❌ 明确拒绝
+### ❌ 明确拒绝（必须有可核查代码/文档证据）
 - **纯 Markdown 提示词合集（`SKILL.md`）**：无独立可执行工程代码。
-- **跨平台泛用工具贴牌**：为 Claude Code / Cursor / Codex 等多平台设计、仅顺带兼容 Antigravity 的通用工具。
-- **地区绕过 / 高风控反代号池**：涉及地区资格解锁、二进制提取 Google OAuth 密钥或 429 自动跨账号轮换的工具。
-- **闭源、已归档或缺乏基本使用文档的项目**。
+- **跨平台泛用工具贴牌**：将 Claude Code / Cursor / Codex / Windsurf 等 ≥2 个竞品 Agent 作为对等主目标的通用工具。
+- **地区绕过 / 高风控反代号池**：在代码或 README 中存在地区/403 资格解锁、提取二进制 OAuth 密钥、伪造私有接口、429 自动轮换号池、明确封号警告，或通过 `excludeDefaultComponents: true` / `enabledTools: []` 剥离 `agy` 原生循环作外部裸模型后端。
+- **闭源、已归档或超过 90 天未维护的项目**。
 
 ---
 
@@ -37,7 +38,7 @@
      "name": "my-agy-tool",
      "repo": "owner/my-agy-tool",
      "url": "https://github.com/owner/my-agy-tool",
-     "category": "desktop-workbenches-themes",
+     "category": "plugins-ui-extensions",
      "description_en": "Concise objective English description ending with a period.",
      "description_zh": "简明客观的中文描述，以中文句号结尾。",
      "exclusivity_reason_en": "Explain why it is built exclusively for Google Antigravity.",
@@ -50,7 +51,11 @@
    ```
 
 3. 字段要求：
-   - `category` 可选值：`official-cli-sdks`、`desktop-workbenches-themes`、`localization-rtl`、`quota-context-telemetry`、`cli-terminal-hud`、`multi-account-managers`、`performance-workflow-plugins`、`acp-gateways-integrations`、`remote-control-im`、`network-fixes-utilities`。
+   - `category`（按 **1 → 2 → 3 → 4 先命中先归类** 确定性决策树）：
+     1. `official`：仅限 `google-antigravity/*` 与 `google-deepmind/*` 官方仓库（CI 代码强校验）。
+     2. `acp-protocol-gateways`：通过 `agy acp`、Enterprise Gateway（`genai`）或 Google Flow API 在外部对接的独立客户端（Web/PWA/IM/TUI）、宿主适配器与 API 网关。
+     3. `accounts-system-ops`：独立运行的多账号凭据切换、系统网络代理注入或底层文件系统修复工具。
+     4. `plugins-ui-extensions`：其余面向 Antigravity 桌面端、IDE 与 `agy` CLI 的原生插件、主题、汉化/RTL、状态栏、Hook 及配额/上下文监控看板。
    - `description_en`：15–240 字符，大写开头、英文句号 `.` 结尾；如含网址请写成 Markdown 链接 `[文本](https://...)`（不要写裸链接）。
    - `description_zh`：8–160 字符，以中文句号 `。` 结尾。
    - **请勿手动修改派生文件**（`data/tools.json`、`README.md`、`README.zh-CN.md`、`COMPARISON.md`、`data/badges/*`、`data/exports/*`、`docs/*`）。PR 阶段 CI 会自动虚拟聚合校验，**合并进 `main` 后 GitHub Actions 会自动聚合排序并同步中英文 README 与网页站点**。
@@ -61,7 +66,7 @@
 ```bash
 python scripts/aat_cli.py add \
   --repo "owner/repo" \
-  --category "desktop-workbenches-themes" \
+  --category "plugins-ui-extensions" \
   --desc-en "Concise objective English description ending with a period." \
   --desc-zh "简明客观的中文描述，以中文句号结尾。" \
   --reason-en "Explain why it is built exclusively for Google Antigravity." \
@@ -80,7 +85,11 @@ python scripts/aat_cli.py add \
 
 每天 UTC 02:00（北京时间 10:00），`.github/workflows/health-check.yml` 会自动巡检所有收录仓库：
 - **0–100 健康分**：由活跃度（45 分）、社区星标（25 分）、开源协议清晰度（15 分）与发布元数据（15 分）综合计算。
-- **清退规则**：404 / 禁用立即移除；已归档自动标注 `[Archived]`；长期停更在巡检报告中预警。
+- **客观清退规则（含迟滞防抖）**：
+  - `DEAD`（404 / 禁用）、`ARCHIVED`（作者归档）或新出现可验证违规：立即清退并记入 `data/exclusions.json`。
+  - `STALE`（>90 天未更新）：标记观察预警。
+  - `VERY_STALE`（>180 天未更新）：自动列为清退项（`pruned-stale`）。
+  - **星标底线迟滞防抖**：非豁免条目收录满 30 天后若低于 **30 Stars**，移出主榜但**不拉黑**，未来涨回 **≥ 50 Stars** 时雷达会自动重新发现。
 
 ---
 

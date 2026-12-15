@@ -3,7 +3,7 @@
   "name": "porta",
   "repo": "L1M80/porta",
   "url": "https://github.com/L1M80/porta",
-  "category": "remote-control-im",
+  "category": "acp-protocol-gateways",
   "description_en": "Self-hosted lightweight remote web interface and mobile PWA companion for controlling and monitoring local Google Antigravity sessions over WebSocket.",
   "description_zh": "轻量级自托管 Google Antigravity 远程 Web 控制端与移动端 PWA 伴侣应用，基于 WebSocket 实时同步与操控本机会话。",
   "exclusivity_reason_en": "Connects directly to Google Antigravity's local language server and session runtime to expose a mobile-friendly PWA portal.",

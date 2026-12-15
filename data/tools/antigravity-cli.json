@@ -3,7 +3,7 @@
   "name": "antigravity-cli",
   "repo": "google-antigravity/antigravity-cli",
   "url": "https://github.com/google-antigravity/antigravity-cli",
-  "category": "official-cli-sdks",
+  "category": "official",
   "description_en": "Official Antigravity CLI (`agy`) bringing the reasoning, execution, and orchestration capabilities of the Antigravity agent harness directly into the terminal.",
   "description_zh": "Google Antigravity 官方命令行工具（`agy`），将 Antigravity 的推理、执行与编排能力原生引入终端环境。",
   "exclusivity_reason_en": "First-party official CLI harness for Google Antigravity (`agy` and `agy acp`).",
@@ -19,6 +19,5 @@
     "Terminal"
   ],
   "install_hint": "Follow official installer instructions in google-antigravity/antigravity-cli",
-  "added_at": "2026-11-18",
-  "featured": true
+  "added_at": "2026-11-18"
 }

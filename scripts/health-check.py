@@ -123,11 +123,11 @@ def compute_health_score(
         freshness = 45
     elif days_inactive <= 30:
         freshness = 42
-    elif days_inactive <= 90:
+    elif days_inactive <= 60:
         freshness = 36
-    elif days_inactive <= 180:
+    elif days_inactive <= 90:
         freshness = 28
-    elif days_inactive <= 365:
+    elif days_inactive <= 180:
         freshness = 14
     else:
         freshness = 4
@@ -288,12 +288,12 @@ def audit_repositories(
             elif archived:
                 status = "ARCHIVED"
                 message = "Author officially archived repository"
-            elif days_inactive > 365:
-                status = "VERY_STALE"
-                message = f"Inactive for {days_inactive} days (>1 year)"
             elif days_inactive > 180:
-                status = "STALE"
+                status = "VERY_STALE"
                 message = f"Inactive for {days_inactive} days (>6 months)"
+            elif days_inactive > 90:
+                status = "STALE"
+                message = f"Inactive for {days_inactive} days (>90 days)"
             else:
                 status = "HEALTHY"
                 message = f"Active ({days_inactive}d ago, {stars} stars)"
@@ -474,8 +474,8 @@ def generate_report_en(
         "| Category | Count | Policy Action |",
         "| :--- | :---: | :--- |",
         f"| 🟢 **Healthy & Active** | {summary['healthy']} | Retain as verified recommended tools |",
-        f"| 🟡 **Stale (>180 Days)** | {summary['stale']} | Mark for observation |",
-        f"| 🟠 **Very Stale (>365 Days)** | {summary['very_stale']} | Candidate for deprecation / retirement notice |",
+        f"| 🟡 **Stale (>90 Days)** | {summary['stale']} | Mark for observation |",
+        f"| 🟠 **Very Stale (>180 Days)** | {summary['very_stale']} | Candidate for deprecation / retirement notice |",
         f"| 🔴 **Archived by Author** | {summary['archived']} | Add `[Archived]` tag or move to Archive appendix |",
         f"| ❌ **Dead / 404** | {summary['dead']} | Immediate removal from active list |",
         f"| ⚠️ **API Errors** | {summary['error']} | Re-check during next scheduled run |",
@@ -627,8 +627,8 @@ def generate_report_zh(
 
     badge_map = {
         "HEALTHY": "🟢 活跃",
-        "STALE": "🟡 观察 (>180天)",
-        "VERY_STALE": "🟠 停滞 (>365天)",
+        "STALE": "🟡 观察 (>90天)",
+        "VERY_STALE": "🟠 停滞 (>180天)",
         "ARCHIVED": "🔴 已归档",
         "DEAD": "❌ 失效 (404)",
         "ERROR": "⚠️ 接口异常",
@@ -649,8 +649,8 @@ def generate_report_zh(
         "| 状态分类 | 数量 | 治理策略 |",
         "| :--- | :---: | :--- |",
         f"| 🟢 **健康活跃** | {summary['healthy']} | 保留为已验证推荐工具 |",
-        f"| 🟡 **超过 180 天未更新** | {summary['stale']} | 进入观察名单 |",
-        f"| 🟠 **超过 365 天未更新** | {summary['very_stale']} | 列为清退/废弃候选 |",
+        f"| 🟡 **超过 90 天未更新** | {summary['stale']} | 进入观察名单 |",
+        f"| 🟠 **超过 180 天未更新** | {summary['very_stale']} | 列为清退/废弃候选 |",
         f"| 🔴 **作者主动归档** | {summary['archived']} | 标记 `[Archived]` 或迁入归档区 |",
         f"| ❌ **失效 / 404** | {summary['dead']} | 立即从精选榜单移除 |",
         f"| ⚠️ **API 异常** | {summary['error']} | 下次巡检自动复查 |",

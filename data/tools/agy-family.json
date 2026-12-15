@@ -3,7 +3,7 @@
   "name": "agy-family",
   "repo": "xy-tuoren/agy-family",
   "url": "https://github.com/xy-tuoren/agy-family",
-  "category": "quota-context-telemetry",
+  "category": "plugins-ui-extensions",
   "description_en": "Transparent Google AI Pro/Ultra (Antigravity) family-group usage board tracking separate Gemini and Claude 5h/weekly quota pools with 0-token overage guards, numeric-only telemetry, and Cloudflare or Docker hosting.",
   "description_zh": "Google AI Pro/Ultra（Antigravity）家庭组透明用量看板，支持 Gemini 与 Claude 双池 5h/周限额独立核算及超额 0-Token 拦截提醒，仅上报纯数值零隐私泄露，支持 Cloudflare 与 Docker 部署。",
   "exclusivity_reason_en": "Aggregates Antigravity Desktop 2.0, IDE, agy CLI, and ACP quota usage specifically for Google AI Pro/Ultra shared family-group pools.",

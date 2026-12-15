@@ -3,7 +3,7 @@
   "name": "Antigravity-agy-cmd",
   "repo": "zou172866/Antigravity-agy-cmd",
   "url": "https://github.com/zou172866/Antigravity-agy-cmd",
-  "category": "performance-workflow-plugins",
+  "category": "plugins-ui-extensions",
   "description_en": "Native Antigravity Desktop and IDE workflow plugin adding task-based multi-agent routing, automatic Boost dispatch, read-only stuck recovery, anti-bypass plan guards, Stop-hook test retries, and a sidecar panel.",
   "description_zh": "Google Antigravity 桌面端与 IDE 原生工作流插件，提供任务级多智能体自动路由、已批准计划自动派工 Boost、卡壳只读排查、防绕过审批守卫、Stop 钩子测试自动续跑及右侧面板。",
   "exclusivity_reason_en": "Built exclusively around Google Antigravity plugin.json, Stop lifecycle hooks, slash-command routing, and sidecar://agy-cmd/panel/ UI.",

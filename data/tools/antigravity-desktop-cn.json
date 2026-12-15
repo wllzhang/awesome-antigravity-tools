@@ -3,7 +3,7 @@
   "name": "antigravity-desktop-cn",
   "repo": "Silas-02/antigravity-desktop-cn",
   "url": "https://github.com/Silas-02/antigravity-desktop-cn",
-  "category": "localization-rtl",
+  "category": "plugins-ui-extensions",
   "description_en": "Zero-dependency native Node.js Simplified Chinese localization toolkit for Google Antigravity Desktop with strict content-isolation guards, optional context monitor, and one-click lossless restore.",
   "description_zh": "专为 Google Antigravity 桌面端打造的零依赖原生 Node.js 简体中文汉化方案，内置严格内容隔离防误译机制、可选上下文监控与一键无损还原。",
   "exclusivity_reason_en": "Purpose-built offline localization engine and dictionary suite targeting Google Antigravity Desktop UI bundles and menus.",

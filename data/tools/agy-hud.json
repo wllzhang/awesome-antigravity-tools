@@ -3,7 +3,7 @@
   "name": "agy-hud",
   "repo": "franksde/agy-hud",
   "url": "https://github.com/franksde/agy-hud",
-  "category": "cli-terminal-hud",
+  "category": "plugins-ui-extensions",
   "description_en": "Native terminal statusline HUD plugin for Google Antigravity CLI (`agy`) displaying real-time context consumption, model quota usage, active model info, and agent status.",
   "description_zh": "专为 Google Antigravity CLI（`agy`）打造的终端状态栏 HUD 插件，实时展示上下文占用、模型配额余量、当前模型信息与智能体运行状态。",
   "exclusivity_reason_en": "Built exclusively on Antigravity CLI's native plugin.json and lifecycle hooks statusline specification.",

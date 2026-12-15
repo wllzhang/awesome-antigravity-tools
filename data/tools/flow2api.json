@@ -3,7 +3,7 @@
   "name": "flow2api",
   "repo": "TheSmallHanCat/flow2api",
   "url": "https://github.com/TheSmallHanCat/flow2api",
-  "category": "acp-gateways-integrations",
+  "category": "acp-protocol-gateways",
   "description_en": "OpenAI and Gemini compatible API gateway for Google Flow (Veo 3.1, Nano Banana, and Omni) featuring multi-account pooling, automatic cookie refresh, and proxy support.",
   "description_zh": "面向 Google Flow（Veo 3.1、Nano Banana 与 Omni）的 OpenAI 与 Gemini 兼容 API 网关，支持多账号池负载均衡、Cookie 自动刷新、代理与 Web 管理后台。",
   "exclusivity_reason_en": "Companion Google AI Pro/Ultra media gateway exposing Google Flow image and video generation alongside Antigravity workflows over OpenAI/Gemini APIs.",

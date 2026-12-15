@@ -3,7 +3,7 @@
   "name": "agy-powertools",
   "repo": "WhiteBr1ck/agy-powertools",
   "url": "https://github.com/WhiteBr1ck/agy-powertools",
-  "category": "desktop-workbenches-themes",
+  "category": "plugins-ui-extensions",
   "description_en": "Native workbench enhancement plugin for Antigravity 2.0 with 13 UI locales, compact layout, context/cache/quota telemetry, multi-account switching, no-TUN proxy, SSH/WSL2 support, Office preview, and external Codex/Claude subagents.",
   "description_zh": "Antigravity 2.0 原生工作台增强插件，集成 13 语界面汉化、紧凑排版、上下文/缓存与双环额度监控、多账号切换、免 TUN 代理、SSH/WSL2 远端、离线 Office 预览及外部 Codex/Claude 子智能体。",
   "exclusivity_reason_en": "Built directly on Antigravity 2.0's native plugin.json, hooks.json, and auxiliary sidecar architecture.",
@@ -21,6 +21,5 @@
     "Localization"
   ],
   "install_hint": "Run install.ps1 (Windows) or install.sh (macOS/Linux) per repository README",
-  "added_at": "2026-11-26",
-  "featured": true
+  "added_at": "2026-11-26"
 }

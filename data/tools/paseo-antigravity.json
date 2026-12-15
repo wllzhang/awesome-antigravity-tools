@@ -3,7 +3,7 @@
   "name": "paseo-antigravity",
   "repo": "robbin/paseo-antigravity",
   "url": "https://github.com/robbin/paseo-antigravity",
-  "category": "acp-gateways-integrations",
+  "category": "acp-protocol-gateways",
   "description_en": "Stability-focused Paseo plugin wrapping the official agy acp CLI with SSE stall recovery, process-group cancellation cleanup, and history replay fixes.",
   "description_zh": "注重长会话稳定性的 Paseo 插件，封装官方 agy acp 命令行，提供可选 SSE 静默自动恢复、进程组清理与历史回放修复。",
   "exclusivity_reason_en": "Dedicated Paseo ACP provider plugin wrapping Google's official agy acp binary (>=1.5.15) using existing CLI auth without private endpoints.",
