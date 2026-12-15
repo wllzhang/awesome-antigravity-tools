@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0.0",
-  "generated_at": "2026-12-15T03:19:38Z",
+  "generated_at": "2026-12-15T21:20:50Z",
   "summary": {
     "total": 50,
     "healthy": 50,
@@ -10,8 +10,8 @@
     "dead": 0,
     "error": 0,
     "health_ratio_pct": 100.0,
-    "total_stars": 105148,
-    "total_forks": 9706,
+    "total_stars": 105723,
+    "total_forks": 9746,
     "average_health_score": 91.8
   },
   "repositories": [
@@ -28,9 +28,9 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 84,
-      "stars": 3717,
+      "stars": 3733,
       "forks": 319,
-      "open_issues": 1848,
+      "open_issues": 1867,
       "language": null,
       "license": null,
       "default_branch": "main",
@@ -40,7 +40,7 @@
       "topics": [],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 3717 stars)"
+      "message": "Active (0d ago, 3733 stars)"
     },
     {
       "id": "antigravity-sdk-python",
@@ -55,8 +55,8 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 97,
-      "stars": 4591,
-      "forks": 1774,
+      "stars": 4598,
+      "forks": 1775,
       "open_issues": 39,
       "language": "Python",
       "license": "Apache-2.0",
@@ -76,8 +76,8 @@
         "skills"
       ],
       "archived": false,
-      "days_inactive": 25,
-      "message": "Active (25d ago, 4591 stars)"
+      "days_inactive": 26,
+      "message": "Active (26d ago, 4598 stars)"
     },
     {
       "id": "robotics-antigravity-plugin",
@@ -92,7 +92,7 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 97,
-      "stars": 575,
+      "stars": 577,
       "forks": 53,
       "open_issues": 10,
       "language": "Python",
@@ -110,7 +110,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 575 stars)"
+      "message": "Active (0d ago, 577 stars)"
     },
     {
       "id": "acp-ant",
@@ -142,8 +142,8 @@
         "openai-compatible"
       ],
       "archived": false,
-      "days_inactive": 17,
-      "message": "Active (17d ago, 131 stars)"
+      "days_inactive": 18,
+      "message": "Active (18d ago, 131 stars)"
     },
     {
       "id": "agy-bot",
@@ -160,17 +160,17 @@
       "health_score": 89,
       "stars": 50,
       "forks": 5,
-      "open_issues": 11,
+      "open_issues": 6,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T02:57:21Z",
+      "pushed_at": "2026-12-15T04:22:36Z",
       "latest_release": "v0.3.3",
       "latest_release_at": "2026-12-14T02:57:34Z",
       "topics": [],
       "archived": false,
-      "days_inactive": 1,
-      "message": "Active (1d ago, 50 stars)"
+      "days_inactive": 0,
+      "message": "Active (0d ago, 50 stars)"
     },
     {
       "id": "agy-gyro",
@@ -212,8 +212,8 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 96,
-      "stars": 3268,
-      "forks": 774,
+      "stars": 3272,
+      "forks": 775,
       "open_issues": 9,
       "language": "Python",
       "license": "MIT",
@@ -224,7 +224,7 @@
       "topics": [],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 3268 stars)"
+      "message": "Active (0d ago, 3272 stars)"
     },
     {
       "id": "liftgate",
@@ -239,9 +239,9 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 89,
-      "stars": 75,
+      "stars": 76,
       "forks": 11,
-      "open_issues": 1,
+      "open_issues": 2,
       "language": "Rust",
       "license": "Apache-2.0",
       "default_branch": "main",
@@ -250,8 +250,8 @@
       "latest_release_at": "2026-12-14T11:43:43Z",
       "topics": [],
       "archived": false,
-      "days_inactive": 0,
-      "message": "Active (0d ago, 75 stars)"
+      "days_inactive": 1,
+      "message": "Active (1d ago, 76 stars)"
     },
     {
       "id": "opencode-antigravity-acp",
@@ -265,10 +265,10 @@
       "section_zh": "🔌 外部协议客户端与 API 网关",
       "status": "HEALTHY",
       "code": 200,
-      "health_score": 93,
+      "health_score": 90,
       "stars": 79,
       "forks": 28,
-      "open_issues": 12,
+      "open_issues": 13,
       "language": "TypeScript",
       "license": "MIT",
       "default_branch": "main",
@@ -283,8 +283,8 @@
         "opencode-plugin"
       ],
       "archived": false,
-      "days_inactive": 7,
-      "message": "Active (7d ago, 79 stars)"
+      "days_inactive": 8,
+      "message": "Active (8d ago, 79 stars)"
     },
     {
       "id": "paseo-agy-acp",
@@ -325,8 +325,8 @@
         "typescript"
       ],
       "archived": false,
-      "days_inactive": 1,
-      "message": "Active (1d ago, 79 stars)"
+      "days_inactive": 2,
+      "message": "Active (2d ago, 79 stars)"
     },
     {
       "id": "paseo-antigravity",
@@ -342,18 +342,18 @@
       "code": 200,
       "health_score": 82,
       "stars": 69,
-      "forks": 16,
-      "open_issues": 5,
+      "forks": 15,
+      "open_issues": 4,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-12T09:10:14Z",
-      "latest_release": "v0.13.0",
-      "latest_release_at": "2026-12-12T09:10:17Z",
+      "pushed_at": "2026-12-15T15:03:29Z",
+      "latest_release": "v0.13.1",
+      "latest_release_at": "2026-12-15T15:03:31Z",
       "topics": [],
       "archived": false,
-      "days_inactive": 2,
-      "message": "Active (2d ago, 69 stars)"
+      "days_inactive": 0,
+      "message": "Active (0d ago, 69 stars)"
     },
     {
       "id": "pi-antigravity-acp-provider",
@@ -368,15 +368,15 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 147,
+      "stars": 148,
       "forks": 35,
       "open_issues": 9,
       "language": "TypeScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-15T00:16:35Z",
-      "latest_release": "v0.1.26",
-      "latest_release_at": "2026-12-09T05:00:57Z",
+      "pushed_at": "2026-12-15T17:12:32Z",
+      "latest_release": "v0.1.27",
+      "latest_release_at": "2026-12-15T17:13:28Z",
       "topics": [
         "acp",
         "antigravity",
@@ -386,7 +386,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 147 stars)"
+      "message": "Active (0d ago, 148 stars)"
     },
     {
       "id": "porta",
@@ -420,8 +420,8 @@
         "websocket"
       ],
       "archived": false,
-      "days_inactive": 11,
-      "message": "Active (11d ago, 222 stars)"
+      "days_inactive": 12,
+      "message": "Active (12d ago, 222 stars)"
     },
     {
       "id": "agy-auth",
@@ -436,9 +436,9 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 90,
-      "stars": 160,
-      "forks": 22,
-      "open_issues": 1,
+      "stars": 161,
+      "forks": 23,
+      "open_issues": 2,
       "language": "Go",
       "license": "MIT",
       "default_branch": "main",
@@ -455,8 +455,8 @@
         "oauth"
       ],
       "archived": false,
-      "days_inactive": 21,
-      "message": "Active (21d ago, 160 stars)"
+      "days_inactive": 22,
+      "message": "Active (22d ago, 161 stars)"
     },
     {
       "id": "agy-switch",
@@ -471,7 +471,7 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 79,
-      "stars": 318,
+      "stars": 319,
       "forks": 46,
       "open_issues": 4,
       "language": "Rust",
@@ -483,7 +483,7 @@
       "topics": [],
       "archived": false,
       "days_inactive": 13,
-      "message": "Active (13d ago, 318 stars)"
+      "message": "Active (13d ago, 319 stars)"
     },
     {
       "id": "antigravity-junction-skill-fix",
@@ -518,8 +518,8 @@
         "windows"
       ],
       "archived": false,
-      "days_inactive": 14,
-      "message": "Active (14d ago, 0 stars)"
+      "days_inactive": 15,
+      "message": "Active (15d ago, 0 stars)"
     },
     {
       "id": "antigravity-manager",
@@ -534,13 +534,13 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 35595,
+      "stars": 35624,
       "forks": 3703,
-      "open_issues": 1475,
+      "open_issues": 1479,
       "language": "Rust",
       "license": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-15T01:34:09Z",
+      "pushed_at": "2026-12-15T20:34:33Z",
       "latest_release": "v5.0.6",
       "latest_release_at": "2026-12-06T13:03:41Z",
       "topics": [
@@ -549,7 +549,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 35595 stars)"
+      "message": "Active (0d ago, 35624 stars)"
     },
     {
       "id": "antigravity-proxy",
@@ -564,9 +564,9 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 6919,
+      "stars": 6923,
       "forks": 424,
-      "open_issues": 14,
+      "open_issues": 15,
       "language": "JavaScript",
       "license": "NOASSERTION",
       "default_branch": "main",
@@ -586,8 +586,8 @@
         "windows-proxy"
       ],
       "archived": false,
-      "days_inactive": 2,
-      "message": "Active (2d ago, 6919 stars)"
+      "days_inactive": 3,
+      "message": "Active (3d ago, 6923 stars)"
     },
     {
       "id": "draculabo-antigravity-manager",
@@ -602,9 +602,9 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 90,
-      "stars": 2695,
+      "stars": 2696,
       "forks": 316,
-      "open_issues": 26,
+      "open_issues": 27,
       "language": "TypeScript",
       "license": "NOASSERTION",
       "default_branch": "main",
@@ -624,8 +624,8 @@
         "gemini-pro"
       ],
       "archived": false,
-      "days_inactive": 6,
-      "message": "Active (6d ago, 2695 stars)"
+      "days_inactive": 7,
+      "message": "Active (7d ago, 2696 stars)"
     },
     {
       "id": "agy-beautify",
@@ -640,9 +640,9 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 217,
-      "forks": 8,
-      "open_issues": 5,
+      "stars": 223,
+      "forks": 9,
+      "open_issues": 8,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
@@ -659,8 +659,8 @@
         "token-monitor"
       ],
       "archived": false,
-      "days_inactive": 0,
-      "message": "Active (0d ago, 217 stars)"
+      "days_inactive": 1,
+      "message": "Active (1d ago, 223 stars)"
     },
     {
       "id": "agy-capsule",
@@ -675,9 +675,9 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 97,
-      "stars": 525,
+      "stars": 527,
       "forks": 23,
-      "open_issues": 0,
+      "open_issues": 1,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
@@ -694,8 +694,8 @@
         "token-usage"
       ],
       "archived": false,
-      "days_inactive": 0,
-      "message": "Active (0d ago, 525 stars)"
+      "days_inactive": 1,
+      "message": "Active (1d ago, 527 stars)"
     },
     {
       "id": "agy-context-dashboard",
@@ -710,7 +710,7 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 97,
-      "stars": 511,
+      "stars": 507,
       "forks": 28,
       "open_issues": 23,
       "language": "JavaScript",
@@ -730,8 +730,8 @@
         "token-usage"
       ],
       "archived": false,
-      "days_inactive": 0,
-      "message": "Active (0d ago, 511 stars)"
+      "days_inactive": 1,
+      "message": "Active (1d ago, 507 stars)"
     },
     {
       "id": "agy-family",
@@ -746,15 +746,15 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 111,
-      "forks": 22,
-      "open_issues": 2,
+      "stars": 125,
+      "forks": 26,
+      "open_issues": 3,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T16:23:00Z",
-      "latest_release": "v0.7.10",
-      "latest_release_at": "2026-12-14T16:23:31Z",
+      "pushed_at": "2026-12-15T16:53:41Z",
+      "latest_release": "v0.7.14",
+      "latest_release_at": "2026-12-15T16:54:27Z",
       "topics": [
         "antigravity",
         "cloudflare-workers",
@@ -765,7 +765,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 111 stars)"
+      "message": "Active (0d ago, 125 stars)"
     },
     {
       "id": "agy-fast",
@@ -780,13 +780,13 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 100,
-      "stars": 5664,
-      "forks": 275,
-      "open_issues": 18,
+      "stars": 5745,
+      "forks": 281,
+      "open_issues": 20,
       "language": "TypeScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T04:36:05Z",
+      "pushed_at": "2026-12-15T06:14:44Z",
       "latest_release": "v0.3.5",
       "latest_release_at": "2026-12-08T06:25:00Z",
       "topics": [
@@ -813,7 +813,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 5664 stars)"
+      "message": "Active (0d ago, 5745 stars)"
     },
     {
       "id": "agy-hud",
@@ -828,15 +828,15 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 141,
-      "forks": 13,
-      "open_issues": 0,
+      "stars": 144,
+      "forks": 14,
+      "open_issues": 2,
       "language": "TypeScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-08T14:59:26Z",
-      "latest_release": "v0.1.22",
-      "latest_release_at": "2026-12-08T14:51:03Z",
+      "pushed_at": "2026-12-15T05:06:56Z",
+      "latest_release": "v0.1.23",
+      "latest_release_at": "2026-12-15T03:59:29Z",
       "topics": [
         "agy",
         "agy-cli",
@@ -853,8 +853,8 @@
         "usage"
       ],
       "archived": false,
-      "days_inactive": 6,
-      "message": "Active (6d ago, 141 stars)"
+      "days_inactive": 0,
+      "message": "Active (0d ago, 144 stars)"
     },
     {
       "id": "agy-market",
@@ -869,7 +869,7 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 83,
-      "stars": 117,
+      "stars": 118,
       "forks": 4,
       "open_issues": 0,
       "language": "JavaScript",
@@ -881,7 +881,7 @@
       "topics": [],
       "archived": false,
       "days_inactive": 6,
-      "message": "Active (6d ago, 117 stars)"
+      "message": "Active (6d ago, 118 stars)"
     },
     {
       "id": "agy-max",
@@ -896,13 +896,13 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 245,
-      "forks": 11,
-      "open_issues": 0,
+      "stars": 247,
+      "forks": 12,
+      "open_issues": 5,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T12:31:41Z",
+      "pushed_at": "2026-12-15T16:38:54Z",
       "latest_release": "v1.6.1",
       "latest_release_at": "2026-12-14T12:31:42Z",
       "topics": [
@@ -917,7 +917,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 245 stars)"
+      "message": "Active (0d ago, 247 stars)"
     },
     {
       "id": "agy-powerline",
@@ -932,9 +932,9 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 136,
-      "forks": 18,
-      "open_issues": 2,
+      "stars": 138,
+      "forks": 19,
+      "open_issues": 4,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
@@ -964,8 +964,8 @@
         "tui"
       ],
       "archived": false,
-      "days_inactive": 0,
-      "message": "Active (0d ago, 136 stars)"
+      "days_inactive": 1,
+      "message": "Active (1d ago, 138 stars)"
     },
     {
       "id": "agy-powertools",
@@ -980,15 +980,15 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 100,
-      "stars": 6482,
-      "forks": 353,
-      "open_issues": 38,
+      "stars": 6589,
+      "forks": 365,
+      "open_issues": 27,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T13:52:41Z",
-      "latest_release": "v2.20.6",
-      "latest_release_at": "2026-12-13T11:51:23Z",
+      "pushed_at": "2026-12-15T12:02:46Z",
+      "latest_release": "v2.20.7",
+      "latest_release_at": "2026-12-15T09:34:02Z",
       "topics": [
         "antigravity",
         "antigravity-plugin",
@@ -998,7 +998,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 6482 stars)"
+      "message": "Active (0d ago, 6589 stars)"
     },
     {
       "id": "agystack",
@@ -1013,13 +1013,13 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 157,
+      "stars": 156,
       "forks": 21,
-      "open_issues": 1,
+      "open_issues": 0,
       "language": "Python",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-11T20:20:38Z",
+      "pushed_at": "2026-12-15T07:00:27Z",
       "latest_release": "v0.16.0",
       "latest_release_at": "2026-10-29T21:02:53Z",
       "topics": [
@@ -1033,8 +1033,8 @@
         "skills"
       ],
       "archived": false,
-      "days_inactive": 3,
-      "message": "Active (3d ago, 157 stars)"
+      "days_inactive": 0,
+      "message": "Active (0d ago, 156 stars)"
     },
     {
       "id": "antigrative-dashboard",
@@ -1049,19 +1049,19 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 89,
-      "stars": 287,
+      "stars": 286,
       "forks": 13,
-      "open_issues": 8,
+      "open_issues": 7,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T07:23:54Z",
-      "latest_release": "v0.9.28",
-      "latest_release_at": "2026-12-14T07:24:19Z",
+      "pushed_at": "2026-12-15T13:36:01Z",
+      "latest_release": "v0.9.29",
+      "latest_release_at": "2026-12-15T13:36:21Z",
       "topics": [],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 287 stars)"
+      "message": "Active (0d ago, 286 stars)"
     },
     {
       "id": "antigravity-context-intelligence",
@@ -1106,8 +1106,8 @@
         "vscode-extension"
       ],
       "archived": false,
-      "days_inactive": 1,
-      "message": "Active (1d ago, 54 stars)"
+      "days_inactive": 2,
+      "message": "Active (2d ago, 54 stars)"
     },
     {
       "id": "antigravity-agy-cmd",
@@ -1122,8 +1122,8 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 95,
-      "forks": 2,
+      "stars": 97,
+      "forks": 3,
       "open_issues": 1,
       "language": "JavaScript",
       "license": "MIT",
@@ -1148,8 +1148,8 @@
         "workflow-automation"
       ],
       "archived": false,
-      "days_inactive": 0,
-      "message": "Active (0d ago, 95 stars)"
+      "days_inactive": 1,
+      "message": "Active (1d ago, 97 stars)"
     },
     {
       "id": "antigravity-agy-dart",
@@ -1164,15 +1164,15 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 410,
-      "forks": 14,
-      "open_issues": 31,
+      "stars": 416,
+      "forks": 16,
+      "open_issues": 32,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T15:39:11Z",
-      "latest_release": "v1.21.25",
-      "latest_release_at": "2026-12-13T18:33:22Z",
+      "pushed_at": "2026-12-15T17:46:43Z",
+      "latest_release": "v1.21.27",
+      "latest_release_at": "2026-12-15T17:46:40Z",
       "topics": [
         "ai-coding",
         "antigravity",
@@ -1191,7 +1191,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 410 stars)"
+      "message": "Active (0d ago, 416 stars)"
     },
     {
       "id": "antigravity-chinese",
@@ -1206,15 +1206,15 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 356,
+      "stars": 355,
       "forks": 21,
       "open_issues": 3,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-15T02:13:48Z",
-      "latest_release": "v3.3.72",
-      "latest_release_at": "2026-12-12T02:45:03Z",
+      "pushed_at": "2026-12-15T15:37:33Z",
+      "latest_release": "v3.3.73",
+      "latest_release_at": "2026-12-15T15:37:46Z",
       "topics": [
         "ai-agent",
         "antigravity",
@@ -1237,7 +1237,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 356 stars)"
+      "message": "Active (0d ago, 355 stars)"
     },
     {
       "id": "antigravity-chinese-localization",
@@ -1252,15 +1252,15 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 100,
-      "stars": 6867,
-      "forks": 152,
-      "open_issues": 9,
+      "stars": 7003,
+      "forks": 155,
+      "open_issues": 2,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "master",
-      "pushed_at": "2026-12-14T17:30:23Z",
-      "latest_release": "v2.40.0",
-      "latest_release_at": "2026-12-12T05:19:15Z",
+      "pushed_at": "2026-12-15T07:37:25Z",
+      "latest_release": "v2.41.1",
+      "latest_release_at": "2026-12-15T07:37:25Z",
       "topics": [
         "antigravity",
         "antigravity-cn",
@@ -1272,7 +1272,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 6867 stars)"
+      "message": "Active (0d ago, 7003 stars)"
     },
     {
       "id": "antigravity-codex-theme",
@@ -1287,9 +1287,9 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 97,
-      "stars": 1017,
+      "stars": 1025,
       "forks": 51,
-      "open_issues": 3,
+      "open_issues": 2,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
@@ -1305,8 +1305,8 @@
         "token-usage"
       ],
       "archived": false,
-      "days_inactive": 0,
-      "message": "Active (0d ago, 1017 stars)"
+      "days_inactive": 1,
+      "message": "Active (1d ago, 1025 stars)"
     },
     {
       "id": "antigravity-context-viewer",
@@ -1321,15 +1321,15 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 100,
-      "stars": 3051,
+      "stars": 3063,
       "forks": 192,
-      "open_issues": 5,
+      "open_issues": 6,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T23:44:29Z",
-      "latest_release": "v1.0.33",
-      "latest_release_at": "2026-12-14T23:45:04Z",
+      "pushed_at": "2026-12-15T12:32:27Z",
+      "latest_release": "v1.0.34",
+      "latest_release_at": "2026-12-15T12:32:29Z",
       "topics": [
         "antigravity",
         "antigravity-cli",
@@ -1351,7 +1351,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 3051 stars)"
+      "message": "Active (0d ago, 3063 stars)"
     },
     {
       "id": "antigravity-desktop-cn",
@@ -1388,8 +1388,8 @@
         "windows"
       ],
       "archived": false,
-      "days_inactive": 2,
-      "message": "Active (2d ago, 656 stars)"
+      "days_inactive": 3,
+      "message": "Active (3d ago, 656 stars)"
     },
     {
       "id": "antigravity-hans",
@@ -1404,13 +1404,13 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 85,
-      "stars": 1545,
+      "stars": 1575,
       "forks": 62,
       "open_issues": 5,
       "language": "JavaScript",
       "license": null,
       "default_branch": "main",
-      "pushed_at": "2026-12-13T01:49:06Z",
+      "pushed_at": "2026-12-15T18:59:25Z",
       "latest_release": "v0.5.8",
       "latest_release_at": "2026-12-11T07:59:14Z",
       "topics": [
@@ -1419,8 +1419,8 @@
         "antigravity-tools"
       ],
       "archived": false,
-      "days_inactive": 2,
-      "message": "Active (2d ago, 1545 stars)"
+      "days_inactive": 0,
+      "message": "Active (0d ago, 1575 stars)"
     },
     {
       "id": "antigravity-langpack",
@@ -1435,7 +1435,7 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 228,
+      "stars": 229,
       "forks": 12,
       "open_issues": 0,
       "language": "JavaScript",
@@ -1465,8 +1465,8 @@
         "zh-cn"
       ],
       "archived": false,
-      "days_inactive": 0,
-      "message": "Active (0d ago, 228 stars)"
+      "days_inactive": 1,
+      "message": "Active (1d ago, 229 stars)"
     },
     {
       "id": "antigravity-panel",
@@ -1483,7 +1483,7 @@
       "health_score": 97,
       "stars": 980,
       "forks": 47,
-      "open_issues": 2,
+      "open_issues": 3,
       "language": "TypeScript",
       "license": "Apache-2.0",
       "default_branch": "main",
@@ -1506,8 +1506,8 @@
         "vscode-extension"
       ],
       "archived": false,
-      "days_inactive": 5,
-      "message": "Active (5d ago, 980 stars)"
+      "days_inactive": 6,
+      "message": "Active (6d ago, 980 stars)"
     },
     {
       "id": "antigravity-plugin-context-mode",
@@ -1522,9 +1522,9 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 90,
-      "stars": 224,
+      "stars": 228,
       "forks": 16,
-      "open_issues": 3,
+      "open_issues": 1,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
@@ -1547,8 +1547,8 @@
         "rag"
       ],
       "archived": false,
-      "days_inactive": 8,
-      "message": "Active (8d ago, 224 stars)"
+      "days_inactive": 9,
+      "message": "Active (9d ago, 228 stars)"
     },
     {
       "id": "antigravity-rtl",
@@ -1586,8 +1586,8 @@
         "vscode"
       ],
       "archived": false,
-      "days_inactive": 13,
-      "message": "Active (13d ago, 452 stars)"
+      "days_inactive": 14,
+      "message": "Active (14d ago, 452 stars)"
     },
     {
       "id": "antigravity2-cn",
@@ -1602,7 +1602,7 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 100,
-      "stars": 3850,
+      "stars": 3867,
       "forks": 177,
       "open_issues": 0,
       "language": "JavaScript",
@@ -1620,7 +1620,7 @@
       ],
       "archived": false,
       "days_inactive": 1,
-      "message": "Active (1d ago, 3850 stars)"
+      "message": "Active (1d ago, 3867 stars)"
     },
     {
       "id": "chuanban-antigravity-theme-patch",
@@ -1635,19 +1635,19 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 93,
-      "stars": 1214,
-      "forks": 67,
-      "open_issues": 4,
+      "stars": 1221,
+      "forks": 68,
+      "open_issues": 3,
       "language": "JavaScript",
       "license": "MIT",
       "default_branch": "main",
-      "pushed_at": "2026-12-12T09:58:54Z",
+      "pushed_at": "2026-12-15T13:31:38Z",
       "latest_release": "v6.3.16",
       "latest_release_at": "2026-12-12T09:59:18Z",
       "topics": [],
       "archived": false,
-      "days_inactive": 2,
-      "message": "Active (2d ago, 1214 stars)"
+      "days_inactive": 0,
+      "message": "Active (0d ago, 1221 stars)"
     },
     {
       "id": "hagemi-pet-agy",
@@ -1662,19 +1662,19 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 76,
-      "stars": 84,
-      "forks": 10,
-      "open_issues": 3,
+      "stars": 86,
+      "forks": 13,
+      "open_issues": 2,
       "language": "JavaScript",
       "license": "NOASSERTION",
       "default_branch": "main",
-      "pushed_at": "2026-12-13T00:55:05Z",
-      "latest_release": "v0.2.6",
-      "latest_release_at": "2026-12-13T00:55:06Z",
+      "pushed_at": "2026-12-15T18:31:32Z",
+      "latest_release": "v0.2.8",
+      "latest_release_at": "2026-12-15T18:31:33Z",
       "topics": [],
       "archived": false,
-      "days_inactive": 2,
-      "message": "Active (2d ago, 84 stars)"
+      "days_inactive": 0,
+      "message": "Active (0d ago, 86 stars)"
     },
     {
       "id": "obsidian-prism",
@@ -1689,13 +1689,13 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 100,
-      "stars": 5643,
-      "forks": 265,
-      "open_issues": 48,
+      "stars": 5714,
+      "forks": 267,
+      "open_issues": 56,
       "language": "JavaScript",
       "license": "GPL-3.0",
       "default_branch": "main",
-      "pushed_at": "2026-12-14T15:28:19Z",
+      "pushed_at": "2026-12-15T11:09:41Z",
       "latest_release": "v1.0.9",
       "latest_release_at": "2026-12-09T05:58:51Z",
       "topics": [
@@ -1711,7 +1711,7 @@
       ],
       "archived": false,
       "days_inactive": 0,
-      "message": "Active (0d ago, 5643 stars)"
+      "message": "Active (0d ago, 5714 stars)"
     },
     {
       "id": "qiaomu-ui-learn-agy",
@@ -1726,7 +1726,7 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 90,
-      "stars": 202,
+      "stars": 204,
       "forks": 19,
       "open_issues": 1,
       "language": "TypeScript",
@@ -1744,8 +1744,8 @@
         "vibe-coding"
       ],
       "archived": false,
-      "days_inactive": 14,
-      "message": "Active (14d ago, 202 stars)"
+      "days_inactive": 15,
+      "message": "Active (15d ago, 204 stars)"
     },
     {
       "id": "vscode-antigravity-cockpit",
@@ -1760,7 +1760,7 @@
       "status": "HEALTHY",
       "code": 200,
       "health_score": 87,
-      "stars": 4885,
+      "stars": 4884,
       "forks": 148,
       "open_issues": 30,
       "language": "TypeScript",
@@ -1771,8 +1771,8 @@
       "latest_release_at": "2026-11-12T08:58:01Z",
       "topics": [],
       "archived": false,
-      "days_inactive": 32,
-      "message": "Active (32d ago, 4885 stars)"
+      "days_inactive": 33,
+      "message": "Active (33d ago, 4884 stars)"
     }
   ]
 }
