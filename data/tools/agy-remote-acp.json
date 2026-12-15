@@ -1,0 +1,25 @@
+{
+  "id": "agy-remote-acp",
+  "name": "agy-remote-acp",
+  "repo": "022512db-netizen/agy-remote-acp",
+  "url": "https://github.com/022512db-netizen/agy-remote-acp",
+  "category": "acp-gateways-integrations",
+  "description_en": "Zero-dependency Python HTTPS/SSE remote headless ACP gateway, reverse sandboxed local workspace bridge (workpc MCP), protocol noise filter, and official quota/usage dashboard wrapping unmodified agy acp.",
+  "description_zh": "纯 Python 标准库零依赖远程无头 ACP 网关，通过标准 443 HTTPS/SSE 封装未修改官方 agy acp，内置反向本地代码沙箱桥（workpc MCP）、协议降噪与实时官方额度看板。",
+  "exclusivity_reason_en": "Wraps unmodified official agy acp --stdio --sandbox and official /usage commands without reading OAuth tokens, exposing raw model proxies, or performing automatic account failover.",
+  "exclusivity_reason_zh": "仅封装未修改官方 agy acp --stdio --sandbox 与内置 /usage 命令，不读取 OAuth 凭据、不对外暴露裸模型反代且严禁自动切号轮换。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Python",
+    "ACP",
+    "Remote",
+    "Gateway",
+    "Quota"
+  ],
+  "install_hint": "Clone repo on remote Linux server with Caddy HTTPS and run work_acp.py / work_bridge.py on local workstation per README",
+  "added_at": "2026-12-15"
+}

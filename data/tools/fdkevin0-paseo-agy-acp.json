@@ -1,0 +1,22 @@
+{
+  "id": "fdkevin0-paseo-agy-acp",
+  "name": "@fdkevin/paseo-agy-acp",
+  "repo": "fdkevin0/paseo-agy-acp",
+  "url": "https://github.com/fdkevin0/paseo-agy-acp",
+  "category": "acp-gateways-integrations",
+  "description_en": "MIT-licensed Paseo 0.19+ plugin connecting native agy acp sessions, tool approvals, rich timeline cards, subagent Brain transcripts, and /usage quota telemetry alongside the built-in provider.",
+  "description_zh": "MIT 协议的 Paseo 0.19+ 官方 agy acp 提供商插件，支持原生会话导入恢复、工具审批、时间线卡片、子代理 Brain 记录与 /usage 配额监控，可与内置提供商共存。",
+  "exclusivity_reason_en": "Runs the locally authenticated agy acp binary natively on the Paseo daemon host without replacing agy's agent loop, extracting tokens, or bypassing approvals.",
+  "exclusivity_reason_zh": "在 Paseo 守护进程宿主机上原生调用本地已登录的 agy acp，保留官方工具与审批链路，不读取凭据且不篡改代理循环。",
+  "platforms": [
+    "Linux"
+  ],
+  "tags": [
+    "TypeScript",
+    "ACP",
+    "Provider",
+    "Paseo"
+  ],
+  "install_hint": "paseo plugin install npm:@fdkevin/paseo-agy-acp (or git:fdkevin0/paseo-agy-acp)",
+  "added_at": "2026-12-15"
+}

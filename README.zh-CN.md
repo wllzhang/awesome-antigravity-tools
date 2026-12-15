@@ -4,9 +4,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.zh-CN.md)
-[![收录工具数](https://img.shields.io/badge/精选收录-62%20%E4%B8%AA%E5%B7%A5%E5%85%B7-4285F4.svg)](#目录)
+[![收录工具数](https://img.shields.io/badge/精选收录-68%20%E4%B8%AA%E5%B7%A5%E5%85%B7-4285F4.svg)](#目录)
 [![每日健康巡检](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
-[![巡检状态](https://img.shields.io/badge/巡检状态-62/62%20%E6%B4%BB%E8%B7%83%20%28100%25%29-brightgreen)](health_report.zh-CN.md)
+[![巡检状态](https://img.shields.io/badge/巡检状态-68/68%20%E6%B4%BB%E8%B7%83%20%28100%25%29-brightgreen)](health_report.zh-CN.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
 
 > 纯粹且极致：由 Schema 严格校验的精选目录，只收录 **100% 专为 Google Antigravity 设计研发** 的原生 IDE 扩展、底层系统补丁、运行时热修补与专用工程网关。
@@ -26,7 +26,7 @@
 - 正面攻克 Antigravity 运行时的特定缺陷、系统级死锁或配额盲区；
 - 由统一数据源 `data/tools.json` 驱动，每日自动执行健康度与活性巡检（`scripts/health-check.py`）。
 
-> **生态脉搏**：共收录 `62` 款专有工具（`10` 个分类）· 合计 `105.1k` Stars · `62/62` 活跃（`100.0%`）· 平均健康分：`90.2/100`（[完整巡检报告](health_report.zh-CN.md)）
+> **生态脉搏**：共收录 `68` 款专有工具（`10` 个分类）· 合计 `105.3k` Stars · `68/68` 活跃（`100.0%`）· 平均健康分：`89.4/100`（[完整巡检报告](health_report.zh-CN.md)）
 
 ---
 
@@ -36,11 +36,11 @@
 - [🎨 桌面工作台与主题 (9)](#-桌面工作台与主题)
 - [🌐 多语言本地化与排版 (7)](#-多语言本地化与排版)
 - [📊 配额与上下文监控 (9)](#-配额与上下文监控)
-- [💻 CLI 终端状态栏与 TUI (3)](#-cli-终端状态栏与-tui)
+- [💻 CLI 终端状态栏与 TUI (5)](#-cli-终端状态栏与-tui)
 - [👥 多账号管理与切换 (6)](#-多账号管理与切换)
-- [⚡ 性能加速与工作流插件 (6)](#-性能加速与工作流插件)
-- [🔌 ACP 网关与外部客户端集成 (11)](#-acp-网关与外部客户端集成)
-- [📱 远程控制与 IM 协作 (4)](#-远程控制与-im-协作)
+- [⚡ 性能加速与工作流插件 (7)](#-性能加速与工作流插件)
+- [🔌 ACP 网关与外部客户端集成 (13)](#-acp-网关与外部客户端集成)
+- [📱 远程控制与 IM 协作 (5)](#-远程控制与-im-协作)
 - [🔧 网络代理、底层修复与开发工具 (4)](#-网络代理底层修复与开发工具)
 - [🏷️ 项目徽章 (Badge)](#️-项目徽章-badge)
 - [🤝 参与贡献](#-参与贡献)
@@ -109,7 +109,9 @@
 
 - [agy-hud](https://github.com/franksde/agy-hud) - 专为 Google Antigravity CLI（`agy`）打造的终端状态栏 HUD 插件，实时展示上下文占用、模型配额余量、当前模型信息与智能体运行状态。 `TypeScript` `CLI` `HUD` `Quota` `Plugin`
 - [agy-powerline](https://github.com/wassim-azi/agy-powerline) - 零依赖的 Antigravity CLI（`agy`）Powerline 终端状态栏插件，支持 Gemini/Claude 配额消耗速率预警、上下文仪表、Git 组件与 22 套主题，官网 [agy-powerline.com](https://agy-powerline.com/) 提供文档与在线配置器。 `JavaScript` `CLI` `Statusline` `Quota` `Plugin`
+- [agy-tern](https://github.com/oktavsm/agy-tern) - 面向官方 agy acp CLI 的原生 Tern Surface Protocol 终端前端，提供行内原生 Diff、可折叠计划停靠栏、分组 /model 与 Orchestrator 选择器及交互式问答弹窗。 `TypeScript` `Tern` `TUI` `ACP` `CLI`
 - [agy-tui](https://github.com/jswysnemc/agy-tui) - 基于 Rust 的官方 agy acp 终端 TUI 前端，提供 update_steps 追踪、ask_question 抽屉、transcript.jsonl 子代理监控与多套主题配色。 `Rust` `TUI` `ACP` `Terminal` `CLI`
+- [Oh My Agy](https://github.com/liansishen/oh-my-agy) - 基于 Tern Surface Protocol 与官方 agy acp 构建的独立终端前端 CLI（oma），提供原生 Plan Review（/artifact）、蜂群实时看板、Orchestrator 三段式胶囊、内置 /todo 清单与中英双语界面。 `TypeScript` `Tern` `TUI` `ACP` `CLI`
 
 ---
 
@@ -135,6 +137,7 @@
 - [Antigravity-agy-cmd](https://github.com/zou172866/Antigravity-agy-cmd) - Google Antigravity 桌面端与 IDE 原生工作流插件，提供任务级多智能体自动路由、已批准计划自动派工 Boost、卡壳只读排查、防绕过审批守卫、Stop 钩子测试自动续跑及右侧面板。 `JavaScript` `Plugin` `Hooks` `Sidecar` `Workflow`
 - [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) - Google Antigravity 原生性能优化插件，集成 KV 提示词缓存自动预热保活、FTS5 上下文降噪、实时上下文监控与崩溃会话恢复。 `JavaScript` `Plugin` `MCP` `Cache` `Context`
 - [antigravity-plugin-context-mode](https://github.com/Domush/antigravity-plugin-context-mode) - 专为 Google Antigravity 打造的零依赖本地上下文压缩插件，自动拦截冗长终端输出、构建日志与大文件灌入历史会话，降低 90% 以上提示词 Token 膨胀。 `JavaScript` `Plugin` `Context` `Hooks` `Performance`
+- [antigravity-token-guard](https://github.com/zackruce/antigravity-token-guard) - 纯 Python 零依赖 5 层 Token 节省与提示词缓存保护管线，覆盖 Antigravity App、CLI、IDE 与 ACP，提供有界读取、Serena LSP 路由、前缀改写拦截与空闲压缩。 `Python` `Hooks` `Prompt Cache` `Context` `CLI`
 - [Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard) - 纯 Python 3.9+ 标准库零依赖上下文守护与 SHA-256 固定版本 /handoff 接力插件，在 260k/300k 首字延迟悬崖与 30 分钟缓存失效前预警，支持崩溃安全会话对账与只读本地日志自测报告卡。 `Python` `Hooks` `Plugin` `Context` `Benchmark`
 
 ---
@@ -143,9 +146,11 @@
 
 基于官方 `agy acp` / Enterprise Gateway (`genai`) 协议构建的 API 网关、OpenCode/Paseo/Pi/AstrBot 外部宿主适配器及 Google Flow 配套媒体网关。
 
+- [@fdkevin/paseo-agy-acp](https://github.com/fdkevin0/paseo-agy-acp) - MIT 协议的 Paseo 0.19+ 官方 agy acp 提供商插件，支持原生会话导入恢复、工具审批、时间线卡片、子代理 Brain 记录与 /usage 配额监控，可与内置提供商共存。 `TypeScript` `ACP` `Provider` `Paseo`
 - [ACP-Ant](https://github.com/czg86389-hub/ACP-Ant) - 基于 Google 官方 Antigravity CLI ACP 协议构建的 OpenAI/Anthropic 兼容 API 服务，支持多账号独立代理与工具调用。 `Python` `ACP` `Gateway`
 - [agy-gateway](https://github.com/shukoilab/agy-gateway) - 基于官方本地 `agy acp` 构建的无状态 TypeScript HTTP/SSE 网关，暴露 OpenAI 与 Anthropic 兼容接口，支持反向 MCP 工具续跑、哈希热会话复用与严格前缀 `session/resume`。 `TypeScript` `ACP` `Gateway` `OpenAI` `Anthropic`
 - [agy-gyro](https://github.com/topjohnwu/agy-gyro) - 基于 Rust 构建的高性能本地 Antigravity Enterprise Gateway（`genai` 协议网关）、HTTP 429/5xx 自动重试代理与实时 Token 监控器。 `Rust` `Gateway` `Proxy` `Telemetry`
+- [agy-remote-acp](https://github.com/022512db-netizen/agy-remote-acp) - 纯 Python 标准库零依赖远程无头 ACP 网关，通过标准 443 HTTPS/SSE 封装未修改官方 agy acp，内置反向本地代码沙箱桥（workpc MCP）、协议降噪与实时官方额度看板。 `Python` `ACP` `Remote` `Gateway` `Quota`
 - [astrbot_plugin_antigravity_acp](https://github.com/sl251/astrbot_plugin_antigravity_acp) - 将官方 agy acp stdio 协议接入 AstrBot 的原生模型提供商插件，支持思考档位、MCP 工具调用、图像输入与 WebUI 运行监控面板。 `Python` `ACP` `Provider` `AstrBot` `Web`
 - [flow2api](https://github.com/TheSmallHanCat/flow2api) - 面向 Google Flow（Veo 3.1、Nano Banana 与 Omni）的 OpenAI 与 Gemini 兼容 API 网关，支持多账号池负载均衡、Cookie 自动刷新、代理与 Web 管理后台。 `Python` `Docker` `Google-Flow` `Gateway`
 - [liftgate](https://github.com/acking-you/liftgate) - 专为 Antigravity 官方 `agy acp`（Agent Client Protocol）通道构建的原生 API 网关与 GPUI 桌面控制中心，免除任何账号池与封号风险。 `Rust` `GPUI` `Gateway`
@@ -161,6 +166,7 @@
 
 自托管移动端 PWA 伴侣、内置多智能体 Telegram 风格 IM 工作台及企微等远程会话控制桥接工具。
 
+- [AGY Go](https://github.com/Kailian5922/agy-go) - 面向未修改官方 agy CLI 的免 Root Android 客户端与本机三态运行引擎（Appine Debian 13 / Bionic / PRoot），支持 SAF Host-FUSE 挂载、SSH 远程 ACP 与 Shizuku 虚拟屏 MCP 控机。 `Dart` `Android` `ACP` `SSH` `MCP`
 - [agy-bot](https://github.com/JerryXiong/agy-bot) - 严格基于官方 `agy acp --stdio` 与原生 Sidecar 构建的 Antigravity 内置多智能体 Telegram 风格 IM 工作台，支持常驻热会话、内联工具审批、独立 macOS 应用及 Tailscale 移动端 PWA。 `JavaScript` `ACP` `Plugin` `Sidecar` `PWA`
 - [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - macOS 守护进程与生命周期 Hook 插件，通过企微智能机器人长连接（无需公网服务器）在手机企业微信遥控本机 Antigravity (agy) 终端会话与后台 agy acp 会话，支持会话切换与历史恢复、附件投递、模型/权限模式切换、工具审批卡片与产物回传。 `Node.js` `ACP` `WeCom` `Remote Control` `Hook Plugin`
 - [porta](https://github.com/L1M80/porta) - 轻量级自托管 Google Antigravity 远程 Web 控制端与移动端 PWA 伴侣应用，基于 WebSocket 实时同步与操控本机会话。 `TypeScript` `Web` `Mobile` `PWA`

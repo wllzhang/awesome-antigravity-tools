@@ -838,6 +838,31 @@
       "added_at": "2026-11-26"
     },
     {
+      "id": "agy-tern",
+      "name": "agy-tern",
+      "repo": "oktavsm/agy-tern",
+      "url": "https://github.com/oktavsm/agy-tern",
+      "category": "cli-terminal-hud",
+      "description_en": "Native Tern Surface Protocol terminal frontend for the official agy acp CLI featuring inline native diffs, pinned Plan dock, grouped /model and Orchestrator pickers, and ACP follow-up modals.",
+      "description_zh": "面向官方 agy acp CLI 的原生 Tern Surface Protocol 终端前端，提供行内原生 Diff、可折叠计划停靠栏、分组 /model 与 Orchestrator 选择器及交互式问答弹窗。",
+      "exclusivity_reason_en": "Spawns official agy acp --sandbox over stdio ACP JSON-RPC and renders Antigravity-specific models, Orchestrator settings, and elicitation/create modals without touching OAuth tokens.",
+      "exclusivity_reason_zh": "通过标准 stdio ACP JSON-RPC 拉起官方 agy acp --sandbox，原生呈现 Antigravity 模型、Orchestrator 配置与交互式问答，不读取或存储 OAuth 凭据。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "TypeScript",
+        "Tern",
+        "TUI",
+        "ACP",
+        "CLI"
+      ],
+      "install_hint": "curl -fsSL https://agy-tern.oktaavsm.xyz/install.sh | bash (or irm https://agy-tern.oktaavsm.xyz/install.ps1 | iex on Windows)",
+      "added_at": "2026-12-15"
+    },
+    {
       "id": "agy-tui",
       "name": "agy-tui",
       "repo": "jswysnemc/agy-tui",
@@ -861,6 +886,31 @@
       ],
       "install_hint": "cargo install --path . (or download prebuilt binary from GitHub Releases)",
       "added_at": "2026-12-01"
+    },
+    {
+      "id": "oh-my-agy",
+      "name": "Oh My Agy",
+      "repo": "liansishen/oh-my-agy",
+      "url": "https://github.com/liansishen/oh-my-agy",
+      "category": "cli-terminal-hud",
+      "description_en": "Standalone Tern Surface Protocol CLI frontend (oma) for official agy acp featuring native Plan Review (/artifact), Swarm Board overview, Orchestrator 3-pill selector, built-in /todo HUD, and bilingual en/zh-CN UI.",
+      "description_zh": "基于 Tern Surface Protocol 与官方 agy acp 构建的独立终端前端 CLI（oma），提供原生 Plan Review（/artifact）、蜂群实时看板、Orchestrator 三段式胶囊、内置 /todo 清单与中英双语界面。",
+      "exclusivity_reason_en": "Built exclusively around official agy acp 1.5.21-1.5.28, parsing Antigravity Swarm Board files, Orchestrator plan/exec tiers, /artifact plan reviews, and ~/.gemini/antigravity-cli/settings.json.",
+      "exclusivity_reason_zh": "专为官方 agy acp 构建，原生对接 Antigravity 蜂群看板文件、Orchestrator 编排档位、/artifact 计划审阅与 ~/.gemini/antigravity-cli/settings.json。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "TypeScript",
+        "Tern",
+        "TUI",
+        "ACP",
+        "CLI"
+      ],
+      "install_hint": "curl -fsSL https://raw.githubusercontent.com/liansishen/oh-my-agy/main/scripts/install.sh | sh (or install.ps1 on Windows)",
+      "added_at": "2026-12-15"
     },
     {
       "id": "agy-auth",
@@ -1136,6 +1186,31 @@
       "added_at": "2026-12-14"
     },
     {
+      "id": "antigravity-token-guard",
+      "name": "antigravity-token-guard",
+      "repo": "zackruce/antigravity-token-guard",
+      "url": "https://github.com/zackruce/antigravity-token-guard",
+      "category": "performance-workflow-plugins",
+      "description_en": "Zero-dependency Python 5-layer token-saving and prompt-cache protection pipeline for Antigravity App, CLI, IDE, and ACP with bounded reads, Serena LSP routing, prefix-edit guards, and idle compaction.",
+      "description_zh": "纯 Python 零依赖 5 层 Token 节省与提示词缓存保护管线，覆盖 Antigravity App、CLI、IDE 与 ACP，提供有界读取、Serena LSP 路由、前缀改写拦截与空闲压缩。",
+      "exclusivity_reason_en": "Installs directly into ~/.gemini/config/hooks.json (PreInvocation/PreToolUse), GEMINI.md, and antigravity-cli/statusline.py without background AFK pings or OAuth access.",
+      "exclusivity_reason_zh": "专为 ~/.gemini/config/hooks.json（PreInvocation/PreToolUse）、GEMINI.md 与 antigravity-cli/statusline.py 打造，不发送后台保活请求且不触碰 OAuth 凭据。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Python",
+        "Hooks",
+        "Prompt Cache",
+        "Context",
+        "CLI"
+      ],
+      "install_hint": "git clone https://github.com/zackruce/antigravity-token-guard.git && python antigravity-token-guard/install.py",
+      "added_at": "2026-12-15"
+    },
+    {
       "id": "antigravity-compaction-guard",
       "name": "Compaction Guard",
       "repo": "Riho-He/antigravity-compaction-guard",
@@ -1158,6 +1233,28 @@
       ],
       "added_at": "2026-12-03",
       "install_hint": "git clone --depth 1 https://github.com/Riho-He/antigravity-compaction-guard.git ~/.gemini/config/plugins/compaction-guard"
+    },
+    {
+      "id": "fdkevin0-paseo-agy-acp",
+      "name": "@fdkevin/paseo-agy-acp",
+      "repo": "fdkevin0/paseo-agy-acp",
+      "url": "https://github.com/fdkevin0/paseo-agy-acp",
+      "category": "acp-gateways-integrations",
+      "description_en": "MIT-licensed Paseo 0.19+ plugin connecting native agy acp sessions, tool approvals, rich timeline cards, subagent Brain transcripts, and /usage quota telemetry alongside the built-in provider.",
+      "description_zh": "MIT 协议的 Paseo 0.19+ 官方 agy acp 提供商插件，支持原生会话导入恢复、工具审批、时间线卡片、子代理 Brain 记录与 /usage 配额监控，可与内置提供商共存。",
+      "exclusivity_reason_en": "Runs the locally authenticated agy acp binary natively on the Paseo daemon host without replacing agy's agent loop, extracting tokens, or bypassing approvals.",
+      "exclusivity_reason_zh": "在 Paseo 守护进程宿主机上原生调用本地已登录的 agy acp，保留官方工具与审批链路，不读取凭据且不篡改代理循环。",
+      "platforms": [
+        "Linux"
+      ],
+      "tags": [
+        "TypeScript",
+        "ACP",
+        "Provider",
+        "Paseo"
+      ],
+      "install_hint": "paseo plugin install npm:@fdkevin/paseo-agy-acp (or git:fdkevin0/paseo-agy-acp)",
+      "added_at": "2026-12-15"
     },
     {
       "id": "acp-ant",
@@ -1228,6 +1325,31 @@
       ],
       "install_hint": "Download prebuilt binary from GitHub Releases or build with Cargo",
       "added_at": "2026-11-26"
+    },
+    {
+      "id": "agy-remote-acp",
+      "name": "agy-remote-acp",
+      "repo": "022512db-netizen/agy-remote-acp",
+      "url": "https://github.com/022512db-netizen/agy-remote-acp",
+      "category": "acp-gateways-integrations",
+      "description_en": "Zero-dependency Python HTTPS/SSE remote headless ACP gateway, reverse sandboxed local workspace bridge (workpc MCP), protocol noise filter, and official quota/usage dashboard wrapping unmodified agy acp.",
+      "description_zh": "纯 Python 标准库零依赖远程无头 ACP 网关，通过标准 443 HTTPS/SSE 封装未修改官方 agy acp，内置反向本地代码沙箱桥（workpc MCP）、协议降噪与实时官方额度看板。",
+      "exclusivity_reason_en": "Wraps unmodified official agy acp --stdio --sandbox and official /usage commands without reading OAuth tokens, exposing raw model proxies, or performing automatic account failover.",
+      "exclusivity_reason_zh": "仅封装未修改官方 agy acp --stdio --sandbox 与内置 /usage 命令，不读取 OAuth 凭据、不对外暴露裸模型反代且严禁自动切号轮换。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Python",
+        "ACP",
+        "Remote",
+        "Gateway",
+        "Quota"
+      ],
+      "install_hint": "Clone repo on remote Linux server with Caddy HTTPS and run work_acp.py / work_bridge.py on local workstation per README",
+      "added_at": "2026-12-15"
     },
     {
       "id": "astrbot-plugin-antigravity-acp",
@@ -1413,6 +1535,29 @@
       ],
       "install_hint": "Install via npm/npx per repository README",
       "added_at": "2026-11-18"
+    },
+    {
+      "id": "agy-go",
+      "name": "AGY Go",
+      "repo": "Kailian5922/agy-go",
+      "url": "https://github.com/Kailian5922/agy-go",
+      "category": "remote-control-im",
+      "description_en": "Rootless Android client and on-device runtime for the unmodified official agy CLI via Appine Debian 13, Native Bionic, or PRoot Ubuntu with SAF Host-FUSE workspaces, SSH remote ACP, and Shizuku MCP phone control.",
+      "description_zh": "面向未修改官方 agy CLI 的免 Root Android 客户端与本机三态运行引擎（Appine Debian 13 / Bionic / PRoot），支持 SAF Host-FUSE 挂载、SSH 远程 ACP 与 Shizuku 虚拟屏 MCP 控机。",
+      "exclusivity_reason_en": "Runs the unmodified official Google Antigravity CLI (agy) over ACP and headless CLI with the official 136-plugin catalog, without binary patching, region bypass, or OAuth token extraction.",
+      "exclusivity_reason_zh": "仅运行未修改的官方 Google Antigravity CLI（agy）并经由官方 ACP 与插件生态交互，无二进制补丁、地区绕过或 OAuth 凭据提取。",
+      "platforms": [
+        "Mobile"
+      ],
+      "tags": [
+        "Dart",
+        "Android",
+        "ACP",
+        "SSH",
+        "MCP"
+      ],
+      "install_hint": "Download agy-go-arm64.apk (or agy-go-arm64-proot.apk) from GitHub Releases (Android 8.0+ arm64)",
+      "added_at": "2026-12-15"
     },
     {
       "id": "agy-bot",

@@ -1,0 +1,25 @@
+{
+  "id": "agy-tern",
+  "name": "agy-tern",
+  "repo": "oktavsm/agy-tern",
+  "url": "https://github.com/oktavsm/agy-tern",
+  "category": "cli-terminal-hud",
+  "description_en": "Native Tern Surface Protocol terminal frontend for the official agy acp CLI featuring inline native diffs, pinned Plan dock, grouped /model and Orchestrator pickers, and ACP follow-up modals.",
+  "description_zh": "面向官方 agy acp CLI 的原生 Tern Surface Protocol 终端前端，提供行内原生 Diff、可折叠计划停靠栏、分组 /model 与 Orchestrator 选择器及交互式问答弹窗。",
+  "exclusivity_reason_en": "Spawns official agy acp --sandbox over stdio ACP JSON-RPC and renders Antigravity-specific models, Orchestrator settings, and elicitation/create modals without touching OAuth tokens.",
+  "exclusivity_reason_zh": "通过标准 stdio ACP JSON-RPC 拉起官方 agy acp --sandbox，原生呈现 Antigravity 模型、Orchestrator 配置与交互式问答，不读取或存储 OAuth 凭据。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "TypeScript",
+    "Tern",
+    "TUI",
+    "ACP",
+    "CLI"
+  ],
+  "install_hint": "curl -fsSL https://agy-tern.oktaavsm.xyz/install.sh | bash (or irm https://agy-tern.oktaavsm.xyz/install.ps1 | iex on Windows)",
+  "added_at": "2026-12-15"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "oh-my-agy",
+  "name": "Oh My Agy",
+  "repo": "liansishen/oh-my-agy",
+  "url": "https://github.com/liansishen/oh-my-agy",
+  "category": "cli-terminal-hud",
+  "description_en": "Standalone Tern Surface Protocol CLI frontend (oma) for official agy acp featuring native Plan Review (/artifact), Swarm Board overview, Orchestrator 3-pill selector, built-in /todo HUD, and bilingual en/zh-CN UI.",
+  "description_zh": "基于 Tern Surface Protocol 与官方 agy acp 构建的独立终端前端 CLI（oma），提供原生 Plan Review（/artifact）、蜂群实时看板、Orchestrator 三段式胶囊、内置 /todo 清单与中英双语界面。",
+  "exclusivity_reason_en": "Built exclusively around official agy acp 1.5.21-1.5.28, parsing Antigravity Swarm Board files, Orchestrator plan/exec tiers, /artifact plan reviews, and ~/.gemini/antigravity-cli/settings.json.",
+  "exclusivity_reason_zh": "专为官方 agy acp 构建，原生对接 Antigravity 蜂群看板文件、Orchestrator 编排档位、/artifact 计划审阅与 ~/.gemini/antigravity-cli/settings.json。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "TypeScript",
+    "Tern",
+    "TUI",
+    "ACP",
+    "CLI"
+  ],
+  "install_hint": "curl -fsSL https://raw.githubusercontent.com/liansishen/oh-my-agy/main/scripts/install.sh | sh (or install.ps1 on Windows)",
+  "added_at": "2026-12-15"
+}

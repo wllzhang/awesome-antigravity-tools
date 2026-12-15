@@ -4,9 +4,9 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Curated Tools](https://img.shields.io/badge/Curated-62%20Tools-4285F4.svg)](#contents)
+[![Curated Tools](https://img.shields.io/badge/Curated-68%20Tools-4285F4.svg)](#contents)
 [![Daily Health Audit](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
-[![Repository Health](https://img.shields.io/badge/Health%20Audit-62/62%20Active%20%28100%25%29-brightgreen)](health_report.md)
+[![Repository Health](https://img.shields.io/badge/Health%20Audit-68/68%20Active%20%28100%25%29-brightgreen)](health_report.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
 
 > A strictly curated, schema-validated directory of **100% native, dedicated tools, IDE extensions, runtime hotfixes, and engineering gateways** built exclusively for Google Antigravity.
@@ -26,7 +26,7 @@ Most "awesome" lists in the AI agent space are flooded with two types of noise:
 - Directly fixes critical Antigravity bugs, OS runtime limitations, or telemetry blind spots.
 - Verified daily by our automated health audit (`scripts/health-check.py`) and backed by a single-source-of-truth JSON catalog (`data/tools.json`).
 
-> **Ecosystem Pulse**: `62` curated tools across `10` categories · `105.1k` combined GitHub stars · `62/62` active (`100.0%`) · Avg Health Score: `90.2/100` ([Full Audit](health_report.md))
+> **Ecosystem Pulse**: `68` curated tools across `10` categories · `105.3k` combined GitHub stars · `68/68` active (`100.0%`) · Avg Health Score: `89.4/100` ([Full Audit](health_report.md))
 
 ---
 
@@ -36,11 +36,11 @@ Most "awesome" lists in the AI agent space are flooded with two types of noise:
 - [Desktop Workbenches & Themes (9)](#-desktop-workbenches--themes)
 - [Localization & RTL Patches (7)](#-localization--rtl-patches)
 - [Quota, Context & Usage Telemetry (9)](#-quota-context--usage-telemetry)
-- [CLI Statuslines & TUI (3)](#-cli-statuslines--tui)
+- [CLI Statuslines & TUI (5)](#-cli-statuslines--tui)
 - [Multi-Account Managers (6)](#-multi-account-managers)
-- [Performance, Context & Workflow (6)](#-performance-context--workflow)
-- [ACP Gateways & Client Integrations (11)](#-acp-gateways--client-integrations)
-- [Remote Control & IM Workbenches (4)](#-remote-control--im-workbenches)
+- [Performance, Context & Workflow (7)](#-performance-context--workflow)
+- [ACP Gateways & Client Integrations (13)](#-acp-gateways--client-integrations)
+- [Remote Control & IM Workbenches (5)](#-remote-control--im-workbenches)
 - [Proxy, System Fixes & Utilities (4)](#-proxy-system-fixes--utilities)
 - [Badge](#️-badge)
 - [Contributing](#-contributing)
@@ -109,7 +109,9 @@ Native terminal statuslines, Powerline quota pacing meters, and rich TUI fronten
 
 - [agy-hud](https://github.com/franksde/agy-hud) - Native terminal statusline HUD plugin for Google Antigravity CLI (`agy`) displaying real-time context consumption, model quota usage, active model info, and agent status. `TypeScript` `CLI` `HUD` `Quota` `Plugin`
 - [agy-powerline](https://github.com/wassim-azi/agy-powerline) - Zero-dependency Powerline statusline plugin for Antigravity CLI (`agy`) with Gemini/Claude quota pacing, context meters, Git widgets, 22 themes, and configurator at [agy-powerline.com](https://agy-powerline.com/). `JavaScript` `CLI` `Statusline` `Quota` `Plugin`
+- [agy-tern](https://github.com/oktavsm/agy-tern) - Native Tern Surface Protocol terminal frontend for the official agy acp CLI featuring inline native diffs, pinned Plan dock, grouped /model and Orchestrator pickers, and ACP follow-up modals. `TypeScript` `Tern` `TUI` `ACP` `CLI`
 - [agy-tui](https://github.com/jswysnemc/agy-tui) - Rust terminal TUI frontend for the official agy acp CLI featuring update_steps tracking, ask_question drawers, transcript.jsonl subagent monitoring, and theme customization. `Rust` `TUI` `ACP` `Terminal` `CLI`
+- [Oh My Agy](https://github.com/liansishen/oh-my-agy) - Standalone Tern Surface Protocol CLI frontend (oma) for official agy acp featuring native Plan Review (/artifact), Swarm Board overview, Orchestrator 3-pill selector, built-in /todo HUD, and bilingual en/zh-CN UI. `TypeScript` `Tern` `TUI` `ACP` `CLI`
 
 ---
 
@@ -135,6 +137,7 @@ Native Antigravity plugins and lifecycle hooks that cut prompt token bloat, keep
 - [Antigravity-agy-cmd](https://github.com/zou172866/Antigravity-agy-cmd) - Native Antigravity Desktop and IDE workflow plugin adding task-based multi-agent routing, automatic Boost dispatch, read-only stuck recovery, anti-bypass plan guards, Stop-hook test retries, and a sidecar panel. `JavaScript` `Plugin` `Hooks` `Sidecar` `Workflow`
 - [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) - Native Google Antigravity plugin combining automatic KV prompt-cache warm-up, SQLite FTS5 context compression, live context metering, and crashed session recovery. `JavaScript` `Plugin` `MCP` `Cache` `Context`
 - [antigravity-plugin-context-mode](https://github.com/Domush/antigravity-plugin-context-mode) - Zero-dependency local-first context compression plugin for Google Antigravity that intercepts verbose terminal output, build logs, and large files to cut prompt token bloat by over 90%. `JavaScript` `Plugin` `Context` `Hooks` `Performance`
+- [antigravity-token-guard](https://github.com/zackruce/antigravity-token-guard) - Zero-dependency Python 5-layer token-saving and prompt-cache protection pipeline for Antigravity App, CLI, IDE, and ACP with bounded reads, Serena LSP routing, prefix-edit guards, and idle compaction. `Python` `Hooks` `Prompt Cache` `Context` `CLI`
 - [Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard) - Zero-dependency Python 3.9+ context watchdog and SHA-256 revision-pinned /handoff relay preventing 300k+ TTFT cliffs and 30m+ KV-cache drops, with crash-safe ConversationService reconciliation and a local log benchmark. `Python` `Hooks` `Plugin` `Context` `Benchmark`
 
 ---
@@ -143,9 +146,11 @@ Native Antigravity plugins and lifecycle hooks that cut prompt token bloat, keep
 
 Compliant OpenAI/Anthropic API gateways, Enterprise Gateway (`genai`) proxies, external ACP host providers (OpenCode, Paseo, Pi, AstrBot), and companion Google Flow media gateways.
 
+- [@fdkevin/paseo-agy-acp](https://github.com/fdkevin0/paseo-agy-acp) - MIT-licensed Paseo 0.19+ plugin connecting native agy acp sessions, tool approvals, rich timeline cards, subagent Brain transcripts, and /usage quota telemetry alongside the built-in provider. `TypeScript` `ACP` `Provider` `Paseo`
 - [ACP-Ant](https://github.com/czg86389-hub/ACP-Ant) - OpenAI and Anthropic compatible API server bridging Google's official Antigravity CLI over ACP with per-account proxy and tool-calling support. `Python` `ACP` `Gateway`
 - [agy-gateway](https://github.com/shukoilab/agy-gateway) - Stateless TypeScript HTTP/SSE gateway exposing official local `agy acp` through OpenAI Chat Completions and Anthropic Messages APIs with Reverse-MCP tool resume, warm worker hashing, and strict-prefix session resume. `TypeScript` `ACP` `Gateway` `OpenAI` `Anthropic`
 - [agy-gyro](https://github.com/topjohnwu/agy-gyro) - High-performance Rust local Antigravity Enterprise Gateway (`genai` wire protocol), transient HTTP 429/5xx retry proxy, and live token usage monitor. `Rust` `Gateway` `Proxy` `Telemetry`
+- [agy-remote-acp](https://github.com/022512db-netizen/agy-remote-acp) - Zero-dependency Python HTTPS/SSE remote headless ACP gateway, reverse sandboxed local workspace bridge (workpc MCP), protocol noise filter, and official quota/usage dashboard wrapping unmodified agy acp. `Python` `ACP` `Remote` `Gateway` `Quota`
 - [astrbot_plugin_antigravity_acp](https://github.com/sl251/astrbot_plugin_antigravity_acp) - AstrBot native model provider plugin bridging the official agy acp stdio protocol with thinking levels, MCP tool calls, vision input, and a WebUI diagnostics panel. `Python` `ACP` `Provider` `AstrBot` `Web`
 - [flow2api](https://github.com/TheSmallHanCat/flow2api) - OpenAI and Gemini compatible API gateway for Google Flow (Veo 3.1, Nano Banana, and Omni) featuring multi-account pooling, automatic cookie refresh, and proxy support. `Python` `Docker` `Google-Flow` `Gateway`
 - [liftgate](https://github.com/acking-you/liftgate) - Run Antigravity as a local OpenAI Responses and Anthropic Messages gateway via official `agy acp` over stdio with native GPUI desktop and TUI controls. `Rust` `GPUI` `Gateway`
@@ -161,6 +166,7 @@ Compliant OpenAI/Anthropic API gateways, Enterprise Gateway (`genai`) proxies, e
 
 Self-hosted mobile PWAs, Telegram-style multi-agent IM sidecars, and messaging bridges for monitoring and controlling local Antigravity sessions from anywhere.
 
+- [AGY Go](https://github.com/Kailian5922/agy-go) - Rootless Android client and on-device runtime for the unmodified official agy CLI via Appine Debian 13, Native Bionic, or PRoot Ubuntu with SAF Host-FUSE workspaces, SSH remote ACP, and Shizuku MCP phone control. `Dart` `Android` `ACP` `SSH` `MCP`
 - [agy-bot](https://github.com/JerryXiong/agy-bot) - Multi-agent Telegram-style IM workbench inside Antigravity powered strictly by official `agy acp --stdio` and native Sidecar, with warm resident sessions, inline tool approvals, macOS app, and Tailscale PWA. `JavaScript` `ACP` `Plugin` `Sidecar` `PWA`
 - [agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom) - Control local Antigravity (agy) terminal and background agy acp sessions from WeCom on macOS over an outbound WebSocket connection, with session resume, attachments, model/mode switching, and tool-approval cards. `Node.js` `ACP` `WeCom` `Remote Control` `Hook Plugin`
 - [porta](https://github.com/L1M80/porta) - Self-hosted lightweight remote web interface and mobile PWA companion for controlling and monitoring local Google Antigravity sessions over WebSocket. `TypeScript` `Web` `Mobile` `PWA`

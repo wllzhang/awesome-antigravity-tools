@@ -295,6 +295,55 @@
       "reason_en": "Model-agnostic GSD Markdown workflow and prompt pack port inactive for >115 days rather than dedicated Antigravity engineering software.",
       "reason_zh": "模型无关的 GSD 提示词与工作流合集移植项目且已停更超 115 天，非专属 Antigravity 工程软件。",
       "excluded_at": "2026-12-14"
+    },
+    {
+      "repo": "fdkevin0/pi-agy-acp",
+      "category": "tos-risk-proxy",
+      "reason_en": "Top-of-README [!CAUTION] explicitly warns that using agy as a raw model proxy for Pi's external agent loop violates Antigravity Terms of Service and can get Antigravity access suspended (issue #76).",
+      "reason_zh": "README 顶部 [!CAUTION] 明确警告其将 agy 作为外部智能体循环的裸模型代理使用违反 Antigravity 服务条款，可能导致账号访问权限被封禁（见 issue #76）。",
+      "excluded_at": "2026-12-15"
+    },
+    {
+      "repo": "isomerpoi/sillytavern-agy-acp",
+      "category": "tos-risk-proxy",
+      "reason_en": "Exposes agy acp as a local OpenAI-compatible proxy for SillyTavern with a README [!WARNING] stating non-editor usage sits on the edge of Antigravity ToS Section 6 and warning users not to use main accounts.",
+      "reason_zh": "将 agy acp 暴露为面向 SillyTavern 的 OpenAI 兼容本地代理，其 README [!WARNING] 明确提示接入非编辑器第三方应用处于服务条款 Section 6 风险边缘并警告切勿使用主力号。",
+      "excluded_at": "2026-12-15"
+    },
+    {
+      "repo": "alphastorm/omp-antigravity",
+      "category": "tos-risk-proxy",
+      "reason_en": "Uses agy acp as a raw model backend for Oh My Pi's external agent loop by setting excludeDefaultComponents: true and appending third-party system prompts, while quoting Google's ToS suspension clause in docs/SECURITY.md.",
+      "reason_zh": "通过设置 excludeDefaultComponents: true 并注入第三方系统提示词，将 agy acp 剥离为 Oh My Pi 外部智能体循环的裸模型后端，且在 docs/SECURITY.md 中提示违反第三方访问条款的封号风险。",
+      "excluded_at": "2026-12-15"
+    },
+    {
+      "repo": "ackneal/pi-agy-bridge",
+      "category": "tos-risk-proxy",
+      "reason_en": "Strips Antigravity's native agent loop via excludeDefaultComponents: true (plugin/agents/pi-bridge.md) to use agy strictly as a raw model provider for Pi's external agent loop, matching the ToS raw-model-proxy risk.",
+      "reason_zh": "在 plugin/agents/pi-bridge.md 中通过 excludeDefaultComponents: true 剥离 Antigravity 原生智能体循环，仅将其作为 Pi 外部代理循环的裸模型后端，触发服务条款风控排除条件。",
+      "excluded_at": "2026-12-15"
+    },
+    {
+      "repo": "AlaIchhe/dsh-antigravity-acp",
+      "category": "tos-risk-proxy",
+      "reason_en": "Strips Antigravity's default agent loop via excludeDefaultComponents: true (src/runtime/custom-agent.ts) to use agy acp as a raw model backend for DeepSeek Harness's external agent loop alongside multi-account directory switching.",
+      "reason_zh": "在 src/runtime/custom-agent.ts 中通过 excludeDefaultComponents: true 剥离 Antigravity 默认代理循环并替换为 DSH 提示词，将 agy acp 作为 DeepSeek Harness 外部智能体的裸模型后端并提供多账号切换。",
+      "excluded_at": "2026-12-15"
+    },
+    {
+      "repo": "weijiafu14/dsh-agy-native",
+      "category": "tos-risk-proxy",
+      "reason_en": "Disables agy's native tools (enabledTools: []) to bridge agy acp as an LLM adapter for DeepSeek Harness's external agent loop, falling under Antigravity Terms of Service raw-model-proxy enforcement risk.",
+      "reason_zh": "禁用 agy 原生工具（enabledTools: []）并将其作为 DeepSeek Harness 外部智能体循环的 LLM 适配器，属于 Antigravity 服务条款明确限制的外部代理裸模型桥接风控范畴。",
+      "excluded_at": "2026-12-15"
+    },
+    {
+      "repo": "ankitdotgg/making-gemini-useful-with-claude",
+      "category": "prompt-pack",
+      "reason_en": "Original headless gemini -p MCP bridge (server.py) is retired due to Google account suspension risk; the repository now serves primarily as a Markdown ACP setup guide for T3 Code and Zed rather than active Antigravity software.",
+      "reason_zh": "原无头 gemini -p MCP 桥接脚本（server.py）因 Google 账号封禁风险已退役，当前仓库仅作为 T3 Code 与 Zed 的 Markdown ACP 配置指南文档，无活跃 Antigravity 可执行工程软件。",
+      "excluded_at": "2026-12-15"
     }
   ]
 }

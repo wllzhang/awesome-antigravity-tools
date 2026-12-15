@@ -1,0 +1,25 @@
+{
+  "id": "antigravity-token-guard",
+  "name": "antigravity-token-guard",
+  "repo": "zackruce/antigravity-token-guard",
+  "url": "https://github.com/zackruce/antigravity-token-guard",
+  "category": "performance-workflow-plugins",
+  "description_en": "Zero-dependency Python 5-layer token-saving and prompt-cache protection pipeline for Antigravity App, CLI, IDE, and ACP with bounded reads, Serena LSP routing, prefix-edit guards, and idle compaction.",
+  "description_zh": "纯 Python 零依赖 5 层 Token 节省与提示词缓存保护管线，覆盖 Antigravity App、CLI、IDE 与 ACP，提供有界读取、Serena LSP 路由、前缀改写拦截与空闲压缩。",
+  "exclusivity_reason_en": "Installs directly into ~/.gemini/config/hooks.json (PreInvocation/PreToolUse), GEMINI.md, and antigravity-cli/statusline.py without background AFK pings or OAuth access.",
+  "exclusivity_reason_zh": "专为 ~/.gemini/config/hooks.json（PreInvocation/PreToolUse）、GEMINI.md 与 antigravity-cli/statusline.py 打造，不发送后台保活请求且不触碰 OAuth 凭据。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Python",
+    "Hooks",
+    "Prompt Cache",
+    "Context",
+    "CLI"
+  ],
+  "install_hint": "git clone https://github.com/zackruce/antigravity-token-guard.git && python antigravity-token-guard/install.py",
+  "added_at": "2026-12-15"
+}
