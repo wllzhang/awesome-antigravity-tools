@@ -1,0 +1,22 @@
+{
+  "id": "antigravity-claude-proxy",
+  "name": "antigravity-claude-proxy",
+  "repo": "badrisnarayanan/antigravity-claude-proxy",
+  "url": "https://github.com/badrisnarayanan/antigravity-claude-proxy",
+  "category": "acp-protocol-gateways",
+  "description_en": "Anthropic-compatible API proxy backed by Antigravity Cloud Code exposing Claude and Gemini models for Claude Code CLI and OpenClaw.",
+  "description_zh": "基于 Antigravity Cloud Code 的 Anthropic 兼容 API 代理服务，将 Claude 与 Gemini 模型暴露给 Claude Code CLI 与 OpenClaw 使用。",
+  "exclusivity_reason_en": "Bridges Antigravity Cloud Code endpoints into Anthropic-compatible clients.",
+  "exclusivity_reason_zh": "专门将 Antigravity Cloud Code 后端桥接为 Anthropic 兼容接口。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "JavaScript",
+    "Gateway",
+    "Proxy",
+    "Multi-Agent"
+  ],
+  "install_hint": "npx antigravity-claude-proxy@latest start",
+  "added_at": "2026-12-16"
+}

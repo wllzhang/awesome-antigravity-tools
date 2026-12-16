@@ -1,0 +1,24 @@
+{
+  "id": "antigravity-cleaner",
+  "name": "Antigravity Cleaner",
+  "repo": "dalroot/antigravity-cleaner",
+  "url": "https://github.com/dalroot/antigravity-cleaner",
+  "category": "accounts-system-ops",
+  "description_en": "Cross-platform Go fixer, region/HTTP 403 patcher, and direct non-TUN proxy injector for Google Antigravity across Windows, macOS, and Linux.",
+  "description_zh": "跨平台 Go 修复与网络工具，面向 Windows、macOS 与 Linux 上的 Google Antigravity 提供 HTTP 403/地区修补与免 TUN 直连代理注入。",
+  "exclusivity_reason_en": "Dedicated Go diagnostic, region patcher, and non-TUN proxy injector for Google Antigravity.",
+  "exclusivity_reason_zh": "专为 Google Antigravity 构建的 Go 环境修复、地区修补与免 TUN 代理注入工具。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Go",
+    "Proxy",
+    "Patch",
+    "CLI"
+  ],
+  "install_hint": "Download release binary from GitHub Releases",
+  "added_at": "2026-12-16"
+}

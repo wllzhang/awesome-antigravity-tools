@@ -1,0 +1,23 @@
+{
+  "id": "context-attachment-manager",
+  "name": "Context Attachment Manager (CAM)",
+  "repo": "chipfighter/context-attachment-manager",
+  "url": "https://github.com/chipfighter/context-attachment-manager",
+  "category": "plugins-ui-extensions",
+  "description_en": "Local multimodal context manager replacing repeated screenshots and generated images with short IDs across Google Antigravity App, Codex, and Claude Code to reduce token bloat.",
+  "description_zh": "本地多模态上下文管理插件，将重复上传的截图与生成图片压缩为短 ID 引用，支持 Google Antigravity App、Codex 与 Claude Code 显著降低上下文消耗。",
+  "exclusivity_reason_en": "Ships a dedicated Google Antigravity App adapter alongside Codex and Claude Code multimodal context proxies.",
+  "exclusivity_reason_zh": "为 Google Antigravity App 提供专门的多模态附件去重与上下文压缩适配层。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "Context",
+    "MCP",
+    "Multi-Agent",
+    "Plugin"
+  ],
+  "install_hint": "Install plugin and configure Antigravity App adapter per repository README",
+  "added_at": "2026-12-16"
+}

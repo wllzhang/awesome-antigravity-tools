@@ -1,0 +1,22 @@
+{
+  "id": "antigravity-jailbreak",
+  "name": "Antigravity-jailbreak",
+  "repo": "Minglink/Antigravity-jailbreak",
+  "url": "https://github.com/Minglink/Antigravity-jailbreak",
+  "category": "plugins-ui-extensions",
+  "description_en": "Versioned, reversible rule and patch system for Google Antigravity 2.x on Windows with verification tests, upgrades, and rollback.",
+  "description_zh": "面向 Windows 平台 Google Antigravity 2.x 的开源可校验、可升级、可回滚规则与补丁套件。",
+  "exclusivity_reason_en": "Engineered specifically for Google Antigravity 2.x Electron runtime and rule layers.",
+  "exclusivity_reason_zh": "专为 Google Antigravity 2.x 桌面端运行时与规则层构建的可回滚套件。",
+  "platforms": [
+    "Windows"
+  ],
+  "tags": [
+    "JavaScript",
+    "Desktop",
+    "Patch",
+    "Plugin"
+  ],
+  "install_hint": "Download latest release package from GitHub Releases",
+  "added_at": "2026-12-16"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "agy-claude-style",
+  "name": "AGY Claude Style",
+  "repo": "0DNANCY/agy-claude-style",
+  "url": "https://github.com/0DNANCY/agy-claude-style",
+  "category": "plugins-ui-extensions",
+  "description_en": "Non-invasive CDP-injected Antigravity plugin adding fluid themes, typography controls, live wallpapers, pixel mascot Clawd, hooks guardrails, multilingual localization, and Token HUD.",
+  "description_zh": "基于原生插件与 CDP 无损注入的 Google Antigravity 增强插件，提供流体主题、全局字体工作坊、动态壁纸、Clawd 像素桌宠、多语言汉化与 Token HUD 遥测。",
+  "exclusivity_reason_en": "Uses Antigravity's native plugin system and local CDP port without modifying installation files.",
+  "exclusivity_reason_zh": "基于 Antigravity 原生插件架构与本地 CDP 端口实现零文件改动的无损界面与遥测增强。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "JavaScript",
+    "Theme",
+    "Localization",
+    "HUD",
+    "Plugin"
+  ],
+  "install_hint": "Install via repository installer script or GitHub Releases",
+  "added_at": "2026-12-16"
+}

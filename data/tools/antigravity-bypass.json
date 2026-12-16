@@ -1,0 +1,25 @@
+{
+  "id": "antigravity-bypass",
+  "name": "Antigravity Bypass (MCP Tool Limit Patch)",
+  "repo": "Futureppo/antigravity_bypass",
+  "url": "https://github.com/Futureppo/antigravity_bypass",
+  "category": "accounts-system-ops",
+  "description_en": "Go patcher raising local MCP tool count limits to 8,192 in Antigravity IDE and Desktop with automatic binary detection, backup, and rollback.",
+  "description_zh": "基于 Go 编写的 Antigravity MCP 工具数量上限补丁，将 IDE 与桌面端本地上限提升至 8,192，支持自动识别、备份与一键恢复。",
+  "exclusivity_reason_en": "Specifically patches local MCP tool count limits inside Google Antigravity IDE and Desktop binaries.",
+  "exclusivity_reason_zh": "专门针对 Google Antigravity IDE 与桌面端的本地 MCP 工具数量上限执行可逆修补。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Go",
+    "MCP",
+    "Patch",
+    "IDE",
+    "Desktop"
+  ],
+  "install_hint": "Download binary from GitHub Releases",
+  "added_at": "2026-12-16"
+}

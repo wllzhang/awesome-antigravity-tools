@@ -1,0 +1,25 @@
+{
+  "id": "antigravity-link-extension",
+  "name": "Antigravity Link",
+  "repo": "cafeTechne/antigravity-link-extension",
+  "url": "https://github.com/cafeTechne/antigravity-link-extension",
+  "category": "acp-protocol-gateways",
+  "description_en": "VS Code and Antigravity IDE extension providing a mobile companion to mirror AI sessions on phones, send prompts, stop generation, and automate via 9 MCP tools or OpenAPI.",
+  "description_zh": "面向 Antigravity IDE 与 VS Code 的移动端伴侣扩展，支持在手机端镜像同步 AI 会话、发送指令、中止生成，并通过 9 个 MCP 工具或 OpenAPI 自动化控制。",
+  "exclusivity_reason_en": "Connects directly to Antigravity IDE sessions via CDP, MCP tools, and OpenAPI remote control.",
+  "exclusivity_reason_zh": "通过 CDP、MCP 工具与 OpenAPI 直接桥接并远程操控 Google Antigravity IDE 会话。",
+  "platforms": [
+    "VS Code",
+    "Antigravity IDE",
+    "Mobile"
+  ],
+  "tags": [
+    "TypeScript",
+    "MCP",
+    "Mobile",
+    "Remote",
+    "OpenAPI"
+  ],
+  "install_hint": "Install from Open VSX (`cafetechne.antigravity-link-extension`) or npm",
+  "added_at": "2026-12-16"
+}

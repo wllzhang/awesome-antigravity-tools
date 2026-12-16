@@ -1,0 +1,24 @@
+{
+  "id": "loysger-antigravity",
+  "name": "loysger/Antigravity",
+  "repo": "loysger/Antigravity",
+  "url": "https://github.com/loysger/Antigravity",
+  "category": "accounts-system-ops",
+  "description_en": "Cross-platform Rust launcher and network compatibility tool for running Google Antigravity IDE, 2.0, and CLI without VPN across Windows, macOS, and Linux.",
+  "description_zh": "跨平台 Rust 启动器与网络兼容工具，支持在 Windows、macOS 与 Linux 上免 VPN 运行 Google Antigravity IDE、2.0 与 CLI。",
+  "exclusivity_reason_en": "Dedicated Rust network launcher built specifically for Google Antigravity IDE, 2.0, and CLI.",
+  "exclusivity_reason_zh": "专为 Google Antigravity IDE、2.0 与 CLI 打造的 Rust 网络环境兼容启动器。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Rust",
+    "Network",
+    "Launcher",
+    "Desktop"
+  ],
+  "install_hint": "Download platform release from GitHub Releases",
+  "added_at": "2026-12-16"
+}

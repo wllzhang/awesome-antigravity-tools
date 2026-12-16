@@ -1,0 +1,22 @@
+{
+  "id": "antigravity-acp",
+  "name": "antigravity-acp",
+  "repo": "shubzkothekar/antigravity-acp",
+  "url": "https://github.com/shubzkothekar/antigravity-acp",
+  "category": "acp-protocol-gateways",
+  "description_en": "Bun-powered Agent Client Protocol (ACP) server wrapping Google Antigravity's `agy` CLI so ACP-compatible editors can drive `agy` with live streaming and history replay.",
+  "description_zh": "基于 Bun 构建的 Google Antigravity `agy` CLI 专用 ACP 服务端，让任意支持 ACP 的编辑器能够实时流式驱动 `agy` 并回放历史会话。",
+  "exclusivity_reason_en": "Dedicated ACP adapter wrapping Google Antigravity's `agy` CLI transport and session replay.",
+  "exclusivity_reason_zh": "专门围绕 Google Antigravity `agy` CLI 封装的 ACP 协议服务端与会话回放桥接。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "Bun",
+    "ACP",
+    "Gateway"
+  ],
+  "install_hint": "Install with Bun and register in your ACP editor per README",
+  "added_at": "2026-12-16"
+}

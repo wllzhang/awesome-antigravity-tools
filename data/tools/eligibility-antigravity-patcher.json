@@ -1,0 +1,25 @@
+{
+  "id": "eligibility-antigravity-patcher",
+  "name": "agy-manager (eligibility-antigravity-patcher)",
+  "repo": "QNIX-Dev/eligibility-antigravity-patcher",
+  "url": "https://github.com/QNIX-Dev/eligibility-antigravity-patcher",
+  "category": "accounts-system-ops",
+  "description_en": "Cross-platform Python environment manager for Antigravity CLI, Manager, and IDE providing eligibility patching on Windows/Linux/macOS plus multi-account profile switching and quota monitoring.",
+  "description_zh": "跨平台 Python Antigravity 环境管理器（`agy-manager`），覆盖 CLI、Manager 与 IDE 的资格修补、多账号配置切换与配额监控。",
+  "exclusivity_reason_en": "Manages Antigravity CLI, Manager, and IDE installations, account profiles, and eligibility checks.",
+  "exclusivity_reason_zh": "专为 Antigravity CLI、Manager 与 IDE 提供环境管理、多账号切换与资格修补。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Python",
+    "Multi-Account",
+    "Patch",
+    "Quota",
+    "CLI"
+  ],
+  "install_hint": "Download release or run Python script per repository README",
+  "added_at": "2026-12-16"
+}

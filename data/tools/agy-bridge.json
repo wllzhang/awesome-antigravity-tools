@@ -1,0 +1,23 @@
+{
+  "id": "agy-bridge",
+  "name": "agy-bridge",
+  "repo": "sshahzaiib/agy-bridge",
+  "url": "https://github.com/sshahzaiib/agy-bridge",
+  "category": "acp-protocol-gateways",
+  "description_en": "MCP bridge enabling Claude Code to delegate large-context tasks to Google Antigravity CLI (`agy`) with model routing, fallback, session continuity, and output truncation.",
+  "description_zh": "让 Claude Code 将大上下文重任务委派给 Google Antigravity CLI（`agy`）的 MCP 桥接服务，支持模型路由、故障回退、会话延续与输出截断。",
+  "exclusivity_reason_en": "Exposes Google Antigravity CLI (`agy`) as a purpose-built MCP delegation server for Claude Code.",
+  "exclusivity_reason_zh": "将 Google Antigravity CLI（`agy`）封装为专供 Claude Code 委派任务的 MCP 桥接服务。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "MCP",
+    "CLI",
+    "Multi-Agent",
+    "Bridge"
+  ],
+  "install_hint": "npx agy-bridge (configure as MCP server per repository README)",
+  "added_at": "2026-12-16"
+}

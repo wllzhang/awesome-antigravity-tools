@@ -1,0 +1,24 @@
+{
+  "id": "antigravity-hakimi",
+  "name": "antigravity-hakimi",
+  "repo": "cli117/antigravity-hakimi",
+  "url": "https://github.com/cli117/antigravity-hakimi",
+  "category": "accounts-system-ops",
+  "description_en": "Standalone macOS Apple Silicon enhanced Antigravity Desktop builder with Keychain multi-account cold-switching, region/CLI/VS Code patching, Remote SSH adaptation, quota monitoring, and localization without modifying the official app.",
+  "description_zh": "面向 macOS Apple Silicon 的独立增强版 Antigravity 客户端构建工具，不改动原版应用，集成钥匙串多账号冷切、地区/CLI 适配、Remote SSH、配额监控与中文汉化。",
+  "exclusivity_reason_en": "Builds an isolated enhanced Antigravity app bundle directly from official macOS Antigravity releases.",
+  "exclusivity_reason_zh": "直接基于官方 macOS 版 Antigravity 构建只读隔离的独立增强客户端并适配 `agy` CLI。",
+  "platforms": [
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "JavaScript",
+    "macOS",
+    "Multi-Account",
+    "Patch",
+    "Localization"
+  ],
+  "install_hint": "Clone repository and run builder script on macOS Apple Silicon per README",
+  "added_at": "2026-12-16"
+}

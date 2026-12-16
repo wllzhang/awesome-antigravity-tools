@@ -2,24 +2,23 @@
 
 [中文贡献指南 (Chinese)](CONTRIBUTING.zh-CN.md)
 
-Thank you for contributing to **awesome-antigravity-tools**! We curate strictly **100% Google Antigravity-exclusive** engineering tools, IDE extensions, runtime hotfixes, and ACP gateways.
+Thank you for contributing to **awesome-antigravity-tools**! We curate an objectively ranked directory of open-source engineering tools, IDE extensions, runtime patches, and protocol gateways built for — or offering dedicated first-class support for — **Google Antigravity**.
 
 ---
 
-## 🎯 Inclusion Criteria (Strict Exclusivity Gate)
+## 🎯 Inclusion Criteria (Objective & Multi-Tool Friendly)
 
 ### ✅ Objective Entry Gate (No Subjective Overlap Culling)
-To keep curation transparent, reproducible, and free of subjective overlap debates, every repository is evaluated by **objective thresholds + verifiable code evidence**:
+To keep curation transparent, reproducible, and free of subjective gatekeeping, every repository is evaluated purely by **objective thresholds + executable Antigravity support**:
 - **Community Traction**: At least **50 GitHub Stars** (only `google-antigravity` / `google-deepmind` first-party repos and maintainer core fixes are exempt).
-- **Active Executable Software**: Pushed within the last **90 days**, non-fork, non-archived, with an executable primary code `language` (not pure Markdown/HTML) and clear installation instructions.
-- **100% Antigravity-Exclusive**: Built specifically for Antigravity Desktop, IDE, `agy` CLI, `agy acp`, `plugin.json`, or companion Google Flow APIs — not a generic multi-agent tool targeting ≥2 competing coding agents equally (1-to-1 Antigravity host adapters such as Paseo/OpenCode/Pi plugins are welcome).
-- **Ranked, Not Manually Deduplicated**: Any compliant tool meeting the 50★ bar is accepted; `README.md` ranks each category deterministically by GitHub stars and health score (showing Top 6 directly and folding the rest into `<details>`).
+- **Active Executable Software**: Pushed within the last **90 days**, non-fork, non-archived, with an executable primary code `language` (not pure Markdown/HTML) and working code/install docs.
+- **Dedicated Antigravity Support**: Targets Antigravity Desktop, IDE, `agy` CLI, `agy acp`, `plugin.json`, Enterprise Gateway, or companion Google Flow APIs. **High-quality multi-IDE / multi-agent tools are welcome** as long as they provide real, dedicated Antigravity integration (tag them with `Multi-Agent` / `Multi-IDE` when appropriate).
+- **Neutral Directory & Deterministic Ranking**: We do not police third-party Terms of Service choices or manually deduplicate overlapping tools; `README.md` ranks each category deterministically by GitHub stars and health score (showing Top 6 directly and folding the rest into `<details>`).
 
-### ❌ What We Reject (Evidence-Mandatory)
-- **Bare Markdown Prompt Collections (`SKILL.md`)** without executable engineering tooling.
-- **Generic Multi-Agent Tools** designed equally for ≥2 competing agents (Claude Code / Cursor / Codex / Windsurf / Copilot) that merely mention Antigravity as one target.
-- **Region Bypassers & ToS-Risk Proxies** with verifiable evidence of region/403 unlocking, binary Google OAuth credential extraction, private endpoint spoofing, automated 429 multi-account rotation, explicit ToS ban warnings, or stripping `agy`'s agent loop (`excludeDefaultComponents: true` / `enabledTools: []`) as a raw model proxy for external harnesses.
-- **Closed-Source, Archived, or Unmaintained Projects** (`>90` days inactive at submission).
+### ❌ What We Reject
+- **Bare Markdown Prompt Collections (`SKILL.md`) & Doc-Only Guides** without executable engineering tooling (`prompt-pack`).
+- **Unrelated Repositories** with no real (or dropped) Google Antigravity integration (`unrelated`).
+- **Closed-Source, Archived, Dead (404), or Stale Projects** (`>90` days inactive at submission).
 
 ---
 
@@ -86,7 +85,7 @@ Prefer not to open a PR? Use our [Tool Submission Form](https://github.com/wllzh
 Every day at 02:00 UTC, `.github/workflows/health-check.yml` audits every curated repository:
 - **0–100 Health Score**: Computed from freshness (45 pts), community stars (25 pts), license clarity (15 pts), and release/metadata signals (15 pts).
 - **Retirement Rules (Objective + Hysteresis)**:
-  - `DEAD` (404 / disabled), `ARCHIVED`, or newly verified policy violation: Immediate removal (logged in `data/exclusions.json`).
+  - `DEAD` (404 / disabled), `ARCHIVED`, or dropped Antigravity support: Immediate removal (logged in `data/exclusions.json`).
   - `STALE` (>90 days inactive): Flagged in `health_report.md` for observation.
   - `VERY_STALE` (>180 days inactive): Automatically queued for removal (`pruned-stale`).
   - **Star Floor Hysteresis**: Non-exempt entries falling below **30 Stars** (after 30 days in catalog) are removed without blacklisting so they can automatically re-enter if they reach **≥ 50 Stars** again.

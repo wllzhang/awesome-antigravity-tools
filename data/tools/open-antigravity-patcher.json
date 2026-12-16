@@ -1,0 +1,24 @@
+{
+  "id": "open-antigravity-patcher",
+  "name": "Open AG Patcher",
+  "repo": "trustybird/AvenCores-open-antigravity-patcher",
+  "url": "https://github.com/trustybird/AvenCores-open-antigravity-patcher",
+  "category": "accounts-system-ops",
+  "description_en": "Open-source Python runtime patcher targeting Google Antigravity IDE and CLI environment and eligibility checks.",
+  "description_zh": "面向 Google Antigravity IDE 与 CLI 的开源 Python 运行时环境与准入检查修补工具。",
+  "exclusivity_reason_en": "Purpose-built Python patcher targeting Google Antigravity IDE and CLI binaries.",
+  "exclusivity_reason_zh": "专为 Google Antigravity IDE 与 CLI 构建的运行时修补脚本工具。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Python",
+    "Patch",
+    "CLI",
+    "IDE"
+  ],
+  "install_hint": "Follow instructions in repository README",
+  "added_at": "2026-12-16"
+}

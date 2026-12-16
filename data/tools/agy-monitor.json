@@ -1,0 +1,25 @@
+{
+  "id": "agy-monitor",
+  "name": "AGY Console (agy-monitor)",
+  "repo": "aishadiaodeqishui/agy-monitor",
+  "url": "https://github.com/aishadiaodeqishui/agy-monitor",
+  "category": "plugins-ui-extensions",
+  "description_en": "All-in-one Antigravity console featuring live quota/context HUD, token handoff saver, transparent wallpapers, 12 glowing input styles, AI desktop pet, and multi-account switching.",
+  "description_zh": "Antigravity 全能控制台插件，集实时配额与上下文 HUD、省额度接力、透明壁纸、12 套输入框主题、AI 桌宠与多号切换于一体。",
+  "exclusivity_reason_en": "Native Antigravity console plugin targeting Antigravity Desktop UI, quotas, and local session handoffs.",
+  "exclusivity_reason_zh": "专为 Google Antigravity 桌面端打造的一体化配额监控、界面美化与多号控制台插件。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "JavaScript",
+    "Quota",
+    "Theme",
+    "HUD",
+    "Plugin"
+  ],
+  "install_hint": "Download release package and install per repository README",
+  "added_at": "2026-12-16"
+}

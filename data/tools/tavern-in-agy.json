@@ -1,0 +1,23 @@
+{
+  "id": "tavern-in-agy",
+  "name": "TavernInAGY",
+  "repo": "FACK-ANTHROPEEC/Tavern-In-AGY",
+  "url": "https://github.com/FACK-ANTHROPEEC/Tavern-In-AGY",
+  "category": "plugins-ui-extensions",
+  "description_en": "Native Antigravity MCP Apps and lifecycle-hook sidebar plugin bringing SillyTavern character cards, QuickJS WASM WorldInfo, MVU state tracking, and floor UI into Antigravity.",
+  "description_zh": "基于 Antigravity 官方原生插件（MCP Apps + Hooks + Custom Agents）构建的互动小说与角色扮演侧边栏，支持 SillyTavern 角色卡、QuickJS WASM 世界书与楼层 UI。",
+  "exclusivity_reason_en": "Built exclusively on Google Antigravity `plugin.json`, SEP-1865 MCP Apps `ui://`, `hooks.json`, and Custom Agents.",
+  "exclusivity_reason_zh": "完全基于 Google Antigravity 官方 `plugin.json`、MCP Apps `ui://`、生命周期 Hook 与自定义智能体构建。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "MCP",
+    "Plugin",
+    "Hooks",
+    "UI"
+  ],
+  "install_hint": "Install into `~/.gemini/config/plugins/` per repository README",
+  "added_at": "2026-12-16"
+}

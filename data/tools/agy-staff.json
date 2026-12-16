@@ -1,0 +1,22 @@
+{
+  "id": "agy-staff",
+  "name": "agy-staff",
+  "repo": "keli-wen/agy-staff",
+  "url": "https://github.com/keli-wen/agy-staff",
+  "category": "acp-protocol-gateways",
+  "description_en": "Cross-agent orchestration plugin enabling Claude Code, OpenAI Codex, DeepSeek Harness, OpenCode, and Pi to delegate tasks to Google Antigravity CLI (`agy`).",
+  "description_zh": "跨智能体协作插件，支持在 Claude Code、OpenAI Codex、DeepSeek Harness、OpenCode 与 Pi 中调用官方 `agy` CLI 协同处理任务。",
+  "exclusivity_reason_en": "Wraps Google Antigravity CLI (`agy`) as a dedicated Gemini worker subagent for external coding harnesses.",
+  "exclusivity_reason_zh": "将官方 Google Antigravity CLI（`agy`）封装为面向主流编程代理的协作子代理。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "JavaScript",
+    "CLI",
+    "Multi-Agent",
+    "Orchestration"
+  ],
+  "install_hint": "Install as plugin for Claude Code, Codex, or DeepSeek Harness per repository README",
+  "added_at": "2026-12-16"
+}

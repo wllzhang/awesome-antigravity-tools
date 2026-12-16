@@ -1,0 +1,27 @@
+{
+  "id": "yuhuan-antigravity-usage-monitor",
+  "name": "Antigravity Usage & Speed Monitor",
+  "repo": "yuhuan-dev/antigravity-usage-monitor",
+  "url": "https://github.com/yuhuan-dev/antigravity-usage-monitor",
+  "category": "plugins-ui-extensions",
+  "description_en": "Zero-dependency local monitor for Antigravity 2.0, IDE, VS Code extension, and CLI tracking token usage, context windows, quotas, generation speed (TPS), TTFT, and subagent analytics.",
+  "description_zh": "零第三方 npm 依赖的本地监控套件，覆盖 Antigravity 2.0、IDE、VS Code 扩展与 CLI，实时追踪 Token 用量、上下文窗口、配额、生成速度（TPS）、首字耗时与子代理统计。",
+  "exclusivity_reason_en": "Built natively for Antigravity 2.0, IDE, VS Code extension, and CLI telemetry sidecars.",
+  "exclusivity_reason_zh": "原生适配 Antigravity 2.0、IDE、VS Code 扩展与 CLI 的实时遥测与配额监控。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "VS Code",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "JavaScript",
+    "Quota",
+    "Telemetry",
+    "Context",
+    "Plugin"
+  ],
+  "install_hint": "Download release package or install plugin per repository README",
+  "added_at": "2026-12-16"
+}

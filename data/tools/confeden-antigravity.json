@@ -1,0 +1,25 @@
+{
+  "id": "confeden-antigravity",
+  "name": "AI Unlocker (confeden/Antigravity)",
+  "repo": "confeden/Antigravity",
+  "url": "https://github.com/confeden/Antigravity",
+  "category": "accounts-system-ops",
+  "description_en": "Cross-platform Rust local network routing, DNS/proxy setup, and environment compatibility utility supporting Antigravity 2.0, IDE, CLI, and VS Code extension without VPN.",
+  "description_zh": "跨平台 Rust 本地网络路由、DNS/代理与环境兼容工具，支持 Antigravity 2.0、IDE、CLI 及 VS Code 扩展免 VPN 配置并在客户端更新后自动恢复。",
+  "exclusivity_reason_en": "Targets Antigravity 2.0, IDE, CLI, and VS Code extension networking and eligibility compatibility.",
+  "exclusivity_reason_zh": "专门面向 Antigravity 2.0、IDE、CLI 与 VS Code 扩展的本地网络路由与环境兼容工具。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Rust",
+    "Network",
+    "DNS",
+    "Patch",
+    "Desktop"
+  ],
+  "install_hint": "Download installer from GitHub Releases",
+  "added_at": "2026-12-16"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "antigravity-bypass-russia",
+  "name": "Antigravity Bypass Russia",
+  "repo": "vezlin1/antigravity-bypass-russia",
+  "url": "https://github.com/vezlin1/antigravity-bypass-russia",
+  "category": "accounts-system-ops",
+  "description_en": "Lightweight Rust SmartDNS NRPT and SIMD binary patcher enabling no-VPN access to Google Antigravity and Gemini on Windows, macOS, and Linux.",
+  "description_zh": "轻量级 Rust SmartDNS NRPT 与 SIMD 二进制补丁工具，支持在 Windows、macOS 与 Linux 上免 VPN 使用 Google Antigravity 与 Gemini。",
+  "exclusivity_reason_en": "Dedicated Rust network and binary compatibility patcher for Google Antigravity.",
+  "exclusivity_reason_zh": "专为 Google Antigravity 打造的 Rust SmartDNS 路由与二进制修补工具。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Rust",
+    "Network",
+    "DNS",
+    "Patch"
+  ],
+  "install_hint": "Download binary from GitHub Releases",
+  "added_at": "2026-12-16"
+}

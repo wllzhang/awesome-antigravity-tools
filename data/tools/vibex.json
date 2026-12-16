@@ -1,0 +1,26 @@
+{
+  "id": "vibex",
+  "name": "Vibex",
+  "repo": "vibex-ai/vibex",
+  "url": "https://github.com/vibex-ai/vibex",
+  "category": "acp-protocol-gateways",
+  "description_en": "Rust GPUI desktop, terminal, and mobile multi-agent workspace supporting Google Antigravity, Codex, Claude Code, OpenCode, Pi, and DeepSeek Harness via ACP.",
+  "description_zh": "基于 Rust 与 GPUI 构建的跨端（桌面/终端/移动）多智能体工作台，通过 ACP 原生支持 Google Antigravity、Codex、Claude Code、OpenCode 等代理。",
+  "exclusivity_reason_en": "Supports Google Antigravity over ACP alongside git worktrees, MCP, and mobile remote control.",
+  "exclusivity_reason_zh": "通过 ACP 协议深度接入 Google Antigravity，并与工作树、MCP 及移动端操控一体化集成。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Mobile"
+  ],
+  "tags": [
+    "Rust",
+    "GPUI",
+    "ACP",
+    "Multi-Agent",
+    "Client"
+  ],
+  "install_hint": "Download release binary or build with Cargo per repository README",
+  "added_at": "2026-12-16"
+}

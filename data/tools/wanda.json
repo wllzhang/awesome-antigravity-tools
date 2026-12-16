@@ -1,0 +1,23 @@
+{
+  "id": "wanda",
+  "name": "Wanda",
+  "repo": "robbin/wanda",
+  "url": "https://github.com/robbin/wanda",
+  "category": "acp-protocol-gateways",
+  "description_en": "Local shared-brain daemon, Telegram bridge, and ACP proxy supporting Google Antigravity CLI alongside multi-backend personal coding agents.",
+  "description_zh": "本地共享记忆守护进程、Telegram 桥接与 ACP 代理中枢，原生支持 Google Antigravity CLI 及多后端个人智能体协作。",
+  "exclusivity_reason_en": "Includes dedicated ACP proxy and Telegram bridge orchestration for Google Antigravity CLI.",
+  "exclusivity_reason_zh": "内置面向 Google Antigravity CLI 的 ACP 代理转发与 Telegram 远程桥接能力。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "ACP",
+    "Telegram",
+    "Multi-Agent",
+    "Remote"
+  ],
+  "install_hint": "Install and configure daemon per repository README",
+  "added_at": "2026-12-16"
+}

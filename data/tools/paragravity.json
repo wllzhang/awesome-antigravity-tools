@@ -1,0 +1,23 @@
+{
+  "id": "paragravity",
+  "name": "ParaGravity",
+  "repo": "edison-land/paragravity",
+  "url": "https://github.com/edison-land/paragravity",
+  "category": "accounts-system-ops",
+  "description_en": "Native non-invasive Python CLI (`pgrav`) for running multiple Google Antigravity accounts side-by-side in independent isolated sandbox windows on macOS and Windows.",
+  "description_zh": "无侵入原生 Python 命令行工具（`pgrav`），支持在 macOS 与 Windows 上以独立隔离沙箱窗口并行多开多个 Google Antigravity 账号。",
+  "exclusivity_reason_en": "Creates isolated per-account user data directories and parallel instances specifically for Google Antigravity.",
+  "exclusivity_reason_zh": "专为 Google Antigravity 多账号隔离沙箱与窗口并行多开而开发。",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "tags": [
+    "Python",
+    "Multi-Account",
+    "Sandbox",
+    "CLI"
+  ],
+  "install_hint": "Install Python package or clone repository per README",
+  "added_at": "2026-12-16"
+}

@@ -1,0 +1,26 @@
+{
+  "id": "verre",
+  "name": "Verre",
+  "repo": "EveningStudy/verre",
+  "url": "https://github.com/EveningStudy/verre",
+  "category": "acp-protocol-gateways",
+  "description_en": "Lightweight native Rust desktop UI (~14 MB) managing 22 built-in coding agents including Google Antigravity, Claude Code, Codex, and Cursor plus any ACP server with mobile remote access.",
+  "description_zh": "轻量级原生 Rust 桌面前端（约 14 MB），统一管理 Google Antigravity、Claude Code、Codex、Cursor 等 22 款内置编程代理及任意 ACP 服务，支持移动端远程访问。",
+  "exclusivity_reason_en": "Provides zero-injection native UI and ACP orchestration with built-in Google Antigravity support.",
+  "exclusivity_reason_zh": "内置对 Google Antigravity 与 ACP 协议的零侵入原生桌面交互与远程控制支持。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Mobile"
+  ],
+  "tags": [
+    "Rust",
+    "Tauri",
+    "ACP",
+    "Multi-Agent",
+    "Remote"
+  ],
+  "install_hint": "Download desktop release from GitHub Releases",
+  "added_at": "2026-12-16"
+}

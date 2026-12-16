@@ -1,0 +1,25 @@
+{
+  "id": "agy-swap",
+  "name": "agy-swap",
+  "repo": "aklkbqx/agy-swap",
+  "url": "https://github.com/aklkbqx/agy-swap",
+  "category": "accounts-system-ops",
+  "description_en": "Go terminal multi-account switcher and live quota console for `agy` CLI and Antigravity IDE showing 5-hour/weekly Gemini and Claude/GPT quotas with supervised auto-swap handoffs.",
+  "description_zh": "基于 Go 的终端多账号切换与实时配额控制台，覆盖 `agy` CLI 与 Antigravity IDE，支持查看 5 小时/周配额及受控自动切号接力。",
+  "exclusivity_reason_en": "Built specifically for switching local `agy` CLI and Antigravity IDE credentials and monitoring Antigravity quotas.",
+  "exclusivity_reason_zh": "专为切换本机 `agy` CLI 与 Antigravity IDE 账号凭据及监控多模型配额而打造。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Go",
+    "Multi-Account",
+    "Quota",
+    "TUI",
+    "CLI"
+  ],
+  "install_hint": "Install via Homebrew or download binary from GitHub Releases",
+  "added_at": "2026-12-16"
+}

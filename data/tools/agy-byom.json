@@ -1,0 +1,25 @@
+{
+  "id": "agy-byom",
+  "name": "AGY-BYOM",
+  "repo": "minhdevtry/agy-byom",
+  "url": "https://github.com/minhdevtry/agy-byom",
+  "category": "acp-protocol-gateways",
+  "description_en": "Local Go gateway bringing OpenRouter, DeepSeek, Anthropic, ChatGPT subscriptions, Ollama, and vLLM models directly into Google Antigravity's model picker, Orchestrator, and `/swarm` without app patching.",
+  "description_zh": "基于 Go 的本地无补丁模型网关，可将 OpenRouter、DeepSeek、Anthropic、ChatGPT 订阅、Ollama 与 vLLM 模型直接接入 Antigravity 模型选择器、Orchestrator 与 `/swarm`。",
+  "exclusivity_reason_en": "Integrates custom BYOM/BYOK providers directly into Google Antigravity App, IDE, and CLI model selectors.",
+  "exclusivity_reason_zh": "专为 Google Antigravity 桌面端、IDE 与 CLI 的原生模型选择器提供自定义模型网关接入。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Go",
+    "Gateway",
+    "Proxy",
+    "BYOM",
+    "CLI"
+  ],
+  "install_hint": "Run one-command installer from repository README or download from GitHub Releases",
+  "added_at": "2026-12-16"
+}

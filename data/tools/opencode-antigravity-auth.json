@@ -1,0 +1,22 @@
+{
+  "id": "opencode-antigravity-auth",
+  "name": "opencode-antigravity-auth",
+  "repo": "NoeFabris/opencode-antigravity-auth",
+  "url": "https://github.com/NoeFabris/opencode-antigravity-auth",
+  "category": "acp-protocol-gateways",
+  "description_en": "OpenCode plugin enabling Google Antigravity OAuth authentication to access Antigravity Gemini and Claude models directly inside OpenCode.",
+  "description_zh": "面向 OpenCode 的 Google Antigravity OAuth 认证插件，支持在 OpenCode 中直接调用 Antigravity 提供的 Gemini 与 Claude 模型。",
+  "exclusivity_reason_en": "Implements dedicated Antigravity OAuth authentication and model routing for OpenCode.",
+  "exclusivity_reason_zh": "专为在 OpenCode 中接入 Google Antigravity 认证与模型额度而开发。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "OpenCode",
+    "OAuth",
+    "Plugin"
+  ],
+  "install_hint": "npm install opencode-antigravity-auth (see README for OpenCode plugin config)",
+  "added_at": "2026-12-16"
+}

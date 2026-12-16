@@ -1,0 +1,23 @@
+{
+  "id": "opencode-quota",
+  "name": "opencode-quota",
+  "repo": "slkiser/opencode-quota",
+  "url": "https://github.com/slkiser/opencode-quota",
+  "category": "plugins-ui-extensions",
+  "description_en": "OpenCode TUI and Desktop plugin tracking quota, token usage, and cost with zero context pollution across Google Antigravity, Cursor, Copilot, OpenAI, and more.",
+  "description_zh": "零上下文污染的 OpenCode TUI 与桌面端配额和成本监控插件，统一追踪 Google Antigravity、Cursor、Copilot、OpenAI 等多平台用量。",
+  "exclusivity_reason_en": "Provides built-in Google Antigravity quota and token usage tracking inside OpenCode.",
+  "exclusivity_reason_zh": "在 OpenCode 中原生支持 Google Antigravity 配额与 Token 用量统计。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "OpenCode",
+    "Quota",
+    "Multi-Agent",
+    "Plugin"
+  ],
+  "install_hint": "npm install @slkiser/opencode-quota",
+  "added_at": "2026-12-16"
+}

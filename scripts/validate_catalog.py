@@ -27,10 +27,8 @@ DEFAULT_SCHEMA = REPO_ROOT / "data" / "catalog.schema.json"
 DEFAULT_ISSUE_TEMPLATE = REPO_ROOT / ".github" / "ISSUE_TEMPLATE" / "submit_tool.yml"
 
 ALLOWED_EXCLUSION_CATEGORIES = {
-    "tos-risk-proxy",
-    "region-bypass",
-    "cross-agent",
     "prompt-pack",
+    "unrelated",
     "pruned-stale",
     "pruned-dead",
 }

@@ -1,0 +1,22 @@
+{
+  "id": "dsh-agy-link",
+  "name": "dsh-agy-link",
+  "repo": "amlyczz/dsh-agy-link",
+  "url": "https://github.com/amlyczz/dsh-agy-link",
+  "category": "acp-protocol-gateways",
+  "description_en": "DeepSeek Harness plugin bridging Google Antigravity (`agy` CLI / ACP) models with streaming chat, thinking output, tool calls, usage stats, and multi-account GUI management.",
+  "description_zh": "面向 DeepSeek Harness 的 Google Antigravity（`agy` CLI / ACP）双通道桥接插件，支持流式对话、思考过程、工具调用、用量统计与可视化多账号管理。",
+  "exclusivity_reason_en": "Connects Google Antigravity `agy` CLI and ACP channels directly into DeepSeek Harness.",
+  "exclusivity_reason_zh": "专为 DeepSeek Harness 对接 Google Antigravity `agy` CLI 与 ACP 通道打造。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "ACP",
+    "Plugin",
+    "Multi-Account"
+  ],
+  "install_hint": "dsh plugin add dsh-agy-link (see repository README)",
+  "added_at": "2026-12-16"
+}

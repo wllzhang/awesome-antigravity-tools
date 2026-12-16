@@ -1,0 +1,22 @@
+{
+  "id": "mimicte-antigravity-zh-cn",
+  "name": "Antigravity-zh-CN",
+  "repo": "MIMICTE/Antigravity-zh-CN",
+  "url": "https://github.com/MIMICTE/Antigravity-zh-CN",
+  "category": "plugins-ui-extensions",
+  "description_en": "Open-source Python Simplified Chinese localization patch for Google Antigravity Desktop on Windows.",
+  "description_zh": "基于 Python 编写的 Google Antigravity 桌面端开源简体中文汉化补丁工具。",
+  "exclusivity_reason_en": "Targets Google Antigravity Desktop UI bundles for Simplified Chinese localization.",
+  "exclusivity_reason_zh": "专为 Google Antigravity 桌面端界面提供简体中文汉化补丁。",
+  "platforms": [
+    "Windows"
+  ],
+  "tags": [
+    "Python",
+    "Localization",
+    "Desktop",
+    "Patch"
+  ],
+  "install_hint": "Clone repository and run localization script per README",
+  "added_at": "2026-12-16"
+}

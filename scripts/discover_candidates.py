@@ -31,6 +31,7 @@ DEFAULT_QUERIES = [
     "antigravity in:name archived:false fork:false",
     "agy in:name archived:false fork:false",
     '"google antigravity" in:description archived:false fork:false',
+    "antigravity in:description archived:false fork:false",
     "antigravity acp in:name,description archived:false fork:false",
     "agy acp in:name,description archived:false fork:false",
 ]
@@ -48,95 +49,20 @@ CODE_LANGUAGES = {
     "Swift",
     "Kotlin",
     "Java",
+    "Dart",
     "Shell",
     "Zig",
 }
 
 NATIVE_ENGINEERING_RE = re.compile(
-    r"\b(agy|acp|quota|cockpit|language server|plugin\.json|vsix|extension|patch|fix|bridge|proxy|sdk|gateway|cli|hud|tauri|electron|sidecar|asar|statusline|mcp|context)\b",
+    r"\b(agy|acp|quota|cockpit|language server|plugin\.json|vsix|extension|patch|fix|bridge|proxy|sdk|gateway|cli|hud|tauri|electron|sidecar|asar|statusline|mcp|context|monitor|account|manager|theme|localization|oauth)\b",
     re.IGNORECASE,
 )
-
-OTHER_AGENTS = [
-    "claude code",
-    "codex",
-    "cursor",
-    "windsurf",
-    "copilot",
-    "opencode",
-    "kiro",
-    "cline",
-    "gemini cli",
-    "deepseek harness",
-    "openclaw",
-]
 
 PROMPT_DUMP_RE = re.compile(
     r"(awesome-|prompt\s*(pack|collection|library|dump)|skill\s*pack|agent\s*skills|cheatsheet|system\s*prompts)",
     re.IGNORECASE,
 )
-
-REGION_BYPASS_RE = re.compile(
-    r"(?:"
-    r"\b(?:region|geo(?:graphic)?|country|countries|eligibility|restriction|403|unavailable)\b[^.\n]{0,30}\bbypass\b"
-    r"|\bbypass\b[^.\n]{0,30}\b(?:region|geo(?:graphic)?|country|countries|restriction|sanctions?|unavailable)\b"
-    r"|\b(?:bypass|unblock)[-_\s]+(?:(?:in|for)[-_\s]+)?(?:russia|ru|belarus|iran|china|cn|hong[-_\s]?kong|hk|cuba|syria|crimea|venezuela|north[-_\s]?korea|myanmar|cis)\b"
-    r"|\b(?:russia|belarus|iran|china|hong[-_\s]?kong|cuba|syria|crimea|venezuela|north[-_\s]?korea|myanmar)\b[^.\n]{0,30}\b(?:bypass|unblock)\b"
-    r"|(?<!proxy\s)(?<!cache\s)\bbypass\s+in\s+(?!memory\b|process\b|windows\b|macos\b|linux\b|code\b|cli\b|ide\b|vscode\b|vs\s+code\b|docker\b)[a-z]{3,}\b"
-    r"|\b(?:region|geo)[-_\s]?(?:lock(?:ed)?|block(?:ed|ing)?|restrict(?:ed|ion)?|bypass|unblock)\b"
-    r"|\bsmart[-_\s]?dns\b"
-    r"|\bno[-_\s]?vpn\b"
-    r"|\bsanctions?\b"
-    r"|без\s+vpn|обход\s+(?:ошибки|блокировк\w*|ограничен\w*|регион\w*)|регион[-_\s]?блок"
-    r")",
-    re.IGNORECASE,
-)
-
-TOS_PROXY_RE = re.compile(
-    r"(?:"
-    r"\b(?:free|unlimited)\s+(?:claude|anthropic|api)\b"
-    r"|\b(?:extract|harvest|pool|bypass|share|rotat)\w*[^.\n]{0,30}\brate\s*limits?\b"
-    r"|(?<!without\s)(?<!no\s)(?<!zero\s)\breverse[- ]engineered\s+oauth\b"
-    r"|\boauth[-_\s]+(?:extraction|relay|bridge|harvest\w*)\b"
-    r"|\boauth[-_\s]+(?:credential|token)[-_\s]+(?:extraction|relay|harvest\w*|pool(?:ing|s)?)\b"
-    r"|\boauth\b[^.\n]{0,30}\bmodel\s+access\b"
-    r"|(?<!without\s)(?<!no\s)(?<!zero\s)\b(?:oauth|token|credential)[-_\s]+pool(?:ing|s)?\b"
-    r"|\b(?:http\s*)?429[-_\s]+(?:auto[-_\s]?)?(?:rotat\w*|failover|account[-_\s]+(?:rotat\w*|switch\w*|failover)|pool\w*)\b"
-    r"|\brotat(?:e|ing|ion)\b[^.\n]{0,25}\b(?:on\s+429|429|accounts?|tokens?|credentials?|quotas?)\b"
-    r"|\b(?:account|token|credential|quota)[-_\s]+rotat(?:e|ing|ion)\b"
-    r"|\b(?:credential|token)[-_\s]+(?:relay|bridge|proxy|harvest\w*|extract\w*)\b"
-    r"|\bclaude[-_\s]proxy\b"
-    r"|\bimpersonat"
-    r")",
-    re.IGNORECASE,
-)
-
-ACCOUNT_POOL_RE = re.compile(
-    r"(?<!without\s)(?<!no\s)(?<!zero\s)\b(?:multi[-_\s]?account|account)[-_\s]+pool(?:ing|s)?\b",
-    re.IGNORECASE,
-)
-
-GOOGLE_FLOW_COMPANION_RE = re.compile(
-    r"\b(?:google\s+flow|flow2api)\b",
-    re.IGNORECASE,
-)
-
-ANTIGRAVITY_MENTION_RE = re.compile(
-    r"\b(?:antigravity|agy)\b",
-    re.IGNORECASE,
-)
-
-
-def has_tos_proxy_risk(name: str, desc: str) -> bool:
-    """Return True if repo name/description exhibits Antigravity OAuth/ToS-proxy signals."""
-    haystack = f"{name} {desc}"
-    if TOS_PROXY_RE.search(haystack):
-        return True
-    if ACCOUNT_POOL_RE.search(haystack):
-        if GOOGLE_FLOW_COMPANION_RE.search(haystack) and not ANTIGRAVITY_MENTION_RE.search(haystack):
-            return False
-        return True
-    return False
 
 
 def get_token(use_gh_cli: bool = False) -> str:
@@ -222,28 +148,12 @@ def score_candidate(repo_obj: dict[str, Any]) -> tuple[int, list[str]]:
     elif stars >= 3:
         score += 4
 
-    other_hits = sum(1 for agent in OTHER_AGENTS if agent in desc_l)
-    if other_hits >= 3:
-        score -= 40
-        reasons.append(f"penalty:multi-agent({other_hits})")
-    elif other_hits == 2:
-        score -= 15
-        reasons.append("penalty:cross-agent(2)")
-
     if PROMPT_DUMP_RE.search(f"{name} {desc}"):
-        score -= 35
+        score -= 45
         reasons.append("penalty:prompt-or-list")
 
-    if REGION_BYPASS_RE.search(f"{name} {desc}"):
-        score -= 45
-        reasons.append("penalty:region-bypass")
-
-    if has_tos_proxy_risk(name, desc):
-        score -= 50
-        reasons.append("penalty:tos-proxy-risk")
-
     if not desc.strip():
-        score -= 15
+        score -= 10
         reasons.append("penalty:no-description")
 
     return max(0, min(100, score)), reasons
@@ -338,7 +248,7 @@ def filter_and_rank_candidates(
     existing_slugs: set[str],
     *,
     min_stars: int = 50,
-    min_score: int = 65,
+    min_score: int = 55,
     max_days_inactive: int = 90,
     sort_by: str = "score",
     limit: int = 20,
@@ -417,7 +327,7 @@ def main() -> int:
     parser.add_argument("--exclusions", type=Path, default=DEFAULT_EXCLUSIONS)
     parser.add_argument("--include-excluded", action="store_true", help="Do not filter out repos listed in data/exclusions.json")
     parser.add_argument("--min-stars", type=int, default=50)
-    parser.add_argument("--min-score", type=int, default=65)
+    parser.add_argument("--min-score", type=int, default=55)
     parser.add_argument("--max-days-inactive", type=int, default=90, help="Exclude repos inactive >N days (0 disables)")
     parser.add_argument("--sort", choices=["score", "stars", "recent"], default="score")
     parser.add_argument("--limit", type=int, default=20)

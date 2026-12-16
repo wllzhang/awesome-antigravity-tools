@@ -1,0 +1,24 @@
+{
+  "id": "antigravity-breakarmor",
+  "name": "Antigravity BreakArmor",
+  "repo": "Dgkncn/antigravity-breakarmor",
+  "url": "https://github.com/Dgkncn/antigravity-breakarmor",
+  "category": "plugins-ui-extensions",
+  "description_en": "One-click Antigravity Desktop deployment suite combining compact rules (`GEMINI.md`), 3-stage lifecycle hooks (`SessionStart`/`PreInvocation`), auto-update freeze, async health overlay, and lossless rollback.",
+  "description_zh": "面向 Google Antigravity 桌面端的一键部署套件，集成精简规约（`GEMINI.md`）、三阶段生命周期钩子、自动更新冻结、异步健康悬浮窗与一键无损回滚。",
+  "exclusivity_reason_en": "Built specifically around Antigravity `~/.gemini/GEMINI.md`, `SessionStart`/`PreInvocation` hooks, and desktop binaries.",
+  "exclusivity_reason_zh": "专为 Antigravity `~/.gemini/GEMINI.md`、生命周期 Hook 与桌面端环境打造。",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "tags": [
+    "Python",
+    "Hooks",
+    "Desktop",
+    "Patch",
+    "Plugin"
+  ],
+  "install_hint": "Run deployment script per repository README",
+  "added_at": "2026-12-16"
+}

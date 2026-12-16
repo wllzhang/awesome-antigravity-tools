@@ -1,0 +1,22 @@
+{
+  "id": "antigravity-android",
+  "name": "Antigravity for Android",
+  "repo": "werdio325-png/antigravity-android",
+  "url": "https://github.com/werdio325-png/antigravity-android",
+  "category": "acp-protocol-gateways",
+  "description_en": "Standalone ARM64 Android client and autonomous freeform environment for running Google Antigravity natively on Android devices.",
+  "description_zh": "面向 Android ARM64 设备的独立 Google Antigravity 客户端与自主运行环境，支持在移动端本地运行与交互。",
+  "exclusivity_reason_en": "Dedicated Android ARM64 packaging and freeform client built specifically for Google Antigravity.",
+  "exclusivity_reason_zh": "专为在 Android ARM64 手机与平板上运行 Google Antigravity 构建的独立客户端。",
+  "platforms": [
+    "Mobile"
+  ],
+  "tags": [
+    "JavaScript",
+    "Android",
+    "Mobile",
+    "Client"
+  ],
+  "install_hint": "Download APK from GitHub Releases (Android 7.0+ ARM64)",
+  "added_at": "2026-12-16"
+}

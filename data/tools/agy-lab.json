@@ -1,0 +1,25 @@
+{
+  "id": "agy-lab",
+  "name": "AGY Lab",
+  "repo": "Fanch-hui/agy-lab",
+  "url": "https://github.com/Fanch-hui/agy-lab",
+  "category": "accounts-system-ops",
+  "description_en": "Isolated local Antigravity Desktop and `agy-lab` CLI harness enabling third-party OpenAI-compatible models, ChatGPT sign-in, multi-account Google/ChatGPT switching, and optional Chinese UI.",
+  "description_zh": "独立隔离运行的本地 Antigravity 桌面版与 `agy-lab` CLI 环境，支持接入第三方 OpenAI 兼容模型与 ChatGPT 订阅、多账号切换及可选中文界面。",
+  "exclusivity_reason_en": "Packages an isolated local Antigravity Desktop and CLI runtime with custom model routing and account switching.",
+  "exclusivity_reason_zh": "专为本地隔离运行 Antigravity 桌面端与 CLI 并扩展第三方模型和多账号切换而设计。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "JavaScript",
+    "Desktop",
+    "CLI",
+    "Multi-Account",
+    "BYOM"
+  ],
+  "install_hint": "Download installer bundle from GitHub Releases",
+  "added_at": "2026-12-16"
+}

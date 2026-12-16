@@ -1,0 +1,25 @@
+{
+  "id": "cockpit-tools",
+  "name": "Cockpit Tools",
+  "repo": "jlcodes99/cockpit-tools",
+  "url": "https://github.com/jlcodes99/cockpit-tools",
+  "category": "accounts-system-ops",
+  "description_en": "Universal Rust AI IDE account manager supporting Antigravity IDE, Codex, GitHub Copilot, Windsurf, Kiro, and Cursor with multi-account switching, quota monitoring, wake-up automation, and multi-instance management.",
+  "description_zh": "基于 Rust 的通用 AI IDE 账号管理工具，重点支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro 与 Cursor，提供多账号切换、配额监控、自动唤醒与多开实例管理。",
+  "exclusivity_reason_en": "Provides first-class Antigravity IDE account switching, quota tracking, and multi-instance isolation alongside major AI IDEs.",
+  "exclusivity_reason_zh": "原生深度支持 Antigravity IDE 多账号切换、配额监控与多开实例隔离，同时兼容主流 AI IDE。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Rust",
+    "Multi-Account",
+    "Multi-IDE",
+    "Quota",
+    "Desktop"
+  ],
+  "install_hint": "Download desktop installer from GitHub Releases",
+  "added_at": "2026-12-16"
+}

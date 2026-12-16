@@ -1,0 +1,24 @@
+{
+  "id": "agy-unlock",
+  "name": "agy-unlock",
+  "repo": "trustybird/agy-unlock",
+  "url": "https://github.com/trustybird/agy-unlock",
+  "category": "accounts-system-ops",
+  "description_en": "Cross-platform Python patcher targeting Antigravity 2.0 `language_server`, `agy` CLI, IDE `main.js`, and Desktop `app.asar` with byte-exact `.agybak` rollback.",
+  "description_zh": "跨平台 Python 补丁工具，自动定位 Antigravity 2.0 `language_server`、`agy` CLI、IDE `main.js` 与桌面端 `app.asar` 并支持 `.agybak` 字节级无损回滚。",
+  "exclusivity_reason_en": "Auto-detects and patches Antigravity 2.0, CLI, IDE, and Desktop binaries with reversible backups.",
+  "exclusivity_reason_zh": "专为 Antigravity 2.0、CLI、IDE 与桌面端二进制/ASAR 提供可回滚的自动修补。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Python",
+    "Patch",
+    "CLI",
+    "Desktop"
+  ],
+  "install_hint": "Run Python patcher script per repository README",
+  "added_at": "2026-12-16"
+}

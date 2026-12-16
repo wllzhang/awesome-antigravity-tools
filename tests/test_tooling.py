@@ -148,7 +148,7 @@ class TestCatalogValidator(unittest.TestCase):
                 },
                 {
                     "repo": "acme/alpha-tool",
-                    "category": "cross-agent",
+                    "category": "unrelated",
                     "reason_en": "Duplicate entry.",
                     "reason_zh": "重复条目。",
                     "excluded_at": "2026-11-27",
@@ -500,35 +500,35 @@ class TestBadgesAndDiscovery(unittest.TestCase):
         self.assertIn("antigravity in:name", joined)
 
     def test_discovery_policy_penalties_and_exclusions_ledger(self):
-        bypass = {
-            "name": "antigravity-cleaner",
-            "description": "Bypass Region Lock & Sanctions for Google Antigravity.",
-            "language": "Go",
-            "stargazers_count": 400,
-            "license": {"spdx_id": "Apache-2.0"},
-        }
-        tos_proxy = {
-            "name": "antigravity-claude-proxy",
-            "description": "Proxy exposing free Claude models over reverse OAuth limits.",
-            "language": "JavaScript",
+        prompt_pack = {
+            "name": "awesome-antigravity-prompts",
+            "description": "Prompt collection and agent skills pack for Google Antigravity.",
+            "language": None,
             "stargazers_count": 2000,
             "license": {"spdx_id": "MIT"},
         }
-        b_score, b_reasons = discover_candidates.score_candidate(bypass)
-        t_score, t_reasons = discover_candidates.score_candidate(tos_proxy)
-        self.assertIn("penalty:region-bypass", b_reasons)
-        self.assertLess(b_score, 55)
-        self.assertIn("penalty:tos-proxy-risk", t_reasons)
-        self.assertLess(t_score, 65)
+        multi_tool = {
+            "name": "cockpit-tools",
+            "description": "Universal AI IDE account manager supporting Antigravity, Codex, Copilot, Windsurf, and Cursor.",
+            "language": "Rust",
+            "stargazers_count": 20000,
+            "license": {"spdx_id": "MIT"},
+        }
+        p_score, p_reasons = discover_candidates.score_candidate(prompt_pack)
+        m_score, m_reasons = discover_candidates.score_candidate(multi_tool)
+        self.assertIn("penalty:prompt-or-list", p_reasons)
+        self.assertLess(p_score, 55)
+        self.assertGreaterEqual(m_score, 65)
+        self.assertNotIn("penalty:prompt-or-list", m_reasons)
 
         excluded_slugs = discover_candidates.load_excluded_slugs(REPO_ROOT / "data" / "exclusions.json")
-        self.assertIn("noefabris/opencode-antigravity-auth", excluded_slugs)
+        self.assertIn("rmyndharis/antigravity-skills", excluded_slugs)
         filtered = discover_candidates.filter_and_rank_candidates(
             [
                 {
-                    "full_name": "NoeFabris/opencode-antigravity-auth",
-                    "name": "opencode-antigravity-auth",
-                    "description": "Antigravity OAuth plugin.",
+                    "full_name": "rmyndharis/antigravity-skills",
+                    "name": "antigravity-skills",
+                    "description": "Antigravity executable tool mock.",
                     "language": "TypeScript",
                     "stargazers_count": 10000,
                     "license": {"spdx_id": "MIT"},
@@ -542,96 +542,6 @@ class TestBadgesAndDiscovery(unittest.TestCase):
         self.assertEqual(filtered, [])
 
     def test_discovery_tightened_policy_true_positives_and_true_negatives(self):
-        region_true_positives = [
-            (
-                "antigravity-bypass-russia",
-                "Google Antigravity & Gemini bypass in Russia (Windows & macOS, No VPN, SmartDNS NRPT & SIMD binary patcher)",
-            ),
-            (
-                "antigravity-bypass-russia",
-                "Desktop helper utility for Google Antigravity.",
-            ),
-            (
-                "antigravity-smartdns-helper",
-                "SmartDNS NRPT launcher for Google Antigravity.",
-            ),
-            (
-                "antigravity-novpn",
-                "Google Antigravity patcher for restricted users (No VPN).",
-            ),
-            (
-                "antigravity-unlocker",
-                "Google Antigravity bypass in Belarus for desktop.",
-            ),
-        ]
-        for name, desc in region_true_positives:
-            score, reasons = discover_candidates.score_candidate(
-                {
-                    "name": name,
-                    "description": desc,
-                    "language": "C++",
-                    "stargazers_count": 300,
-                    "license": {"spdx_id": "MIT"},
-                }
-            )
-            self.assertIn("penalty:region-bypass", reasons, f"Missed region bypass: {name} | {desc}")
-            self.assertLess(score, 55, f"Region bypass score too high ({score}): {name} | {desc}")
-
-        tos_true_positives = [
-            (
-                "dsh-agy",
-                "OAuth auth + model access plugin for Antigravity with multi-account pool, 429 rotation.",
-            ),
-            (
-                "agy-oauth-pool",
-                "Google Antigravity multi-account pool for shared inference traffic.",
-            ),
-            (
-                "antigravity-429-rotator",
-                "Automatic 429 rotation proxy for Google Antigravity requests.",
-            ),
-            (
-                "agy-cred-relay",
-                "Credential-relay proxy forwarding Antigravity sessions to third-party clients.",
-            ),
-            (
-                "antigravity-model-auth",
-                "OAuth auth + model access plugin for external agents.",
-            ),
-            (
-                "flow-antigravity-pool",
-                "Google Flow and Antigravity multi-account pool with 429 failover.",
-            ),
-            (
-                "google-flow-oauth-relay",
-                "OAuth token relay for Google Flow accounts.",
-            ),
-        ]
-        for name, desc in tos_true_positives:
-            score, reasons = discover_candidates.score_candidate(
-                {
-                    "name": name,
-                    "description": desc,
-                    "language": "TypeScript",
-                    "stargazers_count": 400,
-                    "license": {"spdx_id": "MIT"},
-                }
-            )
-            self.assertIn("penalty:tos-proxy-risk", reasons, f"Missed ToS proxy risk: {name} | {desc}")
-            self.assertLess(score, 55, f"ToS proxy score too high ({score}): {name} | {desc}")
-
-        flow_score, flow_reasons = discover_candidates.score_candidate(
-            {
-                "name": "flow2api",
-                "description": "OpenAI and Gemini compatible API gateway for Google Flow (Veo 3.1, Nano Banana, and Omni) featuring multi-account pooling, automatic cookie refresh, and proxy support.",
-                "language": "Python",
-                "stargazers_count": 3200,
-                "license": {"spdx_id": "MIT"},
-            }
-        )
-        self.assertNotIn("penalty:tos-proxy-risk", flow_reasons, f"False positive tos-proxy-risk on flow2api: {flow_reasons}")
-        self.assertGreaterEqual(flow_score, 60)
-
         legitimate_tools = [
             (
                 "antigravity-proxy",
@@ -640,42 +550,22 @@ class TestBadgesAndDiscovery(unittest.TestCase):
             ),
             (
                 "liftgate",
-                "Run Antigravity as a local OpenAI Responses and Anthropic Messages gateway via official agy acp over stdio with native GPUI desktop and TUI controls (no account pool).",
+                "Run Antigravity as a local OpenAI Responses and Anthropic Messages gateway via official agy acp over stdio with native GPUI desktop and TUI controls.",
                 "Rust",
             ),
             (
-                "agy-gyro",
-                "High-performance Rust local Antigravity Enterprise Gateway (genai wire protocol), transient HTTP 429/5xx retry proxy, and live token usage monitor.",
+                "cockpit-tools",
+                "Universal AI IDE account manager supporting Antigravity, Codex, Copilot, Windsurf, and Cursor.",
                 "Rust",
             ),
             (
-                "ACP-Ant",
-                "OpenAI and Anthropic compatible API server bridging Google's official Antigravity CLI over ACP with per-account proxy and tool-calling support.",
-                "Python",
-            ),
-            (
-                "paseo-agy-acp",
-                "Apache-2.0 Paseo provider powered by the official agy acp kernel enabling dual Antigravity Pro account coexistence, mode mapping, admission queuing, and skill discovery.",
+                "opencode-antigravity-auth",
+                "Enable OpenCode to authenticate against Google Antigravity.",
                 "TypeScript",
             ),
             (
-                "pi-antigravity-acp-provider",
-                "First-class Agent Client Protocol (agy acp) provider extension bridging Google Antigravity CLI sessions without reverse-engineered OAuth.",
-                "TypeScript",
-            ),
-            (
-                "agy-auth",
-                "Lightweight Go CLI utility for fast multi-account profile management and credential switching across Google Antigravity CLI (agy) and Desktop.",
-                "Go",
-            ),
-            (
-                "agy-switch",
-                "Cross-platform Tauri desktop app, tray widget, and CLI synchronizing Antigravity accounts, quota-based smart switching, and token analytics.",
-                "Rust",
-            ),
-            (
-                "paragravity",
-                "Non-invasive parallel multi-account and isolated sandbox instance manager for Google Antigravity.",
+                "flow2api",
+                "OpenAI and Gemini compatible API gateway for Google Flow (Veo 3.1, Nano Banana, and Omni) featuring multi-account pooling and proxy support.",
                 "Python",
             ),
         ]
@@ -689,9 +579,8 @@ class TestBadgesAndDiscovery(unittest.TestCase):
                     "license": {"spdx_id": "MIT"},
                 }
             )
-            self.assertNotIn("penalty:region-bypass", reasons, f"False positive region-bypass on {name}")
-            self.assertNotIn("penalty:tos-proxy-risk", reasons, f"False positive tos-proxy-risk on {name}")
-            self.assertGreaterEqual(score, 60, f"Legitimate tool scored too low ({score}): {name} {reasons}")
+            self.assertNotIn("penalty:prompt-or-list", reasons, f"False positive prompt penalty on {name}")
+            self.assertGreaterEqual(score, 55, f"Legitimate tool scored too low ({score}): {name} {reasons}")
 
 
 class TestCliAndSubmissionParser(unittest.TestCase):
@@ -778,11 +667,11 @@ CLI, Hooks
         self.assertTrue(any("Duplicate submission" in e for e in dup_errors))
 
         excl_map = parse_submission.load_exclusions_map(REPO_ROOT / "data" / "exclusions.json")
-        excl_body = valid_body.replace("acme/gamma-bridge", "NoeFabris/opencode-antigravity-auth")
+        excl_body = valid_body.replace("acme/gamma-bridge", "rmyndharis/antigravity-skills")
         _, excl_errors = parse_submission.build_candidate_entry(
             parse_submission.parse_issue_form(excl_body), cat, exclusions=excl_map
         )
-        self.assertTrue(any("Excluded repository (`tos-risk-proxy`)" in e for e in excl_errors))
+        self.assertTrue(any("Excluded repository (`prompt-pack`)" in e for e in excl_errors))
 
     def test_cli_recommend_and_compare(self):
         real_cat = REPO_ROOT / "data" / "tools.json"
@@ -1042,23 +931,23 @@ ACP, CLI
                     "license": {"spdx_id": "MIT"},
                 }
             )
-            self.assertNotIn("penalty:tos-proxy-risk", reasons, f"False positive on {desc}")
+            self.assertNotIn("penalty:prompt-or-list", reasons, f"False positive on {desc}")
             self.assertGreaterEqual(score, 75, f"Unexpected low score for {desc}: {score} {reasons}")
 
         for name, desc in (
-            ("antigravity-cleaner", "Region eligibility and HTTP 403 restriction bypass patcher."),
-            ("Antigravity", "Google account geo-restriction bypass launcher."),
+            ("awesome-antigravity-skills", "Curated prompt pack and agent skills collection for Antigravity."),
+            ("antigravity-cheatsheet", "System prompts and cheatsheet collection for Antigravity."),
         ):
             b_score, b_reasons = discover_candidates.score_candidate(
                 {
                     "name": name,
                     "description": desc,
-                    "language": "Go",
+                    "language": None,
                     "stargazers_count": 400,
-                    "license": {"spdx_id": "Apache-2.0"},
+                    "license": {"spdx_id": "MIT"},
                 }
             )
-            self.assertIn("penalty:region-bypass", b_reasons)
+            self.assertIn("penalty:prompt-or-list", b_reasons)
             self.assertLess(b_score, 55)
 
         long_pipe_desc = ("A" * 119) + "|tail|more"
@@ -1117,7 +1006,7 @@ ACP, CLI
                     str(snap_path),
                     "add",
                     "--repo",
-                    "NoeFabris/opencode-antigravity-auth",
+                    "rmyndharis/antigravity-skills",
                     "--category",
                     "ide-extensions-cockpits",
                     "--desc-en",

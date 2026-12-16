@@ -1,0 +1,23 @@
+{
+  "id": "claw-orchestrator",
+  "name": "Claw Orchestrator",
+  "repo": "Enderfga/claw-orchestrator",
+  "url": "https://github.com/Enderfga/claw-orchestrator",
+  "category": "acp-protocol-gateways",
+  "description_en": "Unified multi-engine coding agent runtime orchestrating Antigravity, Claude Code, Codex, Grok Build, and OpenCode with cross-engine fan-out, councils, session handoff, and ACP/MCP support.",
+  "description_zh": "统一多引擎编程智能体运行时，支持编排 Antigravity、Claude Code、Codex、Grok Build 与 OpenCode，提供跨引擎并行扇出、会话接力与 ACP/MCP 支持。",
+  "exclusivity_reason_en": "Includes first-class Antigravity CLI and ACP runtime integration for multi-engine coding workflows.",
+  "exclusivity_reason_zh": "内置对 Google Antigravity CLI 与 ACP 协议的一等运行时编排支持。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "ACP",
+    "MCP",
+    "Multi-Agent",
+    "Orchestration"
+  ],
+  "install_hint": "npm install -g @enderfga/claw-orchestrator",
+  "added_at": "2026-12-16"
+}
