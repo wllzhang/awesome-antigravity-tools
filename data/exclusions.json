@@ -344,6 +344,20 @@
       "reason_en": "Original headless gemini -p MCP bridge (server.py) is retired due to Google account suspension risk; the repository now serves primarily as a Markdown ACP setup guide for T3 Code and Zed rather than active Antigravity software.",
       "reason_zh": "原无头 gemini -p MCP 桥接脚本（server.py）因 Google 账号封禁风险已退役，当前仓库仅作为 T3 Code 与 Zed 的 Markdown ACP 配置指南文档，无活跃 Antigravity 可执行工程软件。",
       "excluded_at": "2026-12-15"
+    },
+    {
+      "repo": "FACK-ANTHROPEEC/Tavern-In-AGY",
+      "category": "tos-risk-proxy",
+      "reason_en": "Ships built-in jailbreak/armor-breaking agent prompts (plugin/agents/story-writer-enhanced.md and plugin/agents/story-analyzer-enhanced.md, explicitly labeled '内置强力破甲词'), NSFW Bopomofo filter evasion (src/core/bopomofo-filter.ts BUILTIN_SENSITIVE_WORDS), and noise prompt padding (src/core/prompt-padding.ts), contradicting its README disclaimer and violating safety/ToS boundaries.",
+      "reason_zh": "内置标注为“内置强力破甲词”的越狱与内容审核绕过子智能体提示词（plugin/agents/story-writer-enhanced.md 与 story-analyzer-enhanced.md），并包含用于规避敏感词审核的注音替换词库（src/core/bopomofo-filter.ts 的 BUILTIN_SENSITIVE_WORDS）及噪音填充模块（src/core/prompt-padding.ts），触发越狱破甲与 ToS 安全排除条款。",
+      "excluded_at": "2026-12-16"
+    },
+    {
+      "repo": "chipfighter/context-attachment-manager",
+      "category": "cross-agent",
+      "reason_en": "Multi-agent multimodal context proxy built around a platform-agnostic core (plugin/src/core) and four protocol translators (plugin/src/adapters/protocols) targeting Codex, Claude Code, Google Antigravity App, WorkBuddy, Gemini CLI, DeepSeek Harness, Hermes Agent, and seven other coding agents (README.md, ADAPTERS.md) rather than 100% Antigravity-exclusive.",
+      "reason_zh": "基于平台无关核心（plugin/src/core）与四套协议转换器（plugin/src/adapters/protocols）的通用多智能体上下文代理，同时面向 Codex、Claude Code、Google Antigravity App、WorkBuddy、Gemini CLI、DeepSeek Harness 等十余款代理（见 README.md 与 ADAPTERS.md），不符合 100% 专有收录原则。",
+      "excluded_at": "2026-12-16"
     }
   ]
 }
