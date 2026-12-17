@@ -1,0 +1,26 @@
+{
+  "id": "coucou",
+  "name": "Coucou",
+  "repo": "Louis-CFM/coucou",
+  "url": "https://github.com/Louis-CFM/coucou",
+  "category": "acp-protocol-gateways",
+  "description_en": "Cross-platform desktop notch and mobile companion app monitoring live Antigravity (agy) and multi-agent sessions with one-tap command approvals from the notch or Lock Screen.",
+  "description_zh": "跨平台桌面刘海与移动端伴侣应用，实时监控 Antigravity（agy）等多代理会话，支持从 Mac 刘海、桌面浮窗或手机锁屏一键审批命令。",
+  "exclusivity_reason_en": "Includes built-in Antigravity (agy) hook installation and native approval relay (agy_approvals.rs) across macOS, Windows, Linux, iOS, and Android.",
+  "exclusivity_reason_zh": "内置原生 Antigravity（agy）Hook 安装与审批中继模块（agy_approvals.rs），跨桌面端与移动端联动。",
+  "platforms": [
+    "macOS",
+    "Windows",
+    "Linux",
+    "Mobile"
+  ],
+  "tags": [
+    "Swift",
+    "Rust",
+    "Hooks",
+    "Companion",
+    "Multi-Agent"
+  ],
+  "install_hint": "brew install --cask coucou",
+  "added_at": "2026-12-17"
+}

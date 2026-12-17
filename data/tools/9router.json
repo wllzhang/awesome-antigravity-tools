@@ -1,0 +1,24 @@
+{
+  "id": "9router",
+  "name": "9router",
+  "repo": "decolua/9router",
+  "url": "https://github.com/decolua/9router",
+  "category": "acp-protocol-gateways",
+  "description_en": "Multi-provider AI coding gateway with native Antigravity OAuth, quota tracking, HTTP 429 guard, and protocol translation across 40+ model providers.",
+  "description_zh": "多平台 AI 编程网关，内置原生 Antigravity OAuth、配额追踪、429 限流保护与跨 40+ 模型提供商协议转换。",
+  "exclusivity_reason_en": "Implements dedicated Antigravity executor, OAuth provider, MITM handler, weekly quota service, and 429 guard modules.",
+  "exclusivity_reason_zh": "内置专属 Antigravity 执行器、OAuth 认证、MITM 处理器、配额统计与 429 限流防护模块。",
+  "platforms": [
+    "Cross-Platform",
+    "Web"
+  ],
+  "tags": [
+    "JavaScript",
+    "Gateway",
+    "Proxy",
+    "OAuth",
+    "Multi-Agent"
+  ],
+  "install_hint": "npm install -g 9router",
+  "added_at": "2026-12-17"
+}

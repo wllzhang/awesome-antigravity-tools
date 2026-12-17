@@ -1,0 +1,24 @@
+{
+  "id": "aiclient2api",
+  "name": "AIClient2API",
+  "repo": "justlovemaki/AIClient2API",
+  "url": "https://github.com/justlovemaki/AIClient2API",
+  "category": "acp-protocol-gateways",
+  "description_en": "Self-hosted multi-protocol AI API proxy converting Antigravity, Codex, Grok, and Kiro client sessions into OpenAI, Claude, and Gemini compatible endpoints.",
+  "description_zh": "自托管多协议 AI API 代理服务，将 Antigravity、Codex、Grok、Kiro 等客户端会话转换为 OpenAI、Claude 与 Gemini 兼容接口。",
+  "exclusivity_reason_en": "Includes dedicated Antigravity OAuth callback flow, credential guard, quota-family tracking, and protocol conversion modules.",
+  "exclusivity_reason_zh": "内置专属 Antigravity OAuth 回调认证、凭证守卫、配额分组追踪与协议转换模块。",
+  "platforms": [
+    "Cross-Platform",
+    "Web"
+  ],
+  "tags": [
+    "JavaScript",
+    "Gateway",
+    "Proxy",
+    "OAuth",
+    "Multi-Agent"
+  ],
+  "install_hint": "docker compose up -d",
+  "added_at": "2026-12-17"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "codegraph",
+  "name": "CodeGraph",
+  "repo": "colbymchenry/codegraph",
+  "url": "https://github.com/colbymchenry/codegraph",
+  "category": "plugins-ui-extensions",
+  "description_en": "Local pre-indexed code knowledge graph and MCP server with automatic Antigravity IDE detection and configuration to reduce token and tool-call overhead.",
+  "description_zh": "本地预索引代码知识图谱与 MCP 服务，支持自动检测并配置 Antigravity IDE，显著降低 Token 与工具调用开销。",
+  "exclusivity_reason_en": "Includes a dedicated Antigravity IDE installer target (src/installer/targets/antigravity.ts) for automatic MCP server configuration.",
+  "exclusivity_reason_zh": "内置专属 Antigravity IDE 安装目标模块（src/installer/targets/antigravity.ts），支持一键自动配置 MCP 服务。",
+  "platforms": [
+    "Cross-Platform",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "TypeScript",
+    "Rust",
+    "MCP",
+    "Code-Graph",
+    "Multi-Agent"
+  ],
+  "install_hint": "npm install -g @colbymchenry/codegraph",
+  "added_at": "2026-12-17"
+}

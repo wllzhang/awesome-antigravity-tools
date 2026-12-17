@@ -106,6 +106,30 @@
       "added_at": "2026-11-26"
     },
     {
+      "id": "9router",
+      "name": "9router",
+      "repo": "decolua/9router",
+      "url": "https://github.com/decolua/9router",
+      "category": "acp-protocol-gateways",
+      "description_en": "Multi-provider AI coding gateway with native Antigravity OAuth, quota tracking, HTTP 429 guard, and protocol translation across 40+ model providers.",
+      "description_zh": "多平台 AI 编程网关，内置原生 Antigravity OAuth、配额追踪、429 限流保护与跨 40+ 模型提供商协议转换。",
+      "exclusivity_reason_en": "Implements dedicated Antigravity executor, OAuth provider, MITM handler, weekly quota service, and 429 guard modules.",
+      "exclusivity_reason_zh": "内置专属 Antigravity 执行器、OAuth 认证、MITM 处理器、配额统计与 429 限流防护模块。",
+      "platforms": [
+        "Cross-Platform",
+        "Web"
+      ],
+      "tags": [
+        "JavaScript",
+        "Gateway",
+        "Proxy",
+        "OAuth",
+        "Multi-Agent"
+      ],
+      "install_hint": "npm install -g 9router",
+      "added_at": "2026-12-17"
+    },
+    {
       "id": "acp-ant",
       "name": "ACP-Ant",
       "repo": "czg86389-hub/ACP-Ant",
@@ -248,6 +272,30 @@
       "added_at": "2026-12-16"
     },
     {
+      "id": "aiclient2api",
+      "name": "AIClient2API",
+      "repo": "justlovemaki/AIClient2API",
+      "url": "https://github.com/justlovemaki/AIClient2API",
+      "category": "acp-protocol-gateways",
+      "description_en": "Self-hosted multi-protocol AI API proxy converting Antigravity, Codex, Grok, and Kiro client sessions into OpenAI, Claude, and Gemini compatible endpoints.",
+      "description_zh": "自托管多协议 AI API 代理服务，将 Antigravity、Codex、Grok、Kiro 等客户端会话转换为 OpenAI、Claude 与 Gemini 兼容接口。",
+      "exclusivity_reason_en": "Includes dedicated Antigravity OAuth callback flow, credential guard, quota-family tracking, and protocol conversion modules.",
+      "exclusivity_reason_zh": "内置专属 Antigravity OAuth 回调认证、凭证守卫、配额分组追踪与协议转换模块。",
+      "platforms": [
+        "Cross-Platform",
+        "Web"
+      ],
+      "tags": [
+        "JavaScript",
+        "Gateway",
+        "Proxy",
+        "OAuth",
+        "Multi-Agent"
+      ],
+      "install_hint": "docker compose up -d",
+      "added_at": "2026-12-17"
+    },
+    {
       "id": "antigravity-android",
       "name": "Antigravity for Android",
       "repo": "werdio325-png/antigravity-android",
@@ -360,6 +408,55 @@
       ],
       "install_hint": "npm install -g @enderfga/claw-orchestrator",
       "added_at": "2026-12-16"
+    },
+    {
+      "id": "cliproxyapi",
+      "name": "CLIProxyAPI",
+      "repo": "router-for-me/CLIProxyAPI",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "category": "acp-protocol-gateways",
+      "description_en": "Go API gateway wrapping Antigravity, Codex, Claude Code, Grok Build, and Muse Code as OpenAI, Gemini, Claude, and Codex compatible API endpoints.",
+      "description_zh": "基于 Go 的多协议 API 网关，将 Antigravity、Codex、Claude Code、Grok Build 等封装为 OpenAI/Gemini/Claude 兼容接口服务。",
+      "exclusivity_reason_en": "Implements dedicated Antigravity OAuth login, protocol translation, session continuation, and model probe modules in Go.",
+      "exclusivity_reason_zh": "内置专属 Antigravity OAuth 登录、协议转换、会话续传与模型探测 Go 模块。",
+      "platforms": [
+        "Cross-Platform"
+      ],
+      "tags": [
+        "Go",
+        "Gateway",
+        "Proxy",
+        "OAuth",
+        "Multi-Agent"
+      ],
+      "install_hint": "docker compose up -d",
+      "added_at": "2026-12-17"
+    },
+    {
+      "id": "coucou",
+      "name": "Coucou",
+      "repo": "Louis-CFM/coucou",
+      "url": "https://github.com/Louis-CFM/coucou",
+      "category": "acp-protocol-gateways",
+      "description_en": "Cross-platform desktop notch and mobile companion app monitoring live Antigravity (agy) and multi-agent sessions with one-tap command approvals from the notch or Lock Screen.",
+      "description_zh": "跨平台桌面刘海与移动端伴侣应用，实时监控 Antigravity（agy）等多代理会话，支持从 Mac 刘海、桌面浮窗或手机锁屏一键审批命令。",
+      "exclusivity_reason_en": "Includes built-in Antigravity (agy) hook installation and native approval relay (agy_approvals.rs) across macOS, Windows, Linux, iOS, and Android.",
+      "exclusivity_reason_zh": "内置原生 Antigravity（agy）Hook 安装与审批中继模块（agy_approvals.rs），跨桌面端与移动端联动。",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Mobile"
+      ],
+      "tags": [
+        "Swift",
+        "Rust",
+        "Hooks",
+        "Companion",
+        "Multi-Agent"
+      ],
+      "install_hint": "brew install --cask coucou",
+      "added_at": "2026-12-17"
     },
     {
       "id": "dsh-agy-link",
@@ -1900,6 +1997,31 @@
       "added_at": "2026-11-26"
     },
     {
+      "id": "artemis",
+      "name": "ARTEMIS",
+      "repo": "google/artemis",
+      "url": "https://github.com/google/artemis",
+      "category": "plugins-ui-extensions",
+      "description_en": "Google open-source Android automation and autonomous testing framework with native Antigravity MCP server installation for device control and Logcat diagnostics.",
+      "description_zh": "Google 开源的 Android 自动化与自主测试框架，支持一键安装 Antigravity MCP 服务以驱动真机测试与 Logcat 诊断。",
+      "exclusivity_reason_en": "Provides first-class Antigravity MCP auto-installation (uv run artemis mcp --install antigravity) configuring ~/.gemini/jetski/mcp_config.json.",
+      "exclusivity_reason_zh": "提供原生 Antigravity MCP 一键安装命令（uv run artemis mcp --install antigravity），自动写入 ~/.gemini/jetski/mcp_config.json。",
+      "platforms": [
+        "Cross-Platform",
+        "Mobile",
+        "Antigravity IDE"
+      ],
+      "tags": [
+        "Python",
+        "Android",
+        "MCP",
+        "Testing",
+        "Multi-Agent"
+      ],
+      "install_hint": "uv run artemis mcp --install antigravity",
+      "added_at": "2026-12-17"
+    },
+    {
       "id": "chuanban-antigravity-theme-patch",
       "name": "chuanban-antigravity-theme-patch",
       "repo": "Anarcadia/chuanban-antigravity-theme-patch",
@@ -1923,6 +2045,30 @@
       ],
       "install_hint": "git clone https://github.com/Anarcadia/chuanban-antigravity-theme-patch.git && cd chuanban-antigravity-theme-patch && node install.mjs install",
       "added_at": "2026-12-01"
+    },
+    {
+      "id": "codegraph",
+      "name": "CodeGraph",
+      "repo": "colbymchenry/codegraph",
+      "url": "https://github.com/colbymchenry/codegraph",
+      "category": "plugins-ui-extensions",
+      "description_en": "Local pre-indexed code knowledge graph and MCP server with automatic Antigravity IDE detection and configuration to reduce token and tool-call overhead.",
+      "description_zh": "本地预索引代码知识图谱与 MCP 服务，支持自动检测并配置 Antigravity IDE，显著降低 Token 与工具调用开销。",
+      "exclusivity_reason_en": "Includes a dedicated Antigravity IDE installer target (src/installer/targets/antigravity.ts) for automatic MCP server configuration.",
+      "exclusivity_reason_zh": "内置专属 Antigravity IDE 安装目标模块（src/installer/targets/antigravity.ts），支持一键自动配置 MCP 服务。",
+      "platforms": [
+        "Cross-Platform",
+        "Antigravity IDE"
+      ],
+      "tags": [
+        "TypeScript",
+        "Rust",
+        "MCP",
+        "Code-Graph",
+        "Multi-Agent"
+      ],
+      "install_hint": "npm install -g @colbymchenry/codegraph",
+      "added_at": "2026-12-17"
     },
     {
       "id": "context-attachment-manager",
@@ -1997,6 +2143,29 @@
       "added_at": "2026-11-26"
     },
     {
+      "id": "pstack-claude",
+      "name": "open-pstack (pstack-claude)",
+      "repo": "michael-denyer/pstack-claude",
+      "url": "https://github.com/michael-denyer/pstack-claude",
+      "category": "plugins-ui-extensions",
+      "description_en": "Cross-harness pstack port with a native Antigravity plugin bundle, SessionStart routing hook, and CLI installer (open-pstack --only agy) translating Cursor workflow primitives.",
+      "description_zh": "多框架 pstack 工程移植版，内置原生 Antigravity 插件包、SessionStart 路由 Hook 与一键安装 CLI（open-pstack --only agy）。",
+      "exclusivity_reason_en": "Ships plugins/pstack/.antigravity-plugin/plugin.json, SessionStart routing hooks, and dedicated --only agy CLI installation.",
+      "exclusivity_reason_zh": "提供原生 .antigravity-plugin/plugin.json、SessionStart 路由 Hook 及专属 --only agy 命令行安装器。",
+      "platforms": [
+        "Cross-Platform"
+      ],
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "Plugin",
+        "Hooks",
+        "Multi-Agent"
+      ],
+      "install_hint": "npx open-pstack --only agy",
+      "added_at": "2026-12-17"
+    },
+    {
       "id": "opencode-quota",
       "name": "opencode-quota",
       "repo": "slkiser/opencode-quota",
@@ -2018,6 +2187,29 @@
       ],
       "install_hint": "npm install @slkiser/opencode-quota",
       "added_at": "2026-12-16"
+    },
+    {
+      "id": "pstack",
+      "name": "pstack",
+      "repo": "backnotprop/pstack",
+      "url": "https://github.com/backnotprop/pstack",
+      "category": "plugins-ui-extensions",
+      "description_en": "Installable Antigravity plugin and TypeScript engineering workflow suite bundling PR watcher CLI, statechart verifier, worktree audits, and Antigravity harness adapter.",
+      "description_zh": "可直接通过 agy plugin install 安装的工程工作流插件与 TypeScript 工具集，内置 PR 监控 CLI、状态图校验、Worktree 审计与 Antigravity 适配层。",
+      "exclusivity_reason_en": "Provides a native root plugin.json for agy plugin install and dedicated Antigravity tool and subagent tier mappings (docs/harness/antigravity.md).",
+      "exclusivity_reason_zh": "提供支持 agy plugin install 的原生 plugin.json 与专属 Antigravity 工具及子代理层级映射规范。",
+      "platforms": [
+        "Cross-Platform"
+      ],
+      "tags": [
+        "TypeScript",
+        "Plugin",
+        "Workflow",
+        "CLI",
+        "Multi-Agent"
+      ],
+      "install_hint": "agy plugin install https://github.com/backnotprop/pstack",
+      "added_at": "2026-12-17"
     },
     {
       "id": "qiaomu-ui-learn-agy",
@@ -2088,6 +2280,29 @@
       ],
       "install_hint": "Install from VS Code Marketplace / Open VSX or GitHub Releases",
       "added_at": "2026-11-17"
+    },
+    {
+      "id": "wshobson-agents",
+      "name": "wshobson/agents",
+      "repo": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents",
+      "category": "plugins-ui-extensions",
+      "description_en": "Multi-harness plugin compiler, validator, and installer with a native Antigravity CLI adapter generating plugin.json bundles, skills, agents, and TOML commands.",
+      "description_zh": "多框架插件编译、校验与安装工程套件，内置原生 Antigravity CLI 适配器，自动生成 plugin.json、技能、子代理与 TOML 命令包。",
+      "exclusivity_reason_en": "Ships a dedicated Python Antigravity CLI adapter (tools/adapters/antigravity.py) and installer (make install-antigravity) validated against agy plugin validate.",
+      "exclusivity_reason_zh": "提供通过 agy plugin validate 验证的专属 Python 适配器（tools/adapters/antigravity.py）与安装器（make install-antigravity）。",
+      "platforms": [
+        "Cross-Platform"
+      ],
+      "tags": [
+        "Python",
+        "Plugin",
+        "Compiler",
+        "CLI",
+        "Multi-Agent"
+      ],
+      "install_hint": "make install-antigravity",
+      "added_at": "2026-12-17"
     }
   ]
 }

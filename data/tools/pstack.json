@@ -1,0 +1,23 @@
+{
+  "id": "pstack",
+  "name": "pstack",
+  "repo": "backnotprop/pstack",
+  "url": "https://github.com/backnotprop/pstack",
+  "category": "plugins-ui-extensions",
+  "description_en": "Installable Antigravity plugin and TypeScript engineering workflow suite bundling PR watcher CLI, statechart verifier, worktree audits, and Antigravity harness adapter.",
+  "description_zh": "可直接通过 agy plugin install 安装的工程工作流插件与 TypeScript 工具集，内置 PR 监控 CLI、状态图校验、Worktree 审计与 Antigravity 适配层。",
+  "exclusivity_reason_en": "Provides a native root plugin.json for agy plugin install and dedicated Antigravity tool and subagent tier mappings (docs/harness/antigravity.md).",
+  "exclusivity_reason_zh": "提供支持 agy plugin install 的原生 plugin.json 与专属 Antigravity 工具及子代理层级映射规范。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "TypeScript",
+    "Plugin",
+    "Workflow",
+    "CLI",
+    "Multi-Agent"
+  ],
+  "install_hint": "agy plugin install https://github.com/backnotprop/pstack",
+  "added_at": "2026-12-17"
+}

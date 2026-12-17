@@ -1,0 +1,23 @@
+{
+  "id": "cliproxyapi",
+  "name": "CLIProxyAPI",
+  "repo": "router-for-me/CLIProxyAPI",
+  "url": "https://github.com/router-for-me/CLIProxyAPI",
+  "category": "acp-protocol-gateways",
+  "description_en": "Go API gateway wrapping Antigravity, Codex, Claude Code, Grok Build, and Muse Code as OpenAI, Gemini, Claude, and Codex compatible API endpoints.",
+  "description_zh": "基于 Go 的多协议 API 网关，将 Antigravity、Codex、Claude Code、Grok Build 等封装为 OpenAI/Gemini/Claude 兼容接口服务。",
+  "exclusivity_reason_en": "Implements dedicated Antigravity OAuth login, protocol translation, session continuation, and model probe modules in Go.",
+  "exclusivity_reason_zh": "内置专属 Antigravity OAuth 登录、协议转换、会话续传与模型探测 Go 模块。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "Go",
+    "Gateway",
+    "Proxy",
+    "OAuth",
+    "Multi-Agent"
+  ],
+  "install_hint": "docker compose up -d",
+  "added_at": "2026-12-17"
+}

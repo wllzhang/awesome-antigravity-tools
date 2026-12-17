@@ -38,6 +38,13 @@
       "excluded_at": "2026-12-15"
     },
     {
+      "repo": "htdt/godogen",
+      "category": "prompt-pack",
+      "reason_en": "Portable SKILL.md game-development skill pack (with 4 generic asset helper scripts) without dedicated Antigravity plugin manifest, adapter, hook, or runtime tooling.",
+      "reason_zh": "便携式游戏开发 SKILL.md 提示词技能包（仅含 4 个通用素材辅助脚本），无专属 Antigravity 插件清单、适配器、Hook 或运行时工程工具。",
+      "excluded_at": "2026-12-17"
+    },
+    {
       "repo": "KouzakiUmi/dsh-google-one",
       "category": "unrelated",
       "reason_en": "Removed its Antigravity subagent in v0.4.0 and now targets Gemini AI Studio, Vertex AI, and Colab tools for DeepSeek Harness.",

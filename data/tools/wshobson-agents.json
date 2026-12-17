@@ -1,0 +1,23 @@
+{
+  "id": "wshobson-agents",
+  "name": "wshobson/agents",
+  "repo": "wshobson/agents",
+  "url": "https://github.com/wshobson/agents",
+  "category": "plugins-ui-extensions",
+  "description_en": "Multi-harness plugin compiler, validator, and installer with a native Antigravity CLI adapter generating plugin.json bundles, skills, agents, and TOML commands.",
+  "description_zh": "多框架插件编译、校验与安装工程套件，内置原生 Antigravity CLI 适配器，自动生成 plugin.json、技能、子代理与 TOML 命令包。",
+  "exclusivity_reason_en": "Ships a dedicated Python Antigravity CLI adapter (tools/adapters/antigravity.py) and installer (make install-antigravity) validated against agy plugin validate.",
+  "exclusivity_reason_zh": "提供通过 agy plugin validate 验证的专属 Python 适配器（tools/adapters/antigravity.py）与安装器（make install-antigravity）。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "Python",
+    "Plugin",
+    "Compiler",
+    "CLI",
+    "Multi-Agent"
+  ],
+  "install_hint": "make install-antigravity",
+  "added_at": "2026-12-17"
+}

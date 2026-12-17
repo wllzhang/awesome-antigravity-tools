@@ -1,0 +1,25 @@
+{
+  "id": "artemis",
+  "name": "ARTEMIS",
+  "repo": "google/artemis",
+  "url": "https://github.com/google/artemis",
+  "category": "plugins-ui-extensions",
+  "description_en": "Google open-source Android automation and autonomous testing framework with native Antigravity MCP server installation for device control and Logcat diagnostics.",
+  "description_zh": "Google 开源的 Android 自动化与自主测试框架，支持一键安装 Antigravity MCP 服务以驱动真机测试与 Logcat 诊断。",
+  "exclusivity_reason_en": "Provides first-class Antigravity MCP auto-installation (uv run artemis mcp --install antigravity) configuring ~/.gemini/jetski/mcp_config.json.",
+  "exclusivity_reason_zh": "提供原生 Antigravity MCP 一键安装命令（uv run artemis mcp --install antigravity），自动写入 ~/.gemini/jetski/mcp_config.json。",
+  "platforms": [
+    "Cross-Platform",
+    "Mobile",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "Python",
+    "Android",
+    "MCP",
+    "Testing",
+    "Multi-Agent"
+  ],
+  "install_hint": "uv run artemis mcp --install antigravity",
+  "added_at": "2026-12-17"
+}

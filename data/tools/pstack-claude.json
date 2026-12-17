@@ -1,0 +1,23 @@
+{
+  "id": "pstack-claude",
+  "name": "open-pstack (pstack-claude)",
+  "repo": "michael-denyer/pstack-claude",
+  "url": "https://github.com/michael-denyer/pstack-claude",
+  "category": "plugins-ui-extensions",
+  "description_en": "Cross-harness pstack port with a native Antigravity plugin bundle, SessionStart routing hook, and CLI installer (open-pstack --only agy) translating Cursor workflow primitives.",
+  "description_zh": "多框架 pstack 工程移植版，内置原生 Antigravity 插件包、SessionStart 路由 Hook 与一键安装 CLI（open-pstack --only agy）。",
+  "exclusivity_reason_en": "Ships plugins/pstack/.antigravity-plugin/plugin.json, SessionStart routing hooks, and dedicated --only agy CLI installation.",
+  "exclusivity_reason_zh": "提供原生 .antigravity-plugin/plugin.json、SessionStart 路由 Hook 及专属 --only agy 命令行安装器。",
+  "platforms": [
+    "Cross-Platform"
+  ],
+  "tags": [
+    "JavaScript",
+    "TypeScript",
+    "Plugin",
+    "Hooks",
+    "Multi-Agent"
+  ],
+  "install_hint": "npx open-pstack --only agy",
+  "added_at": "2026-12-17"
+}

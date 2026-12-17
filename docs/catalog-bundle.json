@@ -1,31 +1,31 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-16T13:16:19Z",
+  "generated_at": "2026-12-17T02:41:23Z",
   "repository": "wllzhang/awesome-antigravity-tools",
   "site_url": "https://wllzhang.github.io/awesome-antigravity-tools/",
   "summary": {
-    "total_tools": 85,
+    "total_tools": 94,
     "total_categories": 4,
-    "healthy_tools": 85,
+    "healthy_tools": 94,
     "health_ratio_pct": 100.0,
-    "total_stars": 163285,
-    "total_forks": 14605,
-    "average_health_score": 90.9,
+    "total_stars": 431694,
+    "total_forks": 46470,
+    "average_health_score": 91.5,
     "by_status": {
-      "HEALTHY": 85
+      "HEALTHY": 94
     },
     "by_language": [
       {
         "name": "JavaScript",
-        "count": 36
+        "count": 39
       },
       {
         "name": "TypeScript",
-        "count": 21
+        "count": 23
       },
       {
         "name": "Python",
-        "count": 11
+        "count": 13
       },
       {
         "name": "Rust",
@@ -33,10 +33,14 @@
       },
       {
         "name": "Go",
-        "count": 5
+        "count": 6
       },
       {
         "name": "Unspecified",
+        "count": 1
+      },
+      {
+        "name": "Swift",
         "count": 1
       },
       {
@@ -47,41 +51,41 @@
     "by_platform": [
       {
         "name": "Windows",
-        "count": 61
+        "count": 62
       },
       {
         "name": "macOS",
-        "count": 60
+        "count": 61
       },
       {
         "name": "Linux",
-        "count": 57
+        "count": 58
       },
       {
         "name": "Cross-Platform",
-        "count": 18
+        "count": 26
       },
       {
         "name": "Antigravity IDE",
-        "count": 18
+        "count": 20
+      },
+      {
+        "name": "Mobile",
+        "count": 8
       },
       {
         "name": "VS Code",
         "count": 7
       },
       {
-        "name": "Mobile",
-        "count": 6
-      },
-      {
         "name": "Web",
-        "count": 4
+        "count": 6
       }
     ],
     "top_tags": [
       {
         "name": "Plugin",
-        "count": 31
+        "count": 34
       },
       {
         "name": "Desktop",
@@ -89,14 +93,18 @@
       },
       {
         "name": "JavaScript",
-        "count": 22
+        "count": 25
       },
       {
         "name": "TypeScript",
-        "count": 21
+        "count": 24
       },
       {
         "name": "CLI",
+        "count": 20
+      },
+      {
+        "name": "Multi-Agent",
         "count": 18
       },
       {
@@ -112,32 +120,28 @@
         "count": 14
       },
       {
+        "name": "Python",
+        "count": 13
+      },
+      {
         "name": "ACP",
         "count": 12
       },
       {
-        "name": "Python",
-        "count": 11
-      },
-      {
         "name": "MCP",
-        "count": 10
+        "count": 12
       },
       {
         "name": "Rust",
+        "count": 12
+      },
+      {
+        "name": "Gateway",
         "count": 10
       },
       {
         "name": "Multi-Account",
         "count": 10
-      },
-      {
-        "name": "Multi-Agent",
-        "count": 9
-      },
-      {
-        "name": "Context",
-        "count": 9
       }
     ]
   },
@@ -201,9 +205,9 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 84,
-        "stars": 3748,
-        "forks": 320,
-        "open_issues": 1890,
+        "stars": 3756,
+        "forks": 323,
+        "open_issues": 1899,
         "language": null,
         "license": null,
         "latest_release": "1.5.32",
@@ -235,14 +239,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 4606,
-        "forks": 1778,
+        "stars": 4620,
+        "forks": 1779,
         "open_issues": 39,
         "language": "Python",
         "license": "Apache-2.0",
         "latest_release": null,
         "pushed_at": "2026-11-19T15:43:05Z",
-        "days_inactive": 26
+        "days_inactive": 27
       },
       "featured": true
     },
@@ -279,7 +283,44 @@
         "language": "Python",
         "license": "Apache-2.0",
         "latest_release": null,
-        "pushed_at": "2026-12-15T00:10:39Z",
+        "pushed_at": "2026-12-16T23:18:12Z",
+        "days_inactive": 0
+      },
+      "featured": true
+    },
+    {
+      "id": "9router",
+      "name": "9router",
+      "repo": "decolua/9router",
+      "url": "https://github.com/decolua/9router",
+      "category": "acp-protocol-gateways",
+      "description_en": "Multi-provider AI coding gateway with native Antigravity OAuth, quota tracking, HTTP 429 guard, and protocol translation across 40+ model providers.",
+      "description_zh": "多平台 AI 编程网关，内置原生 Antigravity OAuth、配额追踪、429 限流保护与跨 40+ 模型提供商协议转换。",
+      "exclusivity_reason_en": "Implements dedicated Antigravity executor, OAuth provider, MITM handler, weekly quota service, and 429 guard modules.",
+      "exclusivity_reason_zh": "内置专属 Antigravity 执行器、OAuth 认证、MITM 处理器、配额统计与 429 限流防护模块。",
+      "platforms": [
+        "Cross-Platform",
+        "Web"
+      ],
+      "tags": [
+        "JavaScript",
+        "Gateway",
+        "Proxy",
+        "OAuth",
+        "Multi-Agent"
+      ],
+      "install_hint": "npm install -g 9router",
+      "added_at": "2026-12-17",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 100,
+        "stars": 33489,
+        "forks": 6522,
+        "open_issues": 3064,
+        "language": "JavaScript",
+        "license": "MIT",
+        "latest_release": "v0.5.35",
+        "pushed_at": "2026-12-15T09:39:01Z",
         "days_inactive": 1
       },
       "featured": true
@@ -308,13 +349,13 @@
         "status": "HEALTHY",
         "health_score": 90,
         "stars": 132,
-        "forks": 22,
+        "forks": 24,
         "open_issues": 1,
         "language": "Python",
         "license": "MIT",
         "latest_release": "v1.5.9",
         "pushed_at": "2026-11-27T14:09:16Z",
-        "days_inactive": 18
+        "days_inactive": 19
       },
       "featured": false
     },
@@ -353,7 +394,7 @@
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v0.3.4",
-        "pushed_at": "2026-12-16T10:07:56Z",
+        "pushed_at": "2026-12-16T14:13:49Z",
         "days_inactive": 0
       },
       "featured": false
@@ -421,13 +462,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 86,
-        "stars": 177,
+        "stars": 181,
         "forks": 56,
-        "open_issues": 7,
+        "open_issues": 9,
         "language": "Go",
         "license": "NOASSERTION",
         "latest_release": "v1.5.9",
-        "pushed_at": "2026-12-16T07:01:29Z",
+        "pushed_at": "2026-12-17T02:34:57Z",
         "days_inactive": 0
       },
       "featured": false
@@ -465,7 +506,7 @@
         "license": "MIT",
         "latest_release": "0.2.4",
         "pushed_at": "2026-12-02T00:28:08Z",
-        "days_inactive": 14
+        "days_inactive": 15
       },
       "featured": false
     },
@@ -500,7 +541,44 @@
         "license": "MIT",
         "latest_release": "v0.9.3",
         "pushed_at": "2026-12-03T15:53:49Z",
-        "days_inactive": 12
+        "days_inactive": 13
+      },
+      "featured": false
+    },
+    {
+      "id": "aiclient2api",
+      "name": "AIClient2API",
+      "repo": "justlovemaki/AIClient2API",
+      "url": "https://github.com/justlovemaki/AIClient2API",
+      "category": "acp-protocol-gateways",
+      "description_en": "Self-hosted multi-protocol AI API proxy converting Antigravity, Codex, Grok, and Kiro client sessions into OpenAI, Claude, and Gemini compatible endpoints.",
+      "description_zh": "自托管多协议 AI API 代理服务，将 Antigravity、Codex、Grok、Kiro 等客户端会话转换为 OpenAI、Claude 与 Gemini 兼容接口。",
+      "exclusivity_reason_en": "Includes dedicated Antigravity OAuth callback flow, credential guard, quota-family tracking, and protocol conversion modules.",
+      "exclusivity_reason_zh": "内置专属 Antigravity OAuth 回调认证、凭证守卫、配额分组追踪与协议转换模块。",
+      "platforms": [
+        "Cross-Platform",
+        "Web"
+      ],
+      "tags": [
+        "JavaScript",
+        "Gateway",
+        "Proxy",
+        "OAuth",
+        "Multi-Agent"
+      ],
+      "install_hint": "docker compose up -d",
+      "added_at": "2026-12-17",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 100,
+        "stars": 9058,
+        "forks": 1402,
+        "open_issues": 6,
+        "language": "JavaScript",
+        "license": "GPL-3.0",
+        "latest_release": "v3.8.2",
+        "pushed_at": "2026-12-12T04:24:16Z",
+        "days_inactive": 4
       },
       "featured": false
     },
@@ -528,14 +606,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 84,
-        "stars": 470,
+        "stars": 473,
         "forks": 106,
         "open_issues": 26,
         "language": "JavaScript",
         "license": "Apache-2.0",
         "latest_release": "v2.4.1",
         "pushed_at": "2026-11-09T18:34:23Z",
-        "days_inactive": 36
+        "days_inactive": 37
       },
       "featured": false
     },
@@ -571,8 +649,8 @@
         "open_issues": 0,
         "language": "TypeScript",
         "license": "MIT",
-        "latest_release": "v1.1.2",
-        "pushed_at": "2026-12-15T20:39:50Z",
+        "latest_release": "v1.1.4",
+        "pushed_at": "2026-12-17T00:39:43Z",
         "days_inactive": 0
       },
       "featured": false
@@ -636,16 +714,16 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 4143,
-        "forks": 586,
+        "stars": 4145,
+        "forks": 588,
         "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v3.2.3",
         "pushed_at": "2026-12-15T17:07:56Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
-      "featured": true
+      "featured": false
     },
     {
       "id": "claw-orchestrator",
@@ -672,13 +750,88 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 667,
+        "stars": 669,
         "forks": 116,
         "open_issues": 1,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v8.13.0",
         "pushed_at": "2026-12-15T03:19:07Z",
+        "days_inactive": 1
+      },
+      "featured": false
+    },
+    {
+      "id": "cliproxyapi",
+      "name": "CLIProxyAPI",
+      "repo": "router-for-me/CLIProxyAPI",
+      "url": "https://github.com/router-for-me/CLIProxyAPI",
+      "category": "acp-protocol-gateways",
+      "description_en": "Go API gateway wrapping Antigravity, Codex, Claude Code, Grok Build, and Muse Code as OpenAI, Gemini, Claude, and Codex compatible API endpoints.",
+      "description_zh": "基于 Go 的多协议 API 网关，将 Antigravity、Codex、Claude Code、Grok Build 等封装为 OpenAI/Gemini/Claude 兼容接口服务。",
+      "exclusivity_reason_en": "Implements dedicated Antigravity OAuth login, protocol translation, session continuation, and model probe modules in Go.",
+      "exclusivity_reason_zh": "内置专属 Antigravity OAuth 登录、协议转换、会话续传与模型探测 Go 模块。",
+      "platforms": [
+        "Cross-Platform"
+      ],
+      "tags": [
+        "Go",
+        "Gateway",
+        "Proxy",
+        "OAuth",
+        "Multi-Agent"
+      ],
+      "install_hint": "docker compose up -d",
+      "added_at": "2026-12-17",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 100,
+        "stars": 60797,
+        "forks": 9311,
+        "open_issues": 220,
+        "language": "Go",
+        "license": "MIT",
+        "latest_release": "v8.1.29",
+        "pushed_at": "2026-12-17T02:20:43Z",
+        "days_inactive": 0
+      },
+      "featured": true
+    },
+    {
+      "id": "coucou",
+      "name": "Coucou",
+      "repo": "Louis-CFM/coucou",
+      "url": "https://github.com/Louis-CFM/coucou",
+      "category": "acp-protocol-gateways",
+      "description_en": "Cross-platform desktop notch and mobile companion app monitoring live Antigravity (agy) and multi-agent sessions with one-tap command approvals from the notch or Lock Screen.",
+      "description_zh": "跨平台桌面刘海与移动端伴侣应用，实时监控 Antigravity（agy）等多代理会话，支持从 Mac 刘海、桌面浮窗或手机锁屏一键审批命令。",
+      "exclusivity_reason_en": "Includes built-in Antigravity (agy) hook installation and native approval relay (agy_approvals.rs) across macOS, Windows, Linux, iOS, and Android.",
+      "exclusivity_reason_zh": "内置原生 Antigravity（agy）Hook 安装与审批中继模块（agy_approvals.rs），跨桌面端与移动端联动。",
+      "platforms": [
+        "macOS",
+        "Windows",
+        "Linux",
+        "Mobile"
+      ],
+      "tags": [
+        "Swift",
+        "Rust",
+        "Hooks",
+        "Companion",
+        "Multi-Agent"
+      ],
+      "install_hint": "brew install --cask coucou",
+      "added_at": "2026-12-17",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 100,
+        "stars": 7698,
+        "forks": 1282,
+        "open_issues": 487,
+        "language": "Swift",
+        "license": "MIT",
+        "latest_release": "v0.10.0",
+        "pushed_at": "2026-12-15T15:45:46Z",
         "days_inactive": 1
       },
       "featured": false
@@ -707,13 +860,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 339,
-        "forks": 68,
-        "open_issues": 14,
+        "stars": 340,
+        "forks": 69,
+        "open_issues": 13,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.6.173",
-        "pushed_at": "2026-12-16T05:04:13Z",
+        "pushed_at": "2026-12-17T02:31:24Z",
         "days_inactive": 0
       },
       "featured": false
@@ -743,14 +896,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 96,
-        "stars": 3275,
-        "forks": 776,
-        "open_issues": 9,
+        "stars": 3276,
+        "forks": 777,
+        "open_issues": 12,
         "language": "Python",
         "license": "MIT",
         "latest_release": null,
         "pushed_at": "2026-12-15T02:16:43Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -779,7 +932,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 89,
-        "stars": 76,
+        "stars": 77,
         "forks": 11,
         "open_issues": 2,
         "language": "Rust",
@@ -817,9 +970,9 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 79,
+        "stars": 80,
         "forks": 28,
-        "open_issues": 13,
+        "open_issues": 19,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.2.2",
@@ -852,16 +1005,16 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 91,
-        "stars": 11166,
+        "stars": 11169,
         "forks": 154,
         "open_issues": 24,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v2.1.2",
         "pushed_at": "2026-11-13T21:54:53Z",
-        "days_inactive": 32
+        "days_inactive": 33
       },
-      "featured": true
+      "featured": false
     },
     {
       "id": "paseo-agy-acp",
@@ -924,13 +1077,13 @@
         "status": "HEALTHY",
         "health_score": 82,
         "stars": 70,
-        "forks": 15,
-        "open_issues": 4,
+        "forks": 16,
+        "open_issues": 5,
         "language": "TypeScript",
         "license": "NOASSERTION",
         "latest_release": "v0.13.1",
         "pushed_at": "2026-12-15T15:03:29Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -957,14 +1110,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 148,
-        "forks": 35,
-        "open_issues": 8,
+        "stars": 149,
+        "forks": 36,
+        "open_issues": 9,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.1.27",
         "pushed_at": "2026-12-15T23:55:11Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -1033,13 +1186,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 180,
+        "stars": 187,
         "forks": 20,
-        "open_issues": 1,
+        "open_issues": 0,
         "language": "Rust",
         "license": "MIT",
-        "latest_release": "v0.7.3",
-        "pushed_at": "2026-12-16T12:57:34Z",
+        "latest_release": "v0.7.4",
+        "pushed_at": "2026-12-16T16:36:28Z",
         "days_inactive": 0
       },
       "featured": false
@@ -1072,13 +1225,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 391,
+        "stars": 390,
         "forks": 42,
-        "open_issues": 5,
+        "open_issues": 9,
         "language": "Rust",
         "license": "AGPL-3.0",
         "latest_release": "v0.1.15",
-        "pushed_at": "2026-12-16T11:57:18Z",
+        "pushed_at": "2026-12-17T02:10:23Z",
         "days_inactive": 0
       },
       "featured": false
@@ -1108,13 +1261,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 89,
-        "stars": 102,
+        "stars": 105,
         "forks": 11,
         "open_issues": 0,
         "language": "TypeScript",
         "license": "MIT",
-        "latest_release": "v2.7.0",
-        "pushed_at": "2026-12-16T12:55:07Z",
+        "latest_release": "v2.8.2",
+        "pushed_at": "2026-12-16T14:55:22Z",
         "days_inactive": 0
       },
       "featured": false
@@ -1146,9 +1299,9 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 870,
+        "stars": 871,
         "forks": 67,
-        "open_issues": 8,
+        "open_issues": 9,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.3.6",
@@ -1183,8 +1336,8 @@
         "status": "HEALTHY",
         "health_score": 90,
         "stars": 162,
-        "forks": 22,
-        "open_issues": 2,
+        "forks": 24,
+        "open_issues": 3,
         "language": "Go",
         "license": "MIT",
         "latest_release": "v0.5.3",
@@ -1220,14 +1373,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 744,
+        "stars": 745,
         "forks": 85,
-        "open_issues": 21,
+        "open_issues": 1,
         "language": "Python",
         "license": "MIT",
         "latest_release": null,
-        "pushed_at": "2026-12-14T12:27:33Z",
-        "days_inactive": 2
+        "pushed_at": "2026-12-16T21:59:17Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -1259,8 +1412,8 @@
         "status": "HEALTHY",
         "health_score": 93,
         "stars": 81,
-        "forks": 12,
-        "open_issues": 1,
+        "forks": 13,
+        "open_issues": 2,
         "language": "Go",
         "license": "MIT",
         "latest_release": "v3.1.2",
@@ -1305,7 +1458,7 @@
         "license": "NOASSERTION",
         "latest_release": "v4.10.20",
         "pushed_at": "2026-12-01T23:00:27Z",
-        "days_inactive": 14
+        "days_inactive": 15
       },
       "featured": false
     },
@@ -1335,7 +1488,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 77,
-        "stars": 108,
+        "stars": 109,
         "forks": 9,
         "open_issues": 4,
         "language": "Python",
@@ -1373,14 +1526,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 86,
-        "stars": 2364,
+        "stars": 2375,
         "forks": 121,
-        "open_issues": 85,
+        "open_issues": 86,
         "language": "Rust",
         "license": "NOASSERTION",
         "latest_release": "v2.41.1",
         "pushed_at": "2026-12-15T18:09:56Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -1418,7 +1571,7 @@
         "license": "AGPL-3.0",
         "latest_release": "v2.3.0",
         "pushed_at": "2026-11-28T17:08:13Z",
-        "days_inactive": 17
+        "days_inactive": 18
       },
       "featured": false
     },
@@ -1448,14 +1601,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 629,
+        "stars": 635,
         "forks": 36,
-        "open_issues": 16,
+        "open_issues": 18,
         "language": "Rust",
         "license": "MIT",
         "latest_release": "v3.2.1",
         "pushed_at": "2026-12-12T14:33:25Z",
-        "days_inactive": 3
+        "days_inactive": 4
       },
       "featured": false
     },
@@ -1485,14 +1638,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 764,
-        "forks": 49,
+        "stars": 772,
+        "forks": 50,
         "open_issues": 4,
         "language": "Go",
         "license": "Apache-2.0",
         "latest_release": "v5.6.0",
         "pushed_at": "2026-12-14T23:19:09Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -1522,8 +1675,8 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 81,
-        "stars": 913,
-        "forks": 105,
+        "stars": 916,
+        "forks": 106,
         "open_issues": 2,
         "language": "JavaScript",
         "license": null,
@@ -1565,7 +1718,7 @@
         "license": "MIT",
         "latest_release": "v2.1.0",
         "pushed_at": "2026-11-30T18:40:08Z",
-        "days_inactive": 15
+        "days_inactive": 16
       },
       "featured": false
     },
@@ -1594,13 +1747,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 35658,
-        "forks": 3703,
+        "stars": 35674,
+        "forks": 3706,
         "open_issues": 1477,
         "language": "Rust",
         "license": "NOASSERTION",
         "latest_release": "v5.0.6",
-        "pushed_at": "2026-12-16T11:36:04Z",
+        "pushed_at": "2026-12-16T16:09:29Z",
         "days_inactive": 0
       },
       "featured": true
@@ -1629,7 +1782,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 6931,
+        "stars": 6936,
         "forks": 425,
         "open_issues": 15,
         "language": "JavaScript",
@@ -1665,14 +1818,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 2702,
+        "stars": 2706,
         "forks": 316,
         "open_issues": 23,
         "language": "TypeScript",
         "license": "NOASSERTION",
         "latest_release": "v0.36.0",
         "pushed_at": "2026-12-16T02:07:59Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -1703,13 +1856,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 88,
-        "stars": 21759,
-        "forks": 1993,
-        "open_issues": 39,
+        "stars": 21800,
+        "forks": 1997,
+        "open_issues": 48,
         "language": "Rust",
         "license": null,
         "latest_release": "v1.6.2",
-        "pushed_at": "2026-12-16T09:43:06Z",
+        "pushed_at": "2026-12-16T16:51:36Z",
         "days_inactive": 0
       },
       "featured": true
@@ -1740,14 +1893,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 1240,
+        "stars": 1241,
         "forks": 7,
         "open_issues": 7,
         "language": "Rust",
         "license": "MIT",
         "latest_release": "v1.0.83",
         "pushed_at": "2026-12-09T21:37:52Z",
-        "days_inactive": 6
+        "days_inactive": 7
       },
       "featured": false
     },
@@ -1777,14 +1930,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 70,
-        "stars": 2130,
-        "forks": 176,
-        "open_issues": 26,
+        "stars": 2134,
+        "forks": 177,
+        "open_issues": 28,
         "language": "Python",
         "license": "GPL-3.0",
         "latest_release": "1.3.8",
         "pushed_at": "2026-09-25T14:24:26Z",
-        "days_inactive": 81
+        "days_inactive": 82
       },
       "featured": false
     },
@@ -1813,7 +1966,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 76,
-        "stars": 423,
+        "stars": 422,
         "forks": 38,
         "open_issues": 6,
         "language": "Python",
@@ -1858,7 +2011,7 @@
         "license": "MIT",
         "latest_release": "v5.0.2",
         "pushed_at": "2026-12-12T15:50:21Z",
-        "days_inactive": 3
+        "days_inactive": 4
       },
       "featured": false
     },
@@ -1966,14 +2119,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 531,
+        "stars": 534,
         "forks": 23,
         "open_issues": 3,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.10.2",
         "pushed_at": "2026-12-16T02:11:03Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -2005,7 +2158,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 509,
+        "stars": 508,
         "forks": 29,
         "open_issues": 23,
         "language": "JavaScript",
@@ -2044,13 +2197,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 134,
-        "forks": 26,
+        "stars": 138,
+        "forks": 28,
         "open_issues": 4,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v0.7.16",
-        "pushed_at": "2026-12-16T07:43:29Z",
+        "pushed_at": "2026-12-16T16:49:56Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2082,13 +2235,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 5792,
-        "forks": 286,
+        "stars": 5824,
+        "forks": 289,
         "open_issues": 15,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.3.5",
-        "pushed_at": "2026-12-16T10:23:23Z",
+        "pushed_at": "2026-12-16T13:41:03Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2125,8 +2278,8 @@
         "open_issues": 0,
         "language": "TypeScript",
         "license": "MIT",
-        "latest_release": "v0.1.23",
-        "pushed_at": "2026-12-16T13:15:33Z",
+        "latest_release": "v0.1.24",
+        "pushed_at": "2026-12-16T13:36:20Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2157,7 +2310,7 @@
       "added_at": "2026-12-01",
       "telemetry": {
         "status": "HEALTHY",
-        "health_score": 83,
+        "health_score": 80,
         "stars": 119,
         "forks": 4,
         "open_issues": 0,
@@ -2165,7 +2318,7 @@
         "license": "MIT",
         "latest_release": "v2.2.2",
         "pushed_at": "2026-12-09T01:37:12Z",
-        "days_inactive": 7
+        "days_inactive": 8
       },
       "featured": false
     },
@@ -2196,13 +2349,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 251,
+        "stars": 252,
         "forks": 13,
-        "open_issues": 0,
+        "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.6.2",
-        "pushed_at": "2026-12-16T09:49:25Z",
+        "pushed_at": "2026-12-16T13:35:22Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2234,13 +2387,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 141,
+        "stars": 143,
         "forks": 19,
         "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v3.1.0",
-        "pushed_at": "2026-12-16T13:12:54Z",
+        "latest_release": "v3.1.1",
+        "pushed_at": "2026-12-17T00:22:32Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2272,16 +2425,16 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 6668,
-        "forks": 372,
-        "open_issues": 23,
+        "stars": 6700,
+        "forks": 376,
+        "open_issues": 35,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.20.8",
         "pushed_at": "2026-12-16T11:51:12Z",
         "days_inactive": 0
       },
-      "featured": true
+      "featured": false
     },
     {
       "id": "agystack",
@@ -2311,7 +2464,7 @@
         "status": "HEALTHY",
         "health_score": 93,
         "stars": 156,
-        "forks": 21,
+        "forks": 22,
         "open_issues": 0,
         "language": "Python",
         "license": "MIT",
@@ -2386,8 +2539,8 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 81,
-        "stars": 524,
-        "forks": 176,
+        "stars": 533,
+        "forks": 180,
         "open_issues": 2,
         "language": "Python",
         "license": null,
@@ -2432,7 +2585,7 @@
         "license": "MIT",
         "latest_release": "v1.5.3",
         "pushed_at": "2026-12-16T01:54:40Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -2465,14 +2618,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 1257,
-        "forks": 109,
-        "open_issues": 19,
+        "stars": 1271,
+        "forks": 108,
+        "open_issues": 22,
         "language": "JavaScript",
         "license": "GPL-3.0",
         "latest_release": "v1.6.4",
-        "pushed_at": "2026-12-14T07:05:26Z",
-        "days_inactive": 2
+        "pushed_at": "2026-12-16T14:44:59Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -2511,7 +2664,7 @@
         "license": "MIT",
         "latest_release": "v2.16.6",
         "pushed_at": "2026-12-14T16:46:39Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -2543,13 +2696,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 419,
+        "stars": 423,
         "forks": 17,
-        "open_issues": 32,
+        "open_issues": 19,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.22.2",
-        "pushed_at": "2026-12-16T09:33:43Z",
+        "pushed_at": "2026-12-16T18:55:43Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2582,14 +2735,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 355,
+        "stars": 357,
         "forks": 21,
         "open_issues": 3,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v3.3.73",
         "pushed_at": "2026-12-15T15:37:33Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -2619,8 +2772,8 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 7125,
-        "forks": 158,
+        "stars": 7182,
+        "forks": 160,
         "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
@@ -2628,7 +2781,7 @@
         "pushed_at": "2026-12-16T09:49:03Z",
         "days_inactive": 0
       },
-      "featured": true
+      "featured": false
     },
     {
       "id": "antigravity-codex-theme",
@@ -2657,13 +2810,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 1035,
-        "forks": 51,
+        "stars": 1041,
+        "forks": 52,
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.6.0",
-        "pushed_at": "2026-12-16T03:30:50Z",
+        "latest_release": "v1.6.1",
+        "pushed_at": "2026-12-17T02:37:55Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2695,13 +2848,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 3085,
-        "forks": 194,
-        "open_issues": 6,
+        "stars": 3098,
+        "forks": 196,
+        "open_issues": 4,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.0.37",
-        "pushed_at": "2026-12-16T12:35:39Z",
+        "latest_release": "v1.0.38",
+        "pushed_at": "2026-12-16T18:05:28Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2732,7 +2885,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 657,
+        "stars": 659,
         "forks": 17,
         "open_issues": 0,
         "language": "JavaScript",
@@ -2771,14 +2924,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 85,
-        "stars": 1599,
-        "forks": 62,
+        "stars": 1614,
+        "forks": 63,
         "open_issues": 6,
         "language": "JavaScript",
         "license": null,
         "latest_release": "v0.5.8",
         "pushed_at": "2026-12-15T18:59:25Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -2806,14 +2959,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 913,
-        "forks": 233,
-        "open_issues": 19,
+        "stars": 955,
+        "forks": 245,
+        "open_issues": 21,
         "language": "JavaScript",
         "license": "NOASSERTION",
         "latest_release": "v3.3.0",
         "pushed_at": "2026-12-15T20:43:01Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -2846,7 +2999,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 231,
+        "stars": 232,
         "forks": 12,
         "open_issues": 0,
         "language": "JavaScript",
@@ -2881,7 +3034,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 981,
+        "stars": 983,
         "forks": 48,
         "open_issues": 3,
         "language": "TypeScript",
@@ -2926,7 +3079,7 @@
         "license": "MIT",
         "latest_release": "v2.1.1",
         "pushed_at": "2026-12-06T15:38:05Z",
-        "days_inactive": 9
+        "days_inactive": 10
       },
       "featured": false
     },
@@ -2999,7 +3152,7 @@
         "license": "MIT",
         "latest_release": "v2.21.1",
         "pushed_at": "2026-10-08T14:21:56Z",
-        "days_inactive": 68
+        "days_inactive": 69
       },
       "featured": false
     },
@@ -3029,14 +3182,52 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 3886,
-        "forks": 179,
+        "stars": 3892,
+        "forks": 180,
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.40.0_001",
         "pushed_at": "2026-12-14T02:13:05Z",
-        "days_inactive": 2
+        "days_inactive": 3
+      },
+      "featured": false
+    },
+    {
+      "id": "artemis",
+      "name": "ARTEMIS",
+      "repo": "google/artemis",
+      "url": "https://github.com/google/artemis",
+      "category": "plugins-ui-extensions",
+      "description_en": "Google open-source Android automation and autonomous testing framework with native Antigravity MCP server installation for device control and Logcat diagnostics.",
+      "description_zh": "Google 开源的 Android 自动化与自主测试框架，支持一键安装 Antigravity MCP 服务以驱动真机测试与 Logcat 诊断。",
+      "exclusivity_reason_en": "Provides first-class Antigravity MCP auto-installation (uv run artemis mcp --install antigravity) configuring ~/.gemini/jetski/mcp_config.json.",
+      "exclusivity_reason_zh": "提供原生 Antigravity MCP 一键安装命令（uv run artemis mcp --install antigravity），自动写入 ~/.gemini/jetski/mcp_config.json。",
+      "platforms": [
+        "Cross-Platform",
+        "Mobile",
+        "Antigravity IDE"
+      ],
+      "tags": [
+        "Python",
+        "Android",
+        "MCP",
+        "Testing",
+        "Multi-Agent"
+      ],
+      "install_hint": "uv run artemis mcp --install antigravity",
+      "added_at": "2026-12-17",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 83,
+        "stars": 19127,
+        "forks": 2178,
+        "open_issues": 202,
+        "language": "Python",
+        "license": "Apache-2.0",
+        "latest_release": null,
+        "pushed_at": "2026-10-01T21:37:15Z",
+        "days_inactive": 76
       },
       "featured": false
     },
@@ -3067,9 +3258,9 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 1225,
-        "forks": 68,
-        "open_issues": 1,
+        "stars": 1226,
+        "forks": 67,
+        "open_issues": 4,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v6.3.17",
@@ -3077,6 +3268,43 @@
         "days_inactive": 0
       },
       "featured": false
+    },
+    {
+      "id": "codegraph",
+      "name": "CodeGraph",
+      "repo": "colbymchenry/codegraph",
+      "url": "https://github.com/colbymchenry/codegraph",
+      "category": "plugins-ui-extensions",
+      "description_en": "Local pre-indexed code knowledge graph and MCP server with automatic Antigravity IDE detection and configuration to reduce token and tool-call overhead.",
+      "description_zh": "本地预索引代码知识图谱与 MCP 服务，支持自动检测并配置 Antigravity IDE，显著降低 Token 与工具调用开销。",
+      "exclusivity_reason_en": "Includes a dedicated Antigravity IDE installer target (src/installer/targets/antigravity.ts) for automatic MCP server configuration.",
+      "exclusivity_reason_zh": "内置专属 Antigravity IDE 安装目标模块（src/installer/targets/antigravity.ts），支持一键自动配置 MCP 服务。",
+      "platforms": [
+        "Cross-Platform",
+        "Antigravity IDE"
+      ],
+      "tags": [
+        "TypeScript",
+        "Rust",
+        "MCP",
+        "Code-Graph",
+        "Multi-Agent"
+      ],
+      "install_hint": "npm install -g @colbymchenry/codegraph",
+      "added_at": "2026-12-17",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 96,
+        "stars": 80321,
+        "forks": 5362,
+        "open_issues": 370,
+        "language": "TypeScript",
+        "license": "MIT",
+        "latest_release": "v1.6.7",
+        "pushed_at": "2026-12-13T02:27:45Z",
+        "days_inactive": 4
+      },
+      "featured": true
     },
     {
       "id": "context-attachment-manager",
@@ -3141,7 +3369,7 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 76,
-        "stars": 86,
+        "stars": 87,
         "forks": 13,
         "open_issues": 4,
         "language": "JavaScript",
@@ -3178,14 +3406,50 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 5750,
-        "forks": 270,
-        "open_issues": 60,
+        "stars": 5774,
+        "forks": 274,
+        "open_issues": 63,
         "language": "JavaScript",
         "license": "GPL-3.0",
         "latest_release": "v1.0.9",
         "pushed_at": "2026-12-15T11:09:41Z",
         "days_inactive": 1
+      },
+      "featured": false
+    },
+    {
+      "id": "pstack-claude",
+      "name": "open-pstack (pstack-claude)",
+      "repo": "michael-denyer/pstack-claude",
+      "url": "https://github.com/michael-denyer/pstack-claude",
+      "category": "plugins-ui-extensions",
+      "description_en": "Cross-harness pstack port with a native Antigravity plugin bundle, SessionStart routing hook, and CLI installer (open-pstack --only agy) translating Cursor workflow primitives.",
+      "description_zh": "多框架 pstack 工程移植版，内置原生 Antigravity 插件包、SessionStart 路由 Hook 与一键安装 CLI（open-pstack --only agy）。",
+      "exclusivity_reason_en": "Ships plugins/pstack/.antigravity-plugin/plugin.json, SessionStart routing hooks, and dedicated --only agy CLI installation.",
+      "exclusivity_reason_zh": "提供原生 .antigravity-plugin/plugin.json、SessionStart 路由 Hook 及专属 --only agy 命令行安装器。",
+      "platforms": [
+        "Cross-Platform"
+      ],
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "Plugin",
+        "Hooks",
+        "Multi-Agent"
+      ],
+      "install_hint": "npx open-pstack --only agy",
+      "added_at": "2026-12-17",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 100,
+        "stars": 5680,
+        "forks": 544,
+        "open_issues": 2,
+        "language": "JavaScript",
+        "license": "MIT",
+        "latest_release": "v0.9.188",
+        "pushed_at": "2026-12-17T01:04:05Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -3214,13 +3478,49 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 1211,
-        "forks": 137,
-        "open_issues": 35,
+        "stars": 1215,
+        "forks": 139,
+        "open_issues": 9,
         "language": "TypeScript",
         "license": "MIT",
-        "latest_release": "v6.4.0",
-        "pushed_at": "2026-12-16T00:12:46Z",
+        "latest_release": "v6.4.1",
+        "pushed_at": "2026-12-17T02:14:41Z",
+        "days_inactive": 0
+      },
+      "featured": false
+    },
+    {
+      "id": "pstack",
+      "name": "pstack",
+      "repo": "backnotprop/pstack",
+      "url": "https://github.com/backnotprop/pstack",
+      "category": "plugins-ui-extensions",
+      "description_en": "Installable Antigravity plugin and TypeScript engineering workflow suite bundling PR watcher CLI, statechart verifier, worktree audits, and Antigravity harness adapter.",
+      "description_zh": "可直接通过 agy plugin install 安装的工程工作流插件与 TypeScript 工具集，内置 PR 监控 CLI、状态图校验、Worktree 审计与 Antigravity 适配层。",
+      "exclusivity_reason_en": "Provides a native root plugin.json for agy plugin install and dedicated Antigravity tool and subagent tier mappings (docs/harness/antigravity.md).",
+      "exclusivity_reason_zh": "提供支持 agy plugin install 的原生 plugin.json 与专属 Antigravity 工具及子代理层级映射规范。",
+      "platforms": [
+        "Cross-Platform"
+      ],
+      "tags": [
+        "TypeScript",
+        "Plugin",
+        "Workflow",
+        "CLI",
+        "Multi-Agent"
+      ],
+      "install_hint": "agy plugin install https://github.com/backnotprop/pstack",
+      "added_at": "2026-12-17",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 100,
+        "stars": 7953,
+        "forks": 562,
+        "open_issues": 2,
+        "language": "TypeScript",
+        "license": "MIT",
+        "latest_release": null,
+        "pushed_at": "2026-12-16T05:40:16Z",
         "days_inactive": 0
       },
       "featured": false
@@ -3252,14 +3552,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 205,
+        "stars": 206,
         "forks": 19,
         "open_issues": 1,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.1.1",
         "pushed_at": "2026-11-30T13:27:21Z",
-        "days_inactive": 15
+        "days_inactive": 16
       },
       "featured": false
     },
@@ -3288,13 +3588,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 92,
+        "stars": 96,
         "forks": 10,
         "open_issues": 1,
         "language": "TypeScript",
         "license": "Apache-2.0",
         "latest_release": null,
-        "pushed_at": "2026-12-16T12:04:27Z",
+        "pushed_at": "2026-12-16T17:21:18Z",
         "days_inactive": 0
       },
       "featured": false
@@ -3333,6 +3633,42 @@
         "days_inactive": 34
       },
       "featured": false
+    },
+    {
+      "id": "wshobson-agents",
+      "name": "wshobson/agents",
+      "repo": "wshobson/agents",
+      "url": "https://github.com/wshobson/agents",
+      "category": "plugins-ui-extensions",
+      "description_en": "Multi-harness plugin compiler, validator, and installer with a native Antigravity CLI adapter generating plugin.json bundles, skills, agents, and TOML commands.",
+      "description_zh": "多框架插件编译、校验与安装工程套件，内置原生 Antigravity CLI 适配器，自动生成 plugin.json、技能、子代理与 TOML 命令包。",
+      "exclusivity_reason_en": "Ships a dedicated Python Antigravity CLI adapter (tools/adapters/antigravity.py) and installer (make install-antigravity) validated against agy plugin validate.",
+      "exclusivity_reason_zh": "提供通过 agy plugin validate 验证的专属 Python 适配器（tools/adapters/antigravity.py）与安装器（make install-antigravity）。",
+      "platforms": [
+        "Cross-Platform"
+      ],
+      "tags": [
+        "Python",
+        "Plugin",
+        "Compiler",
+        "CLI",
+        "Multi-Agent"
+      ],
+      "install_hint": "make install-antigravity",
+      "added_at": "2026-12-17",
+      "telemetry": {
+        "status": "HEALTHY",
+        "health_score": 100,
+        "stars": 43854,
+        "forks": 4640,
+        "open_issues": 11,
+        "language": "Python",
+        "license": "MIT",
+        "latest_release": null,
+        "pushed_at": "2026-12-14T17:34:46Z",
+        "days_inactive": 2
+      },
+      "featured": true
     }
   ],
   "history": [
@@ -3741,6 +4077,20 @@
       "total_stars": 163285,
       "total_forks": 14605,
       "average_health_score": 90.9
+    },
+    {
+      "date": "2026-12-17",
+      "generated_at": "2026-12-17T02:41:23Z",
+      "total": 94,
+      "healthy": 94,
+      "stale": 0,
+      "very_stale": 0,
+      "archived": 0,
+      "dead": 0,
+      "health_ratio_pct": 100.0,
+      "total_stars": 431694,
+      "total_forks": 46470,
+      "average_health_score": 91.5
     }
   ]
 }
