@@ -1,0 +1,24 @@
+{
+  "id": "craft-flow",
+  "name": "Craft Flow",
+  "repo": "ZSeven-W/craft-flow",
+  "url": "https://github.com/ZSeven-W/craft-flow",
+  "category": "plugins-ui-extensions",
+  "description_en": "AI-native creative studio MCP App plugin for Google Antigravity App using Google Flow credits to generate images, videos, and preview music with local layers, SVG text, and timeline editing.",
+  "description_zh": "面向 Google Antigravity App 的 AI 原生创意工作室 MCP App 插件，调用 Google Flow 额度生成图像、视频与音乐预览，支持本地图层、SVG 文字与时间线剪辑。",
+  "exclusivity_reason_en": "Ships an Antigravity App plugin.json and mcp_config.json MCP App panel integrating Google Flow media workflows directly inside Antigravity.",
+  "exclusivity_reason_zh": "提供专属 Antigravity App plugin.json 与 mcp_config.json 插件面板，在 Antigravity 内直接集成 Google Flow 媒体工作流。",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "tags": [
+    "JavaScript",
+    "MCP",
+    "Google Flow",
+    "Plugin",
+    "Creative Studio"
+  ],
+  "install_hint": "Extract release ZIP into Antigravity plugins directory (App 2.34.0+)",
+  "added_at": "2026-12-21"
+}

@@ -52,6 +52,13 @@
       "excluded_at": "2026-12-14"
     },
     {
+      "repo": "Wizhill05/agy-at-home",
+      "category": "unrelated",
+      "reason_en": "CDP browser bridge for the Gemini web app (gemini.google.com) that uses AGY only as a project name; no Google Antigravity integration.",
+      "reason_zh": "面向 Gemini 网页版（gemini.google.com）的 CDP 浏览器桥接工具，仅将 AGY 用作项目名，无 Google Antigravity 集成。",
+      "excluded_at": "2026-12-21"
+    },
+    {
       "repo": "wusimpl/AntigravityQuotaWatcher",
       "category": "pruned-stale",
       "reason_en": "Pruned during catalog maintenance after prolonged inactivity (>290 days).",

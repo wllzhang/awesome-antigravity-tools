@@ -1,0 +1,24 @@
+{
+  "id": "switch",
+  "name": "Agent Switch",
+  "repo": "sandbox-quantum/switch",
+  "url": "https://github.com/sandbox-quantum/switch",
+  "category": "acp-protocol-gateways",
+  "description_en": "Self-hosted multi-agent collaboration platform connecting Antigravity, Claude Code, Codex, and other coding agents to Slack, Teams, Discord, Telegram, and Mattermost rooms.",
+  "description_zh": "自托管多智能体协作平台，将 Antigravity、Claude Code、Codex 等编程智能体接入 Slack、Teams、Discord、Telegram 与 Mattermost 频道。",
+  "exclusivity_reason_en": "Ships a dedicated Antigravity ACP provider adapter supporting agy acp runtime modes, sign-in checks, and Enterprise Gateway models.",
+  "exclusivity_reason_zh": "内置专属 Antigravity ACP 适配器，支持 agy acp 运行模式、登录态检测与 Enterprise Gateway 模型。",
+  "platforms": [
+    "Cross-Platform",
+    "Web"
+  ],
+  "tags": [
+    "Python",
+    "TypeScript",
+    "ACP",
+    "ChatOps",
+    "Multi-Agent"
+  ],
+  "install_hint": "Self-host via Docker/deploy scripts or download Switch Console desktop app",
+  "added_at": "2026-12-21"
+}
