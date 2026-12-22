@@ -29,7 +29,7 @@ Curated, schema-validated, objectively ranked index, daily health audit engine, 
   - `aat_cli.py`: Maintainer CLI (`list`, `search`, `recommend`, `compare`, `doctor`, `info`, `stats`, `add`, `remove`, `sync`, `verify`).
   - `validate_catalog.py`: Per-tool directory assembler, schema & filename-id validator, exclusions zero-overlap linter, and sync checker (`--fix-order`, `--check-sync`, `--strict-warnings`).
   - `health-check.py`: GitHub REST API health scorer (0–100), 90-day history tracker, and bilingual audit report generator (`health_report.md`, `health_report.zh-CN.md`).
-  - `discover_candidates.py`: On-demand local GitHub radar scoring emerging Antigravity-exclusive repositories while filtering `data/exclusions.json` and policy risks.
+  - `discover_candidates.py`: On-demand local GitHub radar scoring emerging Antigravity-exclusive repositories while filtering `data/exclusions.json`, archived/fork/disabled repos, star/inactivity thresholds, and penalizing prompt dumps or missing descriptions.
   - `generate_docs.py`, `generate_badges.py`, `export_catalog.py`, `build_site.py`, `parse_submission.py`: Deterministic artifact generators and submission parser.
 - `docs/` — GitHub Pages static web explorer (`index.html`, `app.js`, `catalog-logic.js`, `insights.js`, `styles.css`) plus generated bundles (`catalog-bundle.json`, `llms.txt`, `feed.xml`, `sitemap.xml`, `robots.txt`, `logo.svg`).
 - `.github/workflows/` — 3 focused CI workflows:
@@ -56,8 +56,20 @@ node --check docs/catalog-logic.js && node --check docs/insights.js && node --ch
 node --test tests/test_web.mjs
 ```
 
+## Active Rules & Docs Index
+
+- **Sole authority**: Treat this `AGENTS.md` and the paths indexed here as the sole authority. Never read `_archive/` or unindexed legacy docs as execution guidance.
+- **Contributor guides & schema**: `CONTRIBUTING.md`, `CONTRIBUTING.zh-CN.md`, `data/catalog.schema.json`.
+- **Lint & CI configs**: `.markdownlint-cli2.yaml`, `.github/workflows/lint-and-links.yml`, `.github/workflows/pages.yml`, `.github/workflows/health-check.yml`.
+
 ## Key CI & Contract Invariants
 
 - **DOM & i18n Parity (`tests/test_site_artifacts.py`)**: Every `document.getElementById("...")` in `docs/app.js` must exist in `docs/index.html`, and every `data-i18n="..."` attribute in `docs/index.html` must exist in both `I18N.en` and `I18N.zh` inside `docs/app.js`. All frontend DOM updates must remain free of `innerHTML` / `outerHTML` / `insertAdjacentHTML`.
 - **Per-Tool Catalog & Exclusions Integrity (`scripts/validate_catalog.py`)**: Every `data/tools/<id>.json` filename stem must match its `id`; `description_en` must be 15–240 chars starting uppercase and ending with `.` (no promotional hyperbole or bare URLs); `description_zh` must be 8–160 chars ending with `。`; `data/exclusions.json` must maintain zero overlap with active tools.
 - **Workflow Contracts (`.github/workflows/`)**: Any new generated artifact emitted by `build_site.py`, `generate_docs.py`, `generate_badges.py`, or `export_catalog.py` must be staged in both `pages.yml` and `health-check.yml`, and `pages.yml` must also stage `data/tools.json`.
+
+## Non-Goals
+
+- Do not reintroduce ToS/region policing or reject tools for semantic feature overlap.
+- Do not add external Python dependencies under `scripts/` or frontend frameworks/build steps under `docs/`.
+- Do not hand-edit assembled or generated artifacts (`data/tools.json`, `README*.md`, `COMPARISON.md`, `data/badges/*`, `data/exports/*`, `docs/catalog-bundle.json`, feeds/sitemaps).
