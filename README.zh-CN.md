@@ -22,7 +22,7 @@
 - **确定性排行**：按 4 大客观架构分类组织，类内依据每日巡检数据（`scripts/health-check.py`）按 Stars 与健康分自动排序，默认展示 Top 6 并自动折叠后续项目。
 - **中立索引声明**：本列表仅作客观开源项目索引，不代表 Google 官方背书；使用任何第三方工具前请自行评估安全性、兼容性及服务条款。
 
-> **生态脉搏**：共收录 `100` 款工具（`4` 个分类）· 合计 `520.3k` Stars · `100/100` 活跃（`100.0%`）· 平均健康分：`91.8/100`（[完整巡检报告](health_report.zh-CN.md)）
+> **生态脉搏**：共收录 `100` 款工具（`4` 个分类）· 合计 `522.3k` Stars · `100/100` 活跃（`100.0%`）· 平均健康分：`91.8/100`（[完整巡检报告](health_report.zh-CN.md)）
 
 ---
 
@@ -44,16 +44,16 @@
 
 | # | 项目 | 分类 | Stars | 健康分 | 标签 |
 | :---: | :--- | :--- | :---: | :---: | :--- |
-| 1 | [CodeGraph](https://github.com/colbymchenry/codegraph) | 🧩 原生插件、界面扩展与遥测看板 | ★80,983 | **96**/100 | `TypeScript` `Rust` `MCP` |
-| 2 | [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) | 🔌 外部协议客户端与 API 网关 | ★72,172 | **100**/100 | `Dart` `Mobile` `ACP` |
-| 3 | [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 🔌 外部协议客户端与 API 网关 | ★61,199 | **100**/100 | `Go` `Gateway` `Proxy` |
-| 4 | [wshobson/agents](https://github.com/wshobson/agents) | 🧩 原生插件、界面扩展与遥测看板 | ★44,073 | **100**/100 | `Python` `Plugin` `Compiler` |
-| 5 | [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | 🛠️ 多账号与系统级运维 | ★35,843 | **93**/100 | `Desktop` `Rust` `Tauri` |
-| 6 | [9router](https://github.com/decolua/9router) | 🔌 外部协议客户端与 API 网关 | ★33,639 | **100**/100 | `JavaScript` `Gateway` `Proxy` |
-| 7 | [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools) | 🛠️ 多账号与系统级运维 | ★22,521 | **88**/100 | `Rust` `Multi-Account` `Multi-IDE` |
-| 8 | [ARTEMIS](https://github.com/google/artemis) | 🧩 原生插件、界面扩展与遥测看板 | ★19,460 | **83**/100 | `Python` `Android` `MCP` |
-| 9 | [opencode-antigravity-auth](https://github.com/NoeFabris/opencode-antigravity-auth) | 🔌 外部协议客户端与 API 网关 | ★11,177 | **91**/100 | `TypeScript` `OpenCode` `OAuth` |
-| 10 | [AIClient2API](https://github.com/justlovemaki/AIClient2API) | 🔌 外部协议客户端与 API 网关 | ★9,059 | **97**/100 | `JavaScript` `Gateway` `Proxy` |
+| 1 | [CodeGraph](https://github.com/colbymchenry/codegraph) | 🧩 原生插件、界面扩展与遥测看板 | ★81,004 | **96**/100 | `TypeScript` `Rust` `MCP` |
+| 2 | [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) | 🔌 外部协议客户端与 API 网关 | ★73,671 | **100**/100 | `Dart` `Mobile` `ACP` |
+| 3 | [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | 🔌 外部协议客户端与 API 网关 | ★61,221 | **100**/100 | `Go` `Gateway` `Proxy` |
+| 4 | [wshobson/agents](https://github.com/wshobson/agents) | 🧩 原生插件、界面扩展与遥测看板 | ★44,078 | **100**/100 | `Python` `Plugin` `Compiler` |
+| 5 | [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | 🛠️ 多账号与系统级运维 | ★35,852 | **93**/100 | `Desktop` `Rust` `Tauri` |
+| 6 | [9router](https://github.com/decolua/9router) | 🔌 外部协议客户端与 API 网关 | ★33,641 | **100**/100 | `JavaScript` `Gateway` `Proxy` |
+| 7 | [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools) | 🛠️ 多账号与系统级运维 | ★22,563 | **88**/100 | `Rust` `Multi-Account` `Multi-IDE` |
+| 8 | [ARTEMIS](https://github.com/google/artemis) | 🧩 原生插件、界面扩展与遥测看板 | ★19,468 | **83**/100 | `Python` `Android` `MCP` |
+| 9 | [opencode-antigravity-auth](https://github.com/NoeFabris/opencode-antigravity-auth) | 🔌 外部协议客户端与 API 网关 | ★11,176 | **91**/100 | `TypeScript` `OpenCode` `OAuth` |
+| 10 | [pstack](https://github.com/backnotprop/pstack) | 🧩 原生插件、界面扩展与遥测看板 | ★9,062 | **100**/100 | `TypeScript` `Plugin` `Workflow` |
 
 ---
 
@@ -71,7 +71,7 @@
 
 通过官方 `agy acp`、Enterprise Gateway（`genai`）或 Google Flow 接口在外部对接 Antigravity 的独立客户端（Web/PWA/IM）、宿主适配器（Paseo/OpenCode/Pi）与 API 网关。
 
-- [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) (`★72.2k`) - 跨平台移动端与桌面端编码代理客户端，支持本机运行或远程连接 Google Antigravity、Claude Code、Codex、DeepSeek Harness 及自定义 ACP 代理。 `Dart` `Mobile` `ACP` `Multi-Agent` `Remote`
+- [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) (`★73.7k`) - 跨平台移动端与桌面端编码代理客户端，支持本机运行或远程连接 Google Antigravity、Claude Code、Codex、DeepSeek Harness 及自定义 ACP 代理。 `Dart` `Mobile` `ACP` `Multi-Agent` `Remote`
 - [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) (`★61.2k`) - 基于 Go 的多协议 API 网关，将 Antigravity、Codex、Claude Code、Grok Build 等封装为 OpenAI/Gemini/Claude 兼容接口服务。 `Go` `Gateway` `Proxy` `OAuth` `Multi-Agent`
 - [9router](https://github.com/decolua/9router) (`★33.6k`) - 多平台 AI 编程网关，内置原生 Antigravity OAuth、配额追踪、429 限流保护与跨 40+ 模型提供商协议转换。 `JavaScript` `Gateway` `Proxy` `OAuth` `Multi-Agent`
 - [opencode-antigravity-auth](https://github.com/NoeFabris/opencode-antigravity-auth) (`★11.2k`) - 面向 OpenCode 的 Google Antigravity OAuth 认证插件，支持在 OpenCode 中直接调用 Antigravity 提供的 Gemini 与 Claude 模型。 `TypeScript` `OpenCode` `OAuth` `Plugin`
@@ -86,14 +86,14 @@
 - [flow2api](https://github.com/TheSmallHanCat/flow2api) (`★3.3k`) - 面向 Google Flow（Veo 3.1、Nano Banana 与 Omni）的 OpenAI 与 Gemini 兼容 API 网关，支持多账号池负载均衡、Cookie 自动刷新、代理与 Web 管理后台。 `Python` `Docker` `Google-Flow` `Gateway`
 - [agy-staff](https://github.com/keli-wen/agy-staff) (`★983`) - 跨智能体协作插件，支持在 Claude Code、OpenAI Codex、DeepSeek Harness、OpenCode 与 Pi 中调用官方 `agy` CLI 协同处理任务。 `JavaScript` `CLI` `Multi-Agent` `Orchestration`
 - [Claw Orchestrator](https://github.com/Enderfga/claw-orchestrator) (`★676`) - 统一多引擎编程智能体运行时，支持编排 Antigravity、Claude Code、Codex、Grok Build 与 OpenCode，提供跨引擎并行扇出、会话接力与 ACP/MCP 支持。 `TypeScript` `ACP` `MCP` `Multi-Agent` `Orchestration`
-- [Antigravity for Android](https://github.com/werdio325-png/antigravity-android) (`★500`) - 面向 Android ARM64 设备的独立 Google Antigravity 客户端与自主运行环境，支持在移动端本地运行与交互。 `JavaScript` `Android` `Mobile` `Client`
+- [Antigravity for Android](https://github.com/werdio325-png/antigravity-android) (`★503`) - 面向 Android ARM64 设备的独立 Google Antigravity 客户端与自主运行环境，支持在移动端本地运行与交互。 `JavaScript` `Android` `Mobile` `Client`
 - [Vibex](https://github.com/vibex-ai/vibex) (`★407`) - 基于 Rust 与 GPUI 构建的跨端（桌面/终端/移动）多智能体工作台，通过 ACP 原生支持 Google Antigravity、Codex、Claude Code、OpenCode 等代理。 `Rust` `GPUI` `ACP` `Multi-Agent` `Client`
 - [dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) (`★359`) - 面向 DeepSeek Harness 的 Google Antigravity（`agy` CLI / ACP）双通道桥接插件，支持流式对话、思考过程、工具调用、用量统计与可视化多账号管理。 `TypeScript` `ACP` `Plugin` `Multi-Account`
-- [AGY-BYOM](https://github.com/minhdevtry/agy-byom) (`★283`) - 基于 Go 的本地无补丁模型网关，可将 OpenRouter、DeepSeek、Anthropic、ChatGPT 订阅、Ollama 与 vLLM 模型直接接入 Antigravity 模型选择器、Orchestrator 与 `/swarm`。 `Go` `Gateway` `Proxy` `BYOM` `CLI`
+- [AGY-BYOM](https://github.com/minhdevtry/agy-byom) (`★289`) - 基于 Go 的本地无补丁模型网关，可将 OpenRouter、DeepSeek、Anthropic、ChatGPT 订阅、Ollama 与 vLLM 模型直接接入 Antigravity 模型选择器、Orchestrator 与 `/swarm`。 `Go` `Gateway` `Proxy` `BYOM` `CLI`
 - [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) (`★231`) - 面向 Antigravity IDE 与 VS Code 的移动端伴侣扩展，支持在手机端镜像同步 AI 会话、发送指令、中止生成，并通过 9 个 MCP 工具或 OpenAPI 自动化控制。 `TypeScript` `MCP` `Mobile` `Remote` `OpenAPI`
 - [porta](https://github.com/L1M80/porta) (`★225`) - 轻量级自托管 Google Antigravity 远程 Web 控制端与移动端 PWA 伴侣应用，基于 WebSocket 实时同步与操控本机会话。 `TypeScript` `Web` `Mobile` `PWA`
-- [Verre](https://github.com/EveningStudy/verre) (`★221`) - 轻量级原生 Rust 桌面前端（约 14 MB），统一管理 Google Antigravity、Claude Code、Codex、Cursor 等 22 款内置编程代理及任意 ACP 服务，支持移动端远程访问。 `Rust` `Tauri` `ACP` `Multi-Agent` `Remote`
-- [pi-antigravity-acp-provider](https://github.com/zacbemis/pi-antigravity-acp-provider) (`★153`) - 基于官方 `agy acp` 协议构建的原生扩展，将 Google Antigravity CLI 会话与模型无缝接入 Pi 编程智能体。 `TypeScript` `ACP` `Provider`
+- [Verre](https://github.com/EveningStudy/verre) (`★225`) - 轻量级原生 Rust 桌面前端（约 14 MB），统一管理 Google Antigravity、Claude Code、Codex、Cursor 等 22 款内置编程代理及任意 ACP 服务，支持移动端远程访问。 `Rust` `Tauri` `ACP` `Multi-Agent` `Remote`
+- [pi-antigravity-acp-provider](https://github.com/zacbemis/pi-antigravity-acp-provider) (`★152`) - 基于官方 `agy acp` 协议构建的原生扩展，将 Google Antigravity CLI 会话与模型无缝接入 Pi 编程智能体。 `TypeScript` `ACP` `Provider`
 - [Wanda](https://github.com/robbin/wanda) (`★140`) - 本地共享记忆守护进程、Telegram 桥接与 ACP 代理中枢，原生支持 Google Antigravity CLI 及多后端个人智能体协作。 `TypeScript` `ACP` `Telegram` `Multi-Agent` `Remote`
 - [ACP-Ant](https://github.com/czg86389-hub/ACP-Ant) (`★132`) - 基于 Google 官方 Antigravity CLI ACP 协议构建的 OpenAI/Anthropic 兼容 API 服务，支持多账号独立代理与工具调用。 `Python` `ACP` `Gateway`
 - [antigravity-acp](https://github.com/shubzkothekar/antigravity-acp) (`★96`) - 基于 Bun 构建的 Google Antigravity `agy` CLI 专用 ACP 服务端，让任意支持 ACP 的编辑器能够实时流式驱动 `agy` 并回放历史会话。 `TypeScript` `Bun` `ACP` `Gateway`
@@ -102,7 +102,7 @@
 - [paseo-agy-acp](https://github.com/tiezbro/paseo-agy-acp) (`★80`) - 基于官方 `agy acp` 内核的 Apache-2.0 Paseo 适配器，支持与内置客户端共存登录第二个 Antigravity Pro 账号、模式映射与技能发现。 `TypeScript` `ACP` `Provider` `Multi-Account`
 - [agy-bridge](https://github.com/sshahzaiib/agy-bridge) (`★76`) - 让 Claude Code 将大上下文重任务委派给 Google Antigravity CLI（`agy`）的 MCP 桥接服务，支持模型路由、故障回退、会话延续与输出截断。 `TypeScript` `MCP` `CLI` `Multi-Agent` `Bridge`
 - [agy-bot](https://github.com/JerryXiong/agy-bot) (`★75`) - 严格基于官方 `agy acp --stdio` 与原生 Sidecar 构建的 Antigravity 内置多智能体 Telegram 风格 IM 工作台，支持常驻热会话、内联工具审批、独立 macOS 应用及 Tailscale 移动端 PWA。 `JavaScript` `ACP` `Plugin` `Sidecar` `PWA`
-- [paseo-antigravity](https://github.com/robbin/paseo-antigravity) (`★74`) - 注重长会话稳定性的 Paseo 插件，封装官方 agy acp 命令行，提供可选 SSE 静默自动恢复、进程组清理与历史回放修复。 `TypeScript` `ACP` `Provider` `Paseo`
+- [paseo-antigravity](https://github.com/robbin/paseo-antigravity) (`★75`) - 注重长会话稳定性的 Paseo 插件，封装官方 agy acp 命令行，提供可选 SSE 静默自动恢复、进程组清理与历史回放修复。 `TypeScript` `ACP` `Provider` `Paseo`
 - [Zusia](https://github.com/firekern/zusia) (`★53`) - 面向 Zotero 7–11 的文献研读插件，将 PDF 阅读上下文直接接入 Google Antigravity（agy）、Claude Code、Codex、任意 ACP 代理或本地模型。 `JavaScript` `ACP` `Zotero` `Research`
 - [agy-gyro](https://github.com/topjohnwu/agy-gyro) (`★51`) - 基于 Rust 构建的高性能本地 Antigravity Enterprise Gateway（`genai` 协议网关）、HTTP 429/5xx 自动重试代理与实时 Token 监控器。 `Rust` `Gateway` `Proxy` `Telemetry`
 
@@ -114,8 +114,8 @@
 
 作用于账号凭据目录、系统网络代理或底层文件系统的独立运维工具，覆盖本地多账号隔离切换、Windows 免 TUN 代理注入与 NTFS 技能联接修复。
 
-- [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) (`★35.8k`) - 基于 Rust (Tauri v2) + React 构建的桌面级 Antigravity 账号管理与一键切换工具。 `Desktop` `Rust` `Tauri`
-- [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools) (`★22.5k`) - 基于 Rust 的通用 AI IDE 账号管理工具，重点支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro 与 Cursor，提供多账号切换、配额监控、自动唤醒与多开实例管理。 `Rust` `Multi-Account` `Multi-IDE` `Quota` `Desktop`
+- [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) (`★35.9k`) - 基于 Rust (Tauri v2) + React 构建的桌面级 Antigravity 账号管理与一键切换工具。 `Desktop` `Rust` `Tauri`
+- [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools) (`★22.6k`) - 基于 Rust 的通用 AI IDE 账号管理工具，重点支持 Antigravity IDE、Codex、GitHub Copilot、Windsurf、Kiro 与 Cursor，提供多账号切换、配额监控、自动唤醒与多开实例管理。 `Rust` `Multi-Account` `Multi-IDE` `Quota` `Desktop`
 - [antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) (`★7.0k`) - 专为 Antigravity 打造的 Windows 免 TUN 强制代理工具，基于 DLL 注入实现进程级 SOCKS5/HTTP 流量转发。 `Windows` `C++` `Proxy`
 - [AntigravityManager](https://github.com/Draculabo/AntigravityManager) (`★2.7k`) - 面向 Antigravity Classic、Antigravity IDE 与 `agy` CLI 的多客户端账号管理桌面端，支持实时配额查看与无缝切换。 `Desktop` `TypeScript` `Quota`
 - [AI Unlocker (confeden/Antigravity)](https://github.com/confeden/Antigravity) (`★2.5k`) - 跨平台 Rust 本地网络路由、DNS/代理与环境兼容工具，支持 Antigravity 2.0、IDE、CLI 及 VS Code 扩展免 VPN 配置并在客户端更新后自动恢复。 `Rust` `Network` `DNS` `Patch` `Desktop`
@@ -125,12 +125,12 @@
 <summary>展开其余 14 个已验证项目（按 GitHub Stars 排序）</summary>
 
 - [loysger/Antigravity](https://github.com/loysger/Antigravity) (`★1.2k`) - 跨平台 Rust 启动器与网络兼容工具，支持在 Windows、macOS 与 Linux 上免 VPN 运行 Google Antigravity IDE、2.0 与 CLI。 `Rust` `Network` `Launcher` `Desktop`
-- [antigravity-hakimi](https://github.com/cli117/antigravity-hakimi) (`★963`) - 面向 macOS Apple Silicon 的独立增强版 Antigravity 客户端构建工具，不改动原版应用，集成钥匙串多账号冷切、地区/CLI 适配、Remote SSH、配额监控与中文汉化。 `JavaScript` `macOS` `Multi-Account` `Patch` `Localization`
-- [AGY Lab](https://github.com/Fanch-hui/agy-lab) (`★937`) - 独立隔离运行的本地 Antigravity 桌面版与 `agy-lab` CLI 环境，支持接入第三方 OpenAI 兼容模型与 ChatGPT 订阅、多账号切换及可选中文界面。 `JavaScript` `Desktop` `CLI` `Multi-Account` `BYOM`
-- [Antigravity Cleaner](https://github.com/dalroot/antigravity-cleaner) (`★869`) - 跨平台 Go 修复与网络工具，面向 Windows、macOS 与 Linux 上的 Google Antigravity 提供 HTTP 403/地区修补与免 TUN 直连代理注入。 `Go` `Proxy` `Patch` `CLI`
-- [agy-manager (eligibility-antigravity-patcher)](https://github.com/QNIX-Dev/eligibility-antigravity-patcher) (`★805`) - 跨平台 Python Antigravity 环境管理器（`agy-manager`），覆盖 CLI、Manager 与 IDE 的资格修补、多账号配置切换与配额监控。 `Python` `Multi-Account` `Patch` `Quota` `CLI`
-- [Antigravity Bypass Russia](https://github.com/vezlin1/antigravity-bypass-russia) (`★691`) - 轻量级 Rust SmartDNS NRPT 与 SIMD 二进制补丁工具，支持在 Windows、macOS 与 Linux 上免 VPN 使用 Google Antigravity 与 Gemini。 `Rust` `Network` `DNS` `Patch`
-- [AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) (`★445`) - 零依赖 Node.js 跨平台 Google Antigravity 地区限制解锁工具，覆盖桌面端独立副本、agy CLI、VS Code 扩展及 Remote SSH / WSL2 后端。 `JavaScript` `CLI` `Patch` `Cross-Platform`
+- [antigravity-hakimi](https://github.com/cli117/antigravity-hakimi) (`★964`) - 面向 macOS Apple Silicon 的独立增强版 Antigravity 客户端构建工具，不改动原版应用，集成钥匙串多账号冷切、地区/CLI 适配、Remote SSH、配额监控与中文汉化。 `JavaScript` `macOS` `Multi-Account` `Patch` `Localization`
+- [AGY Lab](https://github.com/Fanch-hui/agy-lab) (`★944`) - 独立隔离运行的本地 Antigravity 桌面版与 `agy-lab` CLI 环境，支持接入第三方 OpenAI 兼容模型与 ChatGPT 订阅、多账号切换及可选中文界面。 `JavaScript` `Desktop` `CLI` `Multi-Account` `BYOM`
+- [Antigravity Cleaner](https://github.com/dalroot/antigravity-cleaner) (`★871`) - 跨平台 Go 修复与网络工具，面向 Windows、macOS 与 Linux 上的 Google Antigravity 提供 HTTP 403/地区修补与免 TUN 直连代理注入。 `Go` `Proxy` `Patch` `CLI`
+- [agy-manager (eligibility-antigravity-patcher)](https://github.com/QNIX-Dev/eligibility-antigravity-patcher) (`★807`) - 跨平台 Python Antigravity 环境管理器（`agy-manager`），覆盖 CLI、Manager 与 IDE 的资格修补、多账号配置切换与配额监控。 `Python` `Multi-Account` `Patch` `Quota` `CLI`
+- [Antigravity Bypass Russia](https://github.com/vezlin1/antigravity-bypass-russia) (`★693`) - 轻量级 Rust SmartDNS NRPT 与 SIMD 二进制补丁工具，支持在 Windows、macOS 与 Linux 上免 VPN 使用 Google Antigravity 与 Gemini。 `Rust` `Network` `DNS` `Patch`
+- [AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) (`★447`) - 零依赖 Node.js 跨平台 Google Antigravity 地区限制解锁工具，覆盖桌面端独立副本、agy CLI、VS Code 扩展及 Remote SSH / WSL2 后端。 `JavaScript` `CLI` `Patch` `Cross-Platform`
 - [ParaGravity](https://github.com/edison-land/paragravity) (`★421`) - 无侵入原生 Python 命令行工具（`pgrav`），支持在 macOS 与 Windows 上以独立隔离沙箱窗口并行多开多个 Google Antigravity 账号。 `Python` `Multi-Account` `Sandbox` `CLI`
 - [agy-switch](https://github.com/anglee0323/agy-switch) (`★324`) - 跨平台 Antigravity 多客户端账号切换与用量统计工具（桌面端、系统托盘与终端 CLI），支持桌面 App、`agy` CLI、IDE 与 VS Code 扩展凭据同步及低额度智能切号。 `Rust` `Tauri` `CLI` `Multi-Account` `Quota`
 - [agy-auth](https://github.com/fikrilal/agy-auth) (`★170`) - 基于 Go 编写的轻量级命令行多账号管理工具，支持在 Google Antigravity CLI（`agy`）与桌面端之间快速切换登录身份。 `Go` `CLI` `Multi-Account`
@@ -150,45 +150,45 @@
 - [CodeGraph](https://github.com/colbymchenry/codegraph) (`★81.0k`) - 本地预索引代码知识图谱与 MCP 服务，支持自动检测并配置 Antigravity IDE，显著降低 Token 与工具调用开销。 `TypeScript` `Rust` `MCP` `Code-Graph` `Multi-Agent`
 - [wshobson/agents](https://github.com/wshobson/agents) (`★44.1k`) - 多框架插件编译、校验与安装工程套件，内置原生 Antigravity CLI 适配器，自动生成 plugin.json、技能、子代理与 TOML 命令包。 `Python` `Plugin` `Compiler` `CLI` `Multi-Agent`
 - [ARTEMIS](https://github.com/google/artemis) (`★19.5k`) - Google 开源的 Android 自动化与自主测试框架，支持一键安装 Antigravity MCP 服务以驱动真机测试与 Logcat 诊断。 `Python` `Android` `MCP` `Testing` `Multi-Agent`
-- [pstack](https://github.com/backnotprop/pstack) (`★9.0k`) - 可直接通过 agy plugin install 安装的工程工作流插件与 TypeScript 工具集，内置 PR 监控 CLI、状态图校验、Worktree 审计与 Antigravity 适配层。 `TypeScript` `Plugin` `Workflow` `CLI` `Multi-Agent`
+- [pstack](https://github.com/backnotprop/pstack) (`★9.1k`) - 可直接通过 agy plugin install 安装的工程工作流插件与 TypeScript 工具集，内置 PR 监控 CLI、状态图校验、Worktree 审计与 Antigravity 适配层。 `TypeScript` `Plugin` `Workflow` `CLI` `Multi-Agent`
 - [Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) (`★8.1k`) - MIT 开源协议的 Antigravity IDE 一键中文汉化工具包，精准覆盖客户端界面与菜单词条。 `Localization` `JavaScript` `Patch`
 - [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) (`★7.3k`) - Antigravity 2.0 原生工作台增强插件，集成 13 语界面汉化、紧凑排版、上下文/缓存与双环额度监控、多账号切换、免 TUN 代理、SSH/WSL2 远端、离线 Office 预览及外部 Codex/Claude 子智能体。 `Desktop` `Plugin` `UX` `Telemetry` `Localization`
 
 <details>
 <summary>展开其余 41 个已验证项目（按 GitHub Stars 排序）</summary>
 
-- [agy-fast](https://github.com/INK-Q/agy-fast) (`★6.2k`) - 面向 Google Antigravity（CLI、桌面端与 IDE）的零依赖合规本地 MCP 加速插件，显著降低对话轮次、Token 配额消耗与上传流量且不破坏原生 Diff。 `TypeScript` `MCP` `Plugin` `Performance`
+- [agy-fast](https://github.com/INK-Q/agy-fast) (`★6.3k`) - 面向 Google Antigravity（CLI、桌面端与 IDE）的零依赖合规本地 MCP 加速插件，显著降低对话轮次、Token 配额消耗与上传流量且不破坏原生 Diff。 `TypeScript` `MCP` `Plugin` `Performance`
 - [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) (`★6.2k`) - 专为 Google Antigravity 桌面端打造的原生光学界面套件，内置四套深浅棱镜主题、512K 呼吸上下文试管、推理档位滑块与像素桌宠。 `Desktop` `UI` `WebGL2` `Plugin` `JavaScript`
 - [open-pstack (pstack-claude)](https://github.com/michael-denyer/pstack-claude) (`★5.8k`) - 多框架 pstack 工程移植版，内置原生 Antigravity 插件包、SessionStart 路由 Hook 与一键安装 CLI（open-pstack --only agy）。 `JavaScript` `TypeScript` `Plugin` `Hooks` `Multi-Agent`
 - [vscode-antigravity-cockpit](https://github.com/jlcodes99/vscode-antigravity-cockpit) (`★4.9k`) - Antigravity 标杆级 VS Code 扩展，支持多模型配额实时监控、状态栏倒计时提示、多模型置顶及模型能力 HUD。 `VS Code` `TypeScript` `HUD`
 - [antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) (`★4.1k`) - 专为 Antigravity 2.0 Electron 新架构打造的零依赖简繁中文汉化注入引擎，采用语法校验原子替换与 Shadow DOM 代码区严格隔离，支持一键无损还原。 `Desktop` `Localization` `Node.js` `Patch`
-- [antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer) (`★3.6k`) - 面向 Google Antigravity 2.x 的对话上下文与用量看板，支持实时上下文预算、5h/周模型额度圆环、生成速度与桌面/CLI 历史统计。 `Desktop` `CLI` `Context` `Quota` `JavaScript`
+- [antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer) (`★3.7k`) - 面向 Google Antigravity 2.x 的对话上下文与用量看板，支持实时上下文预算、5h/周模型额度圆环、生成速度与桌面/CLI 历史统计。 `Desktop` `CLI` `Context` `Quota` `JavaScript`
 - [Antigravity-Hans](https://github.com/yuexps/Antigravity-Hans) (`★1.8k`) - 单文件 Go 开发的 Google Antigravity 与 Antigravity IDE 中文汉化工具，桌面端通过本机 CDP 实时翻译实现零改包保签名，IDE 端支持静态补丁与内置代理启动。 `Go` `Desktop` `IDE` `Localization` `Zero-Patch`
 - [Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) (`★1.7k`) - 面向 Windows 平台 Google Antigravity 2.x 的开源可校验、可升级、可回滚规则与补丁套件。 `JavaScript` `Desktop` `Patch` `Plugin`
 - [Antigravity Usage & Speed Monitor](https://github.com/yuhuan-dev/antigravity-usage-monitor) (`★1.4k`) - 零第三方 npm 依赖的本地监控套件，覆盖 Antigravity 2.0、IDE、VS Code 扩展与 CLI，实时追踪 Token 用量、上下文窗口、配额、生成速度（TPS）、首字耗时与子代理统计。 `JavaScript` `Quota` `Telemetry` `Context` `Plugin`
 - [chuanban-antigravity-theme-patch](https://github.com/Anarcadia/chuanban-antigravity-theme-patch) (`★1.2k`) - 面向 Antigravity 桌面版的无侵入本地 CDP 运行时补丁，提供多套配色主题、字体混排优化、2,371 条中文界面汉化及本地 SQLite 只读 Token 统计，不修改 app.asar。 `Desktop` `Theme` `Localization` `CDP` `Telemetry`
 - [opencode-quota](https://github.com/slkiser/opencode-quota) (`★1.2k`) - 零上下文污染的 OpenCode TUI 与桌面端配额和成本监控插件，统一追踪 Google Antigravity、Cursor、Copilot、OpenAI 等多平台用量。 `TypeScript` `OpenCode` `Quota` `Multi-Agent` `Plugin`
 - [antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) (`★1.1k`) - 基于本地 CDP 注入的 Google Antigravity Desktop 2.0 增强插件，提供 Codex 昼夜主题、本机字体切换、5h/7d 模型额度面板、2100+ 中文汉化与实时会话统计。 `Desktop` `Theme` `Localization` `Quota` `CDP`
-- [antigravity-panel](https://github.com/n2ns/antigravity-panel) (`★985`) - 专为 Google Antigravity IDE 打造的配额监控与缓存管理面板，支持多模型额度、周限额与趋势统计。 `VS Code` `TypeScript` `Quota`
-- [Context Attachment Manager (CAM)](https://github.com/chipfighter/context-attachment-manager) (`★957`) - 本地多模态上下文管理插件，将重复上传的截图与生成图片压缩为短 ID 引用，支持 Google Antigravity App、Codex 与 Claude Code 显著降低上下文消耗。 `TypeScript` `Context` `MCP` `Multi-Agent` `Plugin`
+- [antigravity-panel](https://github.com/n2ns/antigravity-panel) (`★984`) - 专为 Google Antigravity IDE 打造的配额监控与缓存管理面板，支持多模型额度、周限额与趋势统计。 `VS Code` `TypeScript` `Quota`
+- [Context Attachment Manager (CAM)](https://github.com/chipfighter/context-attachment-manager) (`★967`) - 本地多模态上下文管理插件，将重复上传的截图与生成图片压缩为短 ID 引用，支持 Google Antigravity App、Codex 与 Claude Code 显著降低上下文消耗。 `TypeScript` `Context` `MCP` `Multi-Agent` `Plugin`
 - [Antigravity-zh-CN](https://github.com/MIMICTE/Antigravity-zh-CN) (`★741`) - 基于 Python 编写的 Google Antigravity 桌面端开源简体中文汉化补丁工具。 `Python` `Localization` `Desktop` `Patch`
-- [antigravity-desktop-cn](https://github.com/Silas-02/antigravity-desktop-cn) (`★668`) - 专为 Google Antigravity 桌面端打造的零依赖原生 Node.js 简体中文汉化方案，内置严格内容隔离防误译机制、可选上下文监控与一键无损还原。 `Desktop` `Localization` `Node.js` `Patch`
+- [antigravity-desktop-cn](https://github.com/Silas-02/antigravity-desktop-cn) (`★669`) - 专为 Google Antigravity 桌面端打造的零依赖原生 Node.js 简体中文汉化方案，内置严格内容隔离防误译机制、可选上下文监控与一键无损还原。 `Desktop` `Localization` `Node.js` `Patch`
 - [Antigravity BreakArmor](https://github.com/Dgkncn/antigravity-breakarmor) (`★632`) - 面向 Google Antigravity 桌面端的一键部署套件，集成精简规约（`GEMINI.md`）、三阶段生命周期钩子、自动更新冻结、异步健康悬浮窗与一键无损回滚。 `Python` `Hooks` `Desktop` `Patch` `Plugin`
-- [agy-capsule](https://github.com/Lumidarin/agy-capsule) (`★571`) - 嵌入 Antigravity 输入框底栏的悬浮胶囊 HUD（支持桌面端与独立 IDE 扩展），实时显示上下文占用、多模型配额、缓存状态与生成速度。 `Desktop` `HUD` `Quota` `Context` `JavaScript`
-- [agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) (`★514`) - 面向 Antigravity Desktop 2.0、IDE 与 CLI 的上下文构成、Token 速率、缓存命中率与配额监控仪表盘，支持无侵入宿主界面汉化。 `Desktop` `Context` `Quota` `Localization` `Plugin`
+- [agy-capsule](https://github.com/Lumidarin/agy-capsule) (`★572`) - 嵌入 Antigravity 输入框底栏的悬浮胶囊 HUD（支持桌面端与独立 IDE 扩展），实时显示上下文占用、多模型配额、缓存状态与生成速度。 `Desktop` `HUD` `Quota` `Context` `JavaScript`
+- [agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) (`★515`) - 面向 Antigravity Desktop 2.0、IDE 与 CLI 的上下文构成、Token 速率、缓存命中率与配额监控仪表盘，支持无侵入宿主界面汉化。 `Desktop` `Context` `Quota` `Localization` `Plugin`
 - [Craft Flow](https://github.com/ZSeven-W/craft-flow) (`★469`) - 面向 Google Antigravity App 的 AI 原生创意工作室 MCP App 插件，调用 Google Flow 额度生成图像、视频与音乐预览，支持本地图层、SVG 文字与时间线剪辑。 `JavaScript` `MCP` `Google Flow` `Plugin` `Creative Studio`
 - [antigravity-rtl](https://github.com/mmnaderi/antigravity-rtl) (`★460`) - 面向 Google Antigravity 桌面端与 IDE 的智能从右至左（RTL）双向排版与字体补丁，原生适配波斯语、阿拉伯语与希伯来语。 `Localization` `RTL` `JavaScript` `Patch`
-- [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) (`★441`) - Google Antigravity 原生性能优化插件，集成 KV 提示词缓存自动预热保活、FTS5 上下文降噪、实时上下文监控与崩溃会话恢复。 `JavaScript` `Plugin` `MCP` `Cache` `Context`
-- [antigravity-chinese](https://github.com/yiheng8023/antigravity-chinese) (`★364`) - 基于 Node.js 的 Antigravity 桌面端与 VS Code 扩展中文本地化套件，提供 ASAR 与菜单补丁、Swarm 界面翻译、备份还原及词库漂移审计工具。 `Desktop` `Localization` `Node.js` `Patch` `VS Code`
-- [antigrative-dashboard](https://github.com/ATtacK030130/antigrative-dashboard) (`★290`) - 嵌入 Antigravity 模型选择栏旁的极简 HUD 仪表条，实时显示吞吐速率、缓存命中率与上下文占用，悬停可查看 5 小时与周配额预测，支持桌面端、IDE 与 CLI。 `Desktop` `HUD` `Context` `Quota` `Plugin`
+- [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) (`★442`) - Google Antigravity 原生性能优化插件，集成 KV 提示词缓存自动预热保活、FTS5 上下文降噪、实时上下文监控与崩溃会话恢复。 `JavaScript` `Plugin` `MCP` `Cache` `Context`
+- [antigravity-chinese](https://github.com/yiheng8023/antigravity-chinese) (`★363`) - 基于 Node.js 的 Antigravity 桌面端与 VS Code 扩展中文本地化套件，提供 ASAR 与菜单补丁、Swarm 界面翻译、备份还原及词库漂移审计工具。 `Desktop` `Localization` `Node.js` `Patch` `VS Code`
+- [antigrative-dashboard](https://github.com/ATtacK030130/antigrative-dashboard) (`★288`) - 嵌入 Antigravity 模型选择栏旁的极简 HUD 仪表条，实时显示吞吐速率、缓存命中率与上下文占用，悬停可查看 5 小时与周配额预测，支持桌面端、IDE 与 CLI。 `Desktop` `HUD` `Context` `Quota` `Plugin`
 - [antigravity-langpack](https://github.com/CHANPAJN/antigravity-langpack) (`★261`) - 零 app.asar 修改的 Google Antigravity 原生多语言界面包（15 种离线语言、3,300+ 词条），一次安装即可在桌面端、IDE 与 VS Code 扩展每次自动更新后持久生效。 `Localization` `Desktop` `CDP` `VS Code` `JavaScript`
 - [agy-max](https://github.com/wangbingnan136/agy-max) (`★259`) - 面向 Antigravity 2.0 的模块化工作台插件（macOS 实测，Win/Linux 未充分测试），集成 agy-fast 加速、53 周用量看板、双环额度监控、多语言汉化、光学主题、单窗口 SSH 远端工程与本地凭据库切换。 `Desktop` `Plugin` `Telemetry` `Quota` `SSH`
-- [agy-beautify](https://github.com/hongyanmo/agy-beautify) (`★254`) - 面向 Antigravity 2.0 的 12 模块可插拔美化与监控套件，提供液态玻璃主题、双层插件冲突检测、Token/首字 TTFT 调用监控、Office 预览、自动压缩与免 TUN 代理启动器。 `Desktop` `Theme` `Plugin` `Telemetry` `Proxy`
-- [antigravity-plugin-context-mode](https://github.com/Domush/antigravity-plugin-context-mode) (`★241`) - 专为 Google Antigravity 打造的零依赖本地上下文压缩插件，自动拦截冗长终端输出、构建日志与大文件灌入历史会话，降低 90% 以上提示词 Token 膨胀。 `JavaScript` `Plugin` `Context` `Hooks` `Performance`
-- [AGY Console (agy-monitor)](https://github.com/aishadiaodeqishui/agy-monitor) (`★228`) - Antigravity 全能控制台插件，集实时配额与上下文 HUD、省额度接力、透明壁纸、12 套输入框主题、AI 桌宠与多号切换于一体。 `JavaScript` `Quota` `Theme` `HUD` `Plugin`
-- [qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) (`★219`) - 原生 Antigravity MCP App 侧边栏插件，内置 13,500+ 真实 UI 设计参考、62 个交互组件词典、44 种视觉风格体系与一键复刻 Prompt 工作台。 `TypeScript` `Plugin` `MCP` `UI-Design` `Desktop`
-- [agy-family](https://github.com/xy-tuoren/agy-family) (`★210`) - Google AI Pro/Ultra（Antigravity）家庭组透明用量看板，支持 Gemini 与 Claude 双池 5h/周限额独立核算及超额 0-Token 拦截提醒，仅上报纯数值零隐私泄露，支持 Cloudflare 与 Docker 部署。 `JavaScript` `Quota` `Telemetry` `Cloudflare` `Docker`
-- [Hagemi Pet for Antigravity](https://github.com/KCFindstr/hagemi-pet-agy) (`★193`) - 专为 Antigravity 桌面端打造的原生伴生桌宠插件，实时演绎智能体读写代码、执行命令与绘图动作，卡住待确认时主动招手提醒，并复用现有 Antigravity 模型对话。 `JavaScript` `Desktop` `Plugin` `Sidecar` `UX`
+- [agy-beautify](https://github.com/hongyanmo/agy-beautify) (`★255`) - 面向 Antigravity 2.0 的 12 模块可插拔美化与监控套件，提供液态玻璃主题、双层插件冲突检测、Token/首字 TTFT 调用监控、Office 预览、自动压缩与免 TUN 代理启动器。 `Desktop` `Theme` `Plugin` `Telemetry` `Proxy`
+- [antigravity-plugin-context-mode](https://github.com/Domush/antigravity-plugin-context-mode) (`★240`) - 专为 Google Antigravity 打造的零依赖本地上下文压缩插件，自动拦截冗长终端输出、构建日志与大文件灌入历史会话，降低 90% 以上提示词 Token 膨胀。 `JavaScript` `Plugin` `Context` `Hooks` `Performance`
+- [AGY Console (agy-monitor)](https://github.com/aishadiaodeqishui/agy-monitor) (`★229`) - Antigravity 全能控制台插件，集实时配额与上下文 HUD、省额度接力、透明壁纸、12 套输入框主题、AI 桌宠与多号切换于一体。 `JavaScript` `Quota` `Theme` `HUD` `Plugin`
+- [qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) (`★220`) - 原生 Antigravity MCP App 侧边栏插件，内置 13,500+ 真实 UI 设计参考、62 个交互组件词典、44 种视觉风格体系与一键复刻 Prompt 工作台。 `TypeScript` `Plugin` `MCP` `UI-Design` `Desktop`
+- [agy-family](https://github.com/xy-tuoren/agy-family) (`★214`) - Google AI Pro/Ultra（Antigravity）家庭组透明用量看板，支持 Gemini 与 Claude 双池 5h/周限额独立核算及超额 0-Token 拦截提醒，仅上报纯数值零隐私泄露，支持 Cloudflare 与 Docker 部署。 `JavaScript` `Quota` `Telemetry` `Cloudflare` `Docker`
+- [Hagemi Pet for Antigravity](https://github.com/KCFindstr/hagemi-pet-agy) (`★195`) - 专为 Antigravity 桌面端打造的原生伴生桌宠插件，实时演绎智能体读写代码、执行命令与绘图动作，卡住待确认时主动招手提醒，并复用现有 Antigravity 模型对话。 `JavaScript` `Desktop` `Plugin` `Sidecar` `UX`
 - [AGY Claude Style](https://github.com/0DNANCY/agy-claude-style) (`★163`) - 基于原生插件与 CDP 无损注入的 Google Antigravity 增强插件，提供流体主题、全局字体工作坊、动态壁纸、Clawd 像素桌宠、多语言汉化与 Token HUD 遥测。 `JavaScript` `Theme` `Localization` `HUD` `Plugin`
 - [agy-powerline](https://github.com/wassim-azi/agy-powerline) (`★162`) - 零依赖的 Antigravity CLI（`agy`）Powerline 终端状态栏插件，支持 Gemini/Claude 配额消耗速率预警、上下文仪表、Git 组件与 22 套主题，官网 [agy-powerline.com](https://agy-powerline.com/) 提供文档与在线配置器。 `JavaScript` `CLI` `Statusline` `Quota` `Plugin`
 - [agystack](https://github.com/jtaroreh/agystack) (`★160`) - 面向 Google Antigravity 的闭环工程工作流与蜂群编排插件，提供验证驱动 `/loop` 爬山优化、Cloud Run 并行 `/cloud-swarm`、PR 自动值守、对抗式评审及 `/deslop` 上下文隔离。 `Python` `Plugin` `Workflow` `Swarm` `Hooks`

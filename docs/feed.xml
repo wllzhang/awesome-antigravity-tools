@@ -6,21 +6,21 @@
     <atom:link href="https://wllzhang.github.io/awesome-antigravity-tools/feed.xml" rel="self" type="application/rss+xml" />
     <description>Strictly 100% Google Antigravity-exclusive engineering tools, IDE extensions, runtime hotfixes, and ACP gateways.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 02:40:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:27:01 +0000</lastBuildDate>
     <docs>https://github.com/wllzhang/awesome-antigravity-tools</docs>
     <item>
       <title>DSH Go (ACP Clients &amp; Protocol Gateways)</title>
       <link>https://github.com/ccch1mneyyy/dsh-Go</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=dsh-go</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Cross-platform mobile and desktop coding-agent client connecting to Google Antigravity, Claude Code, Codex, DeepSeek Harness, and custom ACP agents locally or remotely. | Exclusivity: Bundles dedicated ACP host and bridge integrations for Google Antigravity (`agy`) alongside native mobile and desktop UI marks. | Stars: 72,172 | Health: 100/100</description>
+      <description>Cross-platform mobile and desktop coding-agent client connecting to Google Antigravity, Claude Code, Codex, DeepSeek Harness, and custom ACP agents locally or remotely. | Exclusivity: Bundles dedicated ACP host and bridge integrations for Google Antigravity (`agy`) alongside native mobile and desktop UI marks. | Stars: 73,671 | Health: 100/100</description>
     </item>
     <item>
       <title>AntiGravity-Unlocked (Multi-Account &amp; System Runtime)</title>
       <link>https://github.com/iliaoke/AntiGravity-Unlocked</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-unlocked</guid>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Zero-dependency Node.js region restriction unlocker for Google Antigravity across Desktop, agy CLI, VS Code extension, and Remote SSH or WSL2 backends. | Exclusivity: Targets Antigravity PE32+, Mach-O, and ELF64 binaries plus VS Code extension region-eligibility checks with background auto-repair. | Stars: 445 | Health: 93/100</description>
+      <description>Zero-dependency Node.js region restriction unlocker for Google Antigravity across Desktop, agy CLI, VS Code extension, and Remote SSH or WSL2 backends. | Exclusivity: Targets Antigravity PE32+, Mach-O, and ELF64 binaries plus VS Code extension region-eligibility checks with background auto-repair. | Stars: 447 | Health: 93/100</description>
     </item>
     <item>
       <title>agy-fast-rs (Plugins, UI &amp; Telemetry Extensions)</title>
@@ -41,7 +41,7 @@
       <link>https://github.com/sandbox-quantum/switch</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=switch</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Self-hosted multi-agent collaboration platform connecting Antigravity, Claude Code, Codex, and other coding agents to Slack, Teams, Discord, Telegram, and Mattermost rooms. | Exclusivity: Ships a dedicated Antigravity ACP provider adapter supporting agy acp runtime modes, sign-in checks, and Enterprise Gateway models. | Stars: 5,513 | Health: 93/100</description>
+      <description>Self-hosted multi-agent collaboration platform connecting Antigravity, Claude Code, Codex, and other coding agents to Slack, Teams, Discord, Telegram, and Mattermost rooms. | Exclusivity: Ships a dedicated Antigravity ACP provider adapter supporting agy acp runtime modes, sign-in checks, and Enterprise Gateway models. | Stars: 5,517 | Health: 93/100</description>
     </item>
     <item>
       <title>Craft Flow (Plugins, UI &amp; Telemetry Extensions)</title>
@@ -55,112 +55,112 @@
       <link>https://github.com/colbymchenry/codegraph</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=codegraph</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Local pre-indexed code knowledge graph and MCP server with automatic Antigravity IDE detection and configuration to reduce token and tool-call overhead. | Exclusivity: Includes a dedicated Antigravity IDE installer target (src/installer/targets/antigravity.ts) for automatic MCP server configuration. | Stars: 80,983 | Health: 96/100</description>
+      <description>Local pre-indexed code knowledge graph and MCP server with automatic Antigravity IDE detection and configuration to reduce token and tool-call overhead. | Exclusivity: Includes a dedicated Antigravity IDE installer target (src/installer/targets/antigravity.ts) for automatic MCP server configuration. | Stars: 81,004 | Health: 96/100</description>
     </item>
     <item>
       <title>CLIProxyAPI (ACP Clients &amp; Protocol Gateways)</title>
       <link>https://github.com/router-for-me/CLIProxyAPI</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=cliproxyapi</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Go API gateway wrapping Antigravity, Codex, Claude Code, Grok Build, and Muse Code as OpenAI, Gemini, Claude, and Codex compatible API endpoints. | Exclusivity: Implements dedicated Antigravity OAuth login, protocol translation, session continuation, and model probe modules in Go. | Stars: 61,199 | Health: 100/100</description>
+      <description>Go API gateway wrapping Antigravity, Codex, Claude Code, Grok Build, and Muse Code as OpenAI, Gemini, Claude, and Codex compatible API endpoints. | Exclusivity: Implements dedicated Antigravity OAuth login, protocol translation, session continuation, and model probe modules in Go. | Stars: 61,221 | Health: 100/100</description>
     </item>
     <item>
       <title>wshobson/agents (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/wshobson/agents</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=wshobson-agents</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Multi-harness plugin compiler, validator, and installer with a native Antigravity CLI adapter generating plugin.json bundles, skills, agents, and TOML commands. | Exclusivity: Ships a dedicated Python Antigravity CLI adapter (tools/adapters/antigravity.py) and installer (make install-antigravity) validated against agy plugin validate. | Stars: 44,073 | Health: 100/100</description>
+      <description>Multi-harness plugin compiler, validator, and installer with a native Antigravity CLI adapter generating plugin.json bundles, skills, agents, and TOML commands. | Exclusivity: Ships a dedicated Python Antigravity CLI adapter (tools/adapters/antigravity.py) and installer (make install-antigravity) validated against agy plugin validate. | Stars: 44,078 | Health: 100/100</description>
     </item>
     <item>
       <title>9router (ACP Clients &amp; Protocol Gateways)</title>
       <link>https://github.com/decolua/9router</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=9router</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Multi-provider AI coding gateway with native Antigravity OAuth, quota tracking, HTTP 429 guard, and protocol translation across 40+ model providers. | Exclusivity: Implements dedicated Antigravity executor, OAuth provider, MITM handler, weekly quota service, and 429 guard modules. | Stars: 33,639 | Health: 100/100</description>
+      <description>Multi-provider AI coding gateway with native Antigravity OAuth, quota tracking, HTTP 429 guard, and protocol translation across 40+ model providers. | Exclusivity: Implements dedicated Antigravity executor, OAuth provider, MITM handler, weekly quota service, and 429 guard modules. | Stars: 33,641 | Health: 100/100</description>
     </item>
     <item>
       <title>ARTEMIS (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/google/artemis</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=artemis</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Google open-source Android automation and autonomous testing framework with native Antigravity MCP server installation for device control and Logcat diagnostics. | Exclusivity: Provides first-class Antigravity MCP auto-installation (uv run artemis mcp --install antigravity) configuring ~/.gemini/jetski/mcp_config.json. | Stars: 19,460 | Health: 83/100</description>
-    </item>
-    <item>
-      <title>AIClient2API (ACP Clients &amp; Protocol Gateways)</title>
-      <link>https://github.com/justlovemaki/AIClient2API</link>
-      <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=aiclient2api</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Self-hosted multi-protocol AI API proxy converting Antigravity, Codex, Grok, and Kiro client sessions into OpenAI, Claude, and Gemini compatible endpoints. | Exclusivity: Includes dedicated Antigravity OAuth callback flow, credential guard, quota-family tracking, and protocol conversion modules. | Stars: 9,059 | Health: 97/100</description>
+      <description>Google open-source Android automation and autonomous testing framework with native Antigravity MCP server installation for device control and Logcat diagnostics. | Exclusivity: Provides first-class Antigravity MCP auto-installation (uv run artemis mcp --install antigravity) configuring ~/.gemini/jetski/mcp_config.json. | Stars: 19,468 | Health: 83/100</description>
     </item>
     <item>
       <title>pstack (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/backnotprop/pstack</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=pstack</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Installable Antigravity plugin and TypeScript engineering workflow suite bundling PR watcher CLI, statechart verifier, worktree audits, and Antigravity harness adapter. | Exclusivity: Provides a native root plugin.json for agy plugin install and dedicated Antigravity tool and subagent tier mappings (docs/harness/antigravity.md). | Stars: 9,008 | Health: 100/100</description>
+      <description>Installable Antigravity plugin and TypeScript engineering workflow suite bundling PR watcher CLI, statechart verifier, worktree audits, and Antigravity harness adapter. | Exclusivity: Provides a native root plugin.json for agy plugin install and dedicated Antigravity tool and subagent tier mappings (docs/harness/antigravity.md). | Stars: 9,062 | Health: 100/100</description>
+    </item>
+    <item>
+      <title>AIClient2API (ACP Clients &amp; Protocol Gateways)</title>
+      <link>https://github.com/justlovemaki/AIClient2API</link>
+      <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=aiclient2api</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Self-hosted multi-protocol AI API proxy converting Antigravity, Codex, Grok, and Kiro client sessions into OpenAI, Claude, and Gemini compatible endpoints. | Exclusivity: Includes dedicated Antigravity OAuth callback flow, credential guard, quota-family tracking, and protocol conversion modules. | Stars: 9,060 | Health: 97/100</description>
     </item>
     <item>
       <title>Coucou (ACP Clients &amp; Protocol Gateways)</title>
       <link>https://github.com/Louis-CFM/coucou</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=coucou</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Cross-platform desktop notch and mobile companion app monitoring live Antigravity (agy) and multi-agent sessions with one-tap command approvals from the notch or Lock Screen. | Exclusivity: Includes built-in Antigravity (agy) hook installation and native approval relay (agy_approvals.rs) across macOS, Windows, Linux, iOS, and Android. | Stars: 7,740 | Health: 100/100</description>
+      <description>Cross-platform desktop notch and mobile companion app monitoring live Antigravity (agy) and multi-agent sessions with one-tap command approvals from the notch or Lock Screen. | Exclusivity: Includes built-in Antigravity (agy) hook installation and native approval relay (agy_approvals.rs) across macOS, Windows, Linux, iOS, and Android. | Stars: 7,742 | Health: 100/100</description>
     </item>
     <item>
       <title>open-pstack (pstack-claude) (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/michael-denyer/pstack-claude</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=pstack-claude</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Cross-harness pstack port with a native Antigravity plugin bundle, SessionStart routing hook, and CLI installer (open-pstack --only agy) translating Cursor workflow primitives. | Exclusivity: Ships plugins/pstack/.antigravity-plugin/plugin.json, SessionStart routing hooks, and dedicated --only agy CLI installation. | Stars: 5,825 | Health: 100/100</description>
+      <description>Cross-harness pstack port with a native Antigravity plugin bundle, SessionStart routing hook, and CLI installer (open-pstack --only agy) translating Cursor workflow primitives. | Exclusivity: Ships plugins/pstack/.antigravity-plugin/plugin.json, SessionStart routing hooks, and dedicated --only agy CLI installation. | Stars: 5,832 | Health: 100/100</description>
     </item>
     <item>
       <title>Cockpit Tools (Multi-Account &amp; System Runtime)</title>
       <link>https://github.com/jlcodes99/cockpit-tools</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=cockpit-tools</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Universal Rust AI IDE account manager supporting Antigravity IDE, Codex, GitHub Copilot, Windsurf, Kiro, and Cursor with multi-account switching, quota monitoring, wake-up automation, and multi-instance management. | Exclusivity: Provides first-class Antigravity IDE account switching, quota tracking, and multi-instance isolation alongside major AI IDEs. | Stars: 22,521 | Health: 88/100</description>
+      <description>Universal Rust AI IDE account manager supporting Antigravity IDE, Codex, GitHub Copilot, Windsurf, Kiro, and Cursor with multi-account switching, quota monitoring, wake-up automation, and multi-instance management. | Exclusivity: Provides first-class Antigravity IDE account switching, quota tracking, and multi-instance isolation alongside major AI IDEs. | Stars: 22,563 | Health: 88/100</description>
     </item>
     <item>
       <title>opencode-antigravity-auth (ACP Clients &amp; Protocol Gateways)</title>
       <link>https://github.com/NoeFabris/opencode-antigravity-auth</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=opencode-antigravity-auth</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenCode plugin enabling Google Antigravity OAuth authentication to access Antigravity Gemini and Claude models directly inside OpenCode. | Exclusivity: Implements dedicated Antigravity OAuth authentication and model routing for OpenCode. | Stars: 11,177 | Health: 91/100</description>
+      <description>OpenCode plugin enabling Google Antigravity OAuth authentication to access Antigravity Gemini and Claude models directly inside OpenCode. | Exclusivity: Implements dedicated Antigravity OAuth authentication and model routing for OpenCode. | Stars: 11,176 | Health: 91/100</description>
     </item>
     <item>
       <title>antigravity-claude-proxy (ACP Clients &amp; Protocol Gateways)</title>
       <link>https://github.com/badrisnarayanan/antigravity-claude-proxy</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-claude-proxy</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Anthropic-compatible API proxy backed by Antigravity Cloud Code exposing Claude and Gemini models for Claude Code CLI and OpenClaw. | Exclusivity: Bridges Antigravity Cloud Code endpoints into Anthropic-compatible clients. | Stars: 4,147 | Health: 100/100</description>
+      <description>Anthropic-compatible API proxy backed by Antigravity Cloud Code exposing Claude and Gemini models for Claude Code CLI and OpenClaw. | Exclusivity: Bridges Antigravity Cloud Code endpoints into Anthropic-compatible clients. | Stars: 4,148 | Health: 100/100</description>
     </item>
     <item>
       <title>AI Unlocker (confeden/Antigravity) (Multi-Account &amp; System Runtime)</title>
       <link>https://github.com/confeden/Antigravity</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=confeden-antigravity</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Cross-platform Rust local network routing, DNS/proxy setup, and environment compatibility utility supporting Antigravity 2.0, IDE, CLI, and VS Code extension without VPN. | Exclusivity: Targets Antigravity 2.0, IDE, CLI, and VS Code extension networking and eligibility compatibility. | Stars: 2,459 | Health: 86/100</description>
+      <description>Cross-platform Rust local network routing, DNS/proxy setup, and environment compatibility utility supporting Antigravity 2.0, IDE, CLI, and VS Code extension without VPN. | Exclusivity: Targets Antigravity 2.0, IDE, CLI, and VS Code extension networking and eligibility compatibility. | Stars: 2,465 | Health: 86/100</description>
     </item>
     <item>
       <title>Open AG Patcher (Multi-Account &amp; System Runtime)</title>
       <link>https://github.com/trustybird/AvenCores-open-antigravity-patcher</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=open-antigravity-patcher</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Open-source Python runtime patcher targeting Google Antigravity IDE and CLI environment and eligibility checks. | Exclusivity: Purpose-built Python patcher targeting Google Antigravity IDE and CLI binaries. | Stars: 2,189 | Health: 70/100</description>
+      <description>Open-source Python runtime patcher targeting Google Antigravity IDE and CLI environment and eligibility checks. | Exclusivity: Purpose-built Python patcher targeting Google Antigravity IDE and CLI binaries. | Stars: 2,193 | Health: 70/100</description>
     </item>
     <item>
       <title>Antigravity-jailbreak (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/Minglink/Antigravity-jailbreak</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-jailbreak</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Versioned, reversible rule and patch system for Google Antigravity 2.x on Windows with verification tests, upgrades, and rollback. | Exclusivity: Engineered specifically for Google Antigravity 2.x Electron runtime and rule layers. | Stars: 1,679 | Health: 90/100</description>
+      <description>Versioned, reversible rule and patch system for Google Antigravity 2.x on Windows with verification tests, upgrades, and rollback. | Exclusivity: Engineered specifically for Google Antigravity 2.x Electron runtime and rule layers. | Stars: 1,746 | Health: 90/100</description>
     </item>
     <item>
       <title>Antigravity Usage &amp; Speed Monitor (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/yuhuan-dev/antigravity-usage-monitor</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=yuhuan-antigravity-usage-monitor</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Zero-dependency local monitor for Antigravity 2.0, IDE, VS Code extension, and CLI tracking token usage, context windows, quotas, generation speed (TPS), TTFT, and subagent analytics. | Exclusivity: Built natively for Antigravity 2.0, IDE, VS Code extension, and CLI telemetry sidecars. | Stars: 1,362 | Health: 97/100</description>
+      <description>Zero-dependency local monitor for Antigravity 2.0, IDE, VS Code extension, and CLI tracking token usage, context windows, quotas, generation speed (TPS), TTFT, and subagent analytics. | Exclusivity: Built natively for Antigravity 2.0, IDE, VS Code extension, and CLI telemetry sidecars. | Stars: 1,363 | Health: 97/100</description>
     </item>
     <item>
       <title>loysger/Antigravity (Multi-Account &amp; System Runtime)</title>
@@ -174,7 +174,7 @@
       <link>https://github.com/slkiser/opencode-quota</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=opencode-quota</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>OpenCode TUI and Desktop plugin tracking quota, token usage, and cost with zero context pollution across Google Antigravity, Cursor, Copilot, OpenAI, and more. | Exclusivity: Provides built-in Google Antigravity quota and token usage tracking inside OpenCode. | Stars: 1,225 | Health: 97/100</description>
+      <description>OpenCode TUI and Desktop plugin tracking quota, token usage, and cost with zero context pollution across Google Antigravity, Cursor, Copilot, OpenAI, and more. | Exclusivity: Provides built-in Google Antigravity quota and token usage tracking inside OpenCode. | Stars: 1,228 | Health: 97/100</description>
     </item>
     <item>
       <title>agy-staff (ACP Clients &amp; Protocol Gateways)</title>
@@ -184,39 +184,39 @@
       <description>Cross-agent orchestration plugin enabling Claude Code, OpenAI Codex, DeepSeek Harness, OpenCode, and Pi to delegate tasks to Google Antigravity CLI (`agy`). | Exclusivity: Wraps Google Antigravity CLI (`agy`) as a dedicated Gemini worker subagent for external coding harnesses. | Stars: 983 | Health: 97/100</description>
     </item>
     <item>
-      <title>antigravity-hakimi (Multi-Account &amp; System Runtime)</title>
-      <link>https://github.com/cli117/antigravity-hakimi</link>
-      <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-hakimi</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Standalone macOS Apple Silicon enhanced Antigravity Desktop builder with Keychain multi-account cold-switching, region/CLI/VS Code patching, Remote SSH adaptation, quota monitoring, and localization without modifying the official app. | Exclusivity: Builds an isolated enhanced Antigravity app bundle directly from official macOS Antigravity releases. | Stars: 963 | Health: 81/100</description>
-    </item>
-    <item>
       <title>Context Attachment Manager (CAM) (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/chipfighter/context-attachment-manager</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=context-attachment-manager</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Local multimodal context manager replacing repeated screenshots and generated images with short IDs across Google Antigravity App, Codex, and Claude Code to reduce token bloat. | Exclusivity: Ships a dedicated Google Antigravity App adapter alongside Codex and Claude Code multimodal context proxies. | Stars: 957 | Health: 97/100</description>
+      <description>Local multimodal context manager replacing repeated screenshots and generated images with short IDs across Google Antigravity App, Codex, and Claude Code to reduce token bloat. | Exclusivity: Ships a dedicated Google Antigravity App adapter alongside Codex and Claude Code multimodal context proxies. | Stars: 967 | Health: 97/100</description>
+    </item>
+    <item>
+      <title>antigravity-hakimi (Multi-Account &amp; System Runtime)</title>
+      <link>https://github.com/cli117/antigravity-hakimi</link>
+      <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-hakimi</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Standalone macOS Apple Silicon enhanced Antigravity Desktop builder with Keychain multi-account cold-switching, region/CLI/VS Code patching, Remote SSH adaptation, quota monitoring, and localization without modifying the official app. | Exclusivity: Builds an isolated enhanced Antigravity app bundle directly from official macOS Antigravity releases. | Stars: 964 | Health: 81/100</description>
     </item>
     <item>
       <title>AGY Lab (Multi-Account &amp; System Runtime)</title>
       <link>https://github.com/Fanch-hui/agy-lab</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-lab</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Isolated local Antigravity Desktop and `agy-lab` CLI harness enabling third-party OpenAI-compatible models, ChatGPT sign-in, multi-account Google/ChatGPT switching, and optional Chinese UI. | Exclusivity: Packages an isolated local Antigravity Desktop and CLI runtime with custom model routing and account switching. | Stars: 937 | Health: 97/100</description>
+      <description>Isolated local Antigravity Desktop and `agy-lab` CLI harness enabling third-party OpenAI-compatible models, ChatGPT sign-in, multi-account Google/ChatGPT switching, and optional Chinese UI. | Exclusivity: Packages an isolated local Antigravity Desktop and CLI runtime with custom model routing and account switching. | Stars: 944 | Health: 97/100</description>
     </item>
     <item>
       <title>Antigravity Cleaner (Multi-Account &amp; System Runtime)</title>
       <link>https://github.com/dalroot/antigravity-cleaner</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-cleaner</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Cross-platform Go fixer, region/HTTP 403 patcher, and direct non-TUN proxy injector for Google Antigravity across Windows, macOS, and Linux. | Exclusivity: Dedicated Go diagnostic, region patcher, and non-TUN proxy injector for Google Antigravity. | Stars: 869 | Health: 97/100</description>
+      <description>Cross-platform Go fixer, region/HTTP 403 patcher, and direct non-TUN proxy injector for Google Antigravity across Windows, macOS, and Linux. | Exclusivity: Dedicated Go diagnostic, region patcher, and non-TUN proxy injector for Google Antigravity. | Stars: 871 | Health: 97/100</description>
     </item>
     <item>
       <title>agy-manager (eligibility-antigravity-patcher) (Multi-Account &amp; System Runtime)</title>
       <link>https://github.com/QNIX-Dev/eligibility-antigravity-patcher</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=eligibility-antigravity-patcher</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Cross-platform Python environment manager for Antigravity CLI, Manager, and IDE providing eligibility patching on Windows/Linux/macOS plus multi-account profile switching and quota monitoring. | Exclusivity: Manages Antigravity CLI, Manager, and IDE installations, account profiles, and eligibility checks. | Stars: 805 | Health: 97/100</description>
+      <description>Cross-platform Python environment manager for Antigravity CLI, Manager, and IDE providing eligibility patching on Windows/Linux/macOS plus multi-account profile switching and quota monitoring. | Exclusivity: Manages Antigravity CLI, Manager, and IDE installations, account profiles, and eligibility checks. | Stars: 807 | Health: 97/100</description>
     </item>
     <item>
       <title>Antigravity-zh-CN (Plugins, UI &amp; Telemetry Extensions)</title>
@@ -230,7 +230,7 @@
       <link>https://github.com/vezlin1/antigravity-bypass-russia</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-bypass-russia</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Lightweight Rust SmartDNS NRPT and SIMD binary patcher enabling no-VPN access to Google Antigravity and Gemini on Windows, macOS, and Linux. | Exclusivity: Dedicated Rust network and binary compatibility patcher for Google Antigravity. | Stars: 691 | Health: 97/100</description>
+      <description>Lightweight Rust SmartDNS NRPT and SIMD binary patcher enabling no-VPN access to Google Antigravity and Gemini on Windows, macOS, and Linux. | Exclusivity: Dedicated Rust network and binary compatibility patcher for Google Antigravity. | Stars: 693 | Health: 97/100</description>
     </item>
     <item>
       <title>Claw Orchestrator (ACP Clients &amp; Protocol Gateways)</title>
@@ -251,7 +251,7 @@
       <link>https://github.com/werdio325-png/antigravity-android</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-android</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Standalone ARM64 Android client and autonomous freeform environment for running Google Antigravity natively on Android devices. | Exclusivity: Dedicated Android ARM64 packaging and freeform client built specifically for Google Antigravity. | Stars: 500 | Health: 88/100</description>
+      <description>Standalone ARM64 Android client and autonomous freeform environment for running Google Antigravity natively on Android devices. | Exclusivity: Dedicated Android ARM64 packaging and freeform client built specifically for Google Antigravity. | Stars: 503 | Health: 88/100</description>
     </item>
     <item>
       <title>ParaGravity (Multi-Account &amp; System Runtime)</title>
@@ -279,7 +279,7 @@
       <link>https://github.com/minhdevtry/agy-byom</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-byom</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Local Go gateway bringing OpenRouter, DeepSeek, Anthropic, ChatGPT subscriptions, Ollama, and vLLM models directly into Google Antigravity's model picker, Orchestrator, and `/swarm` without app patching. | Exclusivity: Integrates custom BYOM/BYOK providers directly into Google Antigravity App, IDE, and CLI model selectors. | Stars: 283 | Health: 93/100</description>
+      <description>Local Go gateway bringing OpenRouter, DeepSeek, Anthropic, ChatGPT subscriptions, Ollama, and vLLM models directly into Google Antigravity's model picker, Orchestrator, and `/swarm` without app patching. | Exclusivity: Integrates custom BYOM/BYOK providers directly into Google Antigravity App, IDE, and CLI model selectors. | Stars: 289 | Health: 93/100</description>
     </item>
     <item>
       <title>Antigravity Link (ACP Clients &amp; Protocol Gateways)</title>
@@ -293,14 +293,14 @@
       <link>https://github.com/aishadiaodeqishui/agy-monitor</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-monitor</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>All-in-one Antigravity console featuring live quota/context HUD, token handoff saver, transparent wallpapers, 12 glowing input styles, AI desktop pet, and multi-account switching. | Exclusivity: Native Antigravity console plugin targeting Antigravity Desktop UI, quotas, and local session handoffs. | Stars: 228 | Health: 93/100</description>
+      <description>All-in-one Antigravity console featuring live quota/context HUD, token handoff saver, transparent wallpapers, 12 glowing input styles, AI desktop pet, and multi-account switching. | Exclusivity: Native Antigravity console plugin targeting Antigravity Desktop UI, quotas, and local session handoffs. | Stars: 229 | Health: 93/100</description>
     </item>
     <item>
       <title>Verre (ACP Clients &amp; Protocol Gateways)</title>
       <link>https://github.com/EveningStudy/verre</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=verre</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Lightweight native Rust desktop UI (~14 MB) managing 22 built-in coding agents including Google Antigravity, Claude Code, Codex, and Cursor plus any ACP server with mobile remote access. | Exclusivity: Provides zero-injection native UI and ACP orchestration with built-in Google Antigravity support. | Stars: 221 | Health: 93/100</description>
+      <description>Lightweight native Rust desktop UI (~14 MB) managing 22 built-in coding agents including Google Antigravity, Claude Code, Codex, and Cursor plus any ACP server with mobile remote access. | Exclusivity: Provides zero-injection native UI and ACP orchestration with built-in Google Antigravity support. | Stars: 225 | Health: 93/100</description>
     </item>
     <item>
       <title>AGY Claude Style (Plugins, UI &amp; Telemetry Extensions)</title>
@@ -363,21 +363,21 @@
       <link>https://github.com/yuexps/Antigravity-Hans</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-hans</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Single-binary Go Chinese localization tool for Google Antigravity Desktop and Antigravity IDE using zero-ASAR-patch local CDP live translation to preserve official signatures, plus static IDE patch mode and proxy launcher. | Exclusivity: Built exclusively for Google Antigravity Desktop (v2.40+) and Antigravity IDE (v2.10+) via dedicated CDP dictionary injection and IDE workbench hooks. | Stars: 1,803 | Health: 85/100</description>
+      <description>Single-binary Go Chinese localization tool for Google Antigravity Desktop and Antigravity IDE using zero-ASAR-patch local CDP live translation to preserve official signatures, plus static IDE patch mode and proxy launcher. | Exclusivity: Built exclusively for Google Antigravity Desktop (v2.40+) and Antigravity IDE (v2.10+) via dedicated CDP dictionary injection and IDE workbench hooks. | Stars: 1,815 | Health: 85/100</description>
     </item>
     <item>
       <title>antigravity-desktop-cn (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/Silas-02/antigravity-desktop-cn</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-desktop-cn</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Zero-dependency native Node.js Simplified Chinese localization toolkit for Google Antigravity Desktop with strict content-isolation guards, optional context monitor, and one-click lossless restore. | Exclusivity: Purpose-built offline localization engine and dictionary suite targeting Google Antigravity Desktop UI bundles and menus. | Stars: 668 | Health: 97/100</description>
+      <description>Zero-dependency native Node.js Simplified Chinese localization toolkit for Google Antigravity Desktop with strict content-isolation guards, optional context monitor, and one-click lossless restore. | Exclusivity: Purpose-built offline localization engine and dictionary suite targeting Google Antigravity Desktop UI bundles and menus. | Stars: 669 | Health: 97/100</description>
     </item>
     <item>
       <title>antigrative-dashboard (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/ATtacK030130/antigrative-dashboard</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigrative-dashboard</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Compact inline HUD beside the Antigravity model selector showing token throughput, prompt cache hit rate, context occupancy, and hoverable 5-hour/weekly quotas across Desktop, IDE, and CLI. | Exclusivity: Ships a standard Antigravity sidecar attaching via loopback renderer CDP, a dedicated Antigravity IDE VSIX, and an agy CLI statusLine adapter. | Stars: 290 | Health: 89/100</description>
+      <description>Compact inline HUD beside the Antigravity model selector showing token throughput, prompt cache hit rate, context occupancy, and hoverable 5-hour/weekly quotas across Desktop, IDE, and CLI. | Exclusivity: Ships a standard Antigravity sidecar attaching via loopback renderer CDP, a dedicated Antigravity IDE VSIX, and an agy CLI statusLine adapter. | Stars: 288 | Health: 89/100</description>
     </item>
     <item>
       <title>antigravity-langpack (Plugins, UI &amp; Telemetry Extensions)</title>
@@ -391,28 +391,28 @@
       <link>https://github.com/Domush/antigravity-plugin-context-mode</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-plugin-context-mode</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Zero-dependency local-first context compression plugin for Google Antigravity that intercepts verbose terminal output, build logs, and large files to cut prompt token bloat by over 90%. | Exclusivity: Built specifically as a Google Antigravity plugin with native lifecycle hooks targeting Antigravity conversation context windows. | Stars: 241 | Health: 93/100</description>
+      <description>Zero-dependency local-first context compression plugin for Google Antigravity that intercepts verbose terminal output, build logs, and large files to cut prompt token bloat by over 90%. | Exclusivity: Built specifically as a Google Antigravity plugin with native lifecycle hooks targeting Antigravity conversation context windows. | Stars: 240 | Health: 93/100</description>
     </item>
     <item>
       <title>qiaomu-ui-learn-agy (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/joeseesun/qiaomu-ui-learn-agy</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=qiaomu-ui-learn-agy</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Native Antigravity MCP App side-pane plugin bundling 13,500+ real UI design references, 62 bilingual interactive component specimens, 44 visual style systems, and one-click Vibe Coding replication briefs. | Exclusivity: Packaged as a dedicated Antigravity `plugin.json` and `mcp_config.json` MCP App plugin targeting the Antigravity side pane. | Stars: 219 | Health: 90/100</description>
+      <description>Native Antigravity MCP App side-pane plugin bundling 13,500+ real UI design references, 62 bilingual interactive component specimens, 44 visual style systems, and one-click Vibe Coding replication briefs. | Exclusivity: Packaged as a dedicated Antigravity `plugin.json` and `mcp_config.json` MCP App plugin targeting the Antigravity side pane. | Stars: 220 | Health: 90/100</description>
     </item>
     <item>
       <title>agy-family (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/xy-tuoren/agy-family</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-family</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Transparent Google AI Pro/Ultra (Antigravity) family-group usage board tracking separate Gemini and Claude 5h/weekly quota pools with 0-token overage guards, numeric-only telemetry, and Cloudflare or Docker hosting. | Exclusivity: Aggregates Antigravity Desktop 2.0, IDE, agy CLI, and ACP quota usage specifically for Google AI Pro/Ultra shared family-group pools. | Stars: 210 | Health: 93/100</description>
+      <description>Transparent Google AI Pro/Ultra (Antigravity) family-group usage board tracking separate Gemini and Claude 5h/weekly quota pools with 0-token overage guards, numeric-only telemetry, and Cloudflare or Docker hosting. | Exclusivity: Aggregates Antigravity Desktop 2.0, IDE, agy CLI, and ACP quota usage specifically for Google AI Pro/Ultra shared family-group pools. | Stars: 214 | Health: 93/100</description>
     </item>
     <item>
       <title>Hagemi Pet for Antigravity (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/KCFindstr/hagemi-pet-agy</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=hagemi-pet-agy</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Native Antigravity Desktop companion pet plugin and sidecar that animates live agent actions inside your window, waves when agents await input, and chats via your existing Antigravity models with zero extra API keys. | Exclusivity: Built exclusively on Antigravity Desktop `plugin.json`, sidecar hooks, and native Antigravity model routing. | Stars: 193 | Health: 76/100</description>
+      <description>Native Antigravity Desktop companion pet plugin and sidecar that animates live agent actions inside your window, waves when agents await input, and chats via your existing Antigravity models with zero extra API keys. | Exclusivity: Built exclusively on Antigravity Desktop `plugin.json`, sidecar hooks, and native Antigravity model routing. | Stars: 195 | Health: 76/100</description>
     </item>
     <item>
       <title>agystack (Plugins, UI &amp; Telemetry Extensions)</title>
@@ -447,28 +447,28 @@
       <link>https://github.com/Anarcadia/chuanban-antigravity-theme-patch</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=chuanban-antigravity-theme-patch</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Non-invasive loopback CDP runtime patch for Antigravity Desktop 2.0 adding theme presets, CJK/serif typography, 2,371 Chinese UI translations, and read-only SQLite token telemetry without modifying app.asar. | Exclusivity: Injects CSS, DOM localization, and read-only SQLite session telemetry into Antigravity Desktop 2.0 (2.34.0-2.36.0+) over loopback CDP (127.0.0.1) without altering app.asar. | Stars: 1,248 | Health: 93/100</description>
+      <description>Non-invasive loopback CDP runtime patch for Antigravity Desktop 2.0 adding theme presets, CJK/serif typography, 2,371 Chinese UI translations, and read-only SQLite token telemetry without modifying app.asar. | Exclusivity: Injects CSS, DOM localization, and read-only SQLite session telemetry into Antigravity Desktop 2.0 (2.34.0-2.36.0+) over loopback CDP (127.0.0.1) without altering app.asar. | Stars: 1,245 | Health: 93/100</description>
     </item>
     <item>
       <title>antigravity-codex-theme (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/nkjDSLcvanv/antigravity-codex-theme</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-codex-theme</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Desktop 2.0 enhancement plugin for Google Antigravity adding Codex light/dark themes, local SFNT font selection, 5h/7d quota HUD, 2,100+ Chinese UI translations, and live session telemetry via CDP. | Exclusivity: Injects modular JS/CSS into Google Antigravity Desktop 2.0 via local CDP (--remote-debugging-port=0), embedding a Codex Theme settings tab, Swarm board i18n, and agy models selector without modifying app binaries. | Stars: 1,107 | Health: 97/100</description>
+      <description>Desktop 2.0 enhancement plugin for Google Antigravity adding Codex light/dark themes, local SFNT font selection, 5h/7d quota HUD, 2,100+ Chinese UI translations, and live session telemetry via CDP. | Exclusivity: Injects modular JS/CSS into Google Antigravity Desktop 2.0 via local CDP (--remote-debugging-port=0), embedding a Codex Theme settings tab, Swarm board i18n, and agy models selector without modifying app binaries. | Stars: 1,112 | Health: 97/100</description>
     </item>
     <item>
       <title>agy-context-dashboard (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/wycocoyu/agy-context-dashboard</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-context-dashboard</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Antigravity Desktop 2.0, IDE, and CLI dashboard displaying 8-category context breakdown, token throughput, cache hit rate, 5-hour/weekly quotas, and optional non-invasive Chinese UI localization. | Exclusivity: Ships an Antigravity plugin.json sidecar attaching via local renderer CDP, a dedicated IDE .vsix extension, and CLI statusline reading local daemon quotas. | Stars: 514 | Health: 97/100</description>
+      <description>Antigravity Desktop 2.0, IDE, and CLI dashboard displaying 8-category context breakdown, token throughput, cache hit rate, 5-hour/weekly quotas, and optional non-invasive Chinese UI localization. | Exclusivity: Ships an Antigravity plugin.json sidecar attaching via local renderer CDP, a dedicated IDE .vsix extension, and CLI statusline reading local daemon quotas. | Stars: 515 | Health: 97/100</description>
     </item>
     <item>
       <title>antigravity-chinese (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/yiheng8023/antigravity-chinese</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-chinese</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Node.js Chinese localization and lifecycle suite for Antigravity Desktop 2.0 and the VS Code extension, featuring ASAR/menu patching, Swarm UI translation, backup/restore, and drift audits. | Exclusivity: Patches Antigravity Desktop app.asar, Swarm frames (core/swarm-frame-patch.js), CDP runtime, and the official Antigravity VS Code extension with reversible backups. | Stars: 364 | Health: 93/100</description>
+      <description>Node.js Chinese localization and lifecycle suite for Antigravity Desktop 2.0 and the VS Code extension, featuring ASAR/menu patching, Swarm UI translation, backup/restore, and drift audits. | Exclusivity: Patches Antigravity Desktop app.asar, Swarm frames (core/swarm-frame-patch.js), CDP runtime, and the official Antigravity VS Code extension with reversible backups. | Stars: 363 | Health: 93/100</description>
     </item>
     <item>
       <title>agy-max (Plugins, UI &amp; Telemetry Extensions)</title>
@@ -482,7 +482,7 @@
       <link>https://github.com/hongyanmo/agy-beautify</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-beautify</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Modular Antigravity 2.0 plugin offering 12 toggleable modules: Liquid Glass/light/dark themes, dual-layer plugin conflict detection, Token/USD/TTFT call-log monitor, Office preview, auto-compact, and no-TUN system proxy launcher. | Exclusivity: Installs as an Antigravity plugin.json package reading local Antigravity SQLite logs, resources/app.asar version metadata, and ~/.gemini/config/plugins. | Stars: 254 | Health: 93/100</description>
+      <description>Modular Antigravity 2.0 plugin offering 12 toggleable modules: Liquid Glass/light/dark themes, dual-layer plugin conflict detection, Token/USD/TTFT call-log monitor, Office preview, auto-compact, and no-TUN system proxy launcher. | Exclusivity: Installs as an Antigravity plugin.json package reading local Antigravity SQLite logs, resources/app.asar version metadata, and ~/.gemini/config/plugins. | Stars: 255 | Health: 93/100</description>
     </item>
     <item>
       <title>agy-market (Plugins, UI &amp; Telemetry Extensions)</title>
@@ -503,42 +503,42 @@
       <link>https://github.com/robbin/paseo-antigravity</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=paseo-antigravity</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Stability-focused Paseo plugin wrapping the official agy acp CLI with SSE stall recovery, process-group cancellation cleanup, and history replay fixes. | Exclusivity: Dedicated Paseo ACP provider plugin wrapping Google's official agy acp binary (&gt;=1.5.15) using existing CLI auth without private endpoints. | Stars: 74 | Health: 93/100</description>
+      <description>Stability-focused Paseo plugin wrapping the official agy acp CLI with SSE stall recovery, process-group cancellation cleanup, and history replay fixes. | Exclusivity: Dedicated Paseo ACP provider plugin wrapping Google's official agy acp binary (&gt;=1.5.15) using existing CLI auth without private endpoints. | Stars: 75 | Health: 93/100</description>
     </item>
     <item>
       <title>agy-powertools (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/WhiteBr1ck/agy-powertools</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-powertools</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Native workbench enhancement plugin for Antigravity 2.0 with 13 UI locales, compact layout, context/cache/quota telemetry, multi-account switching, no-TUN proxy, SSH/WSL2 support, Office preview, and external Codex/Claude subagents. | Exclusivity: Built directly on Antigravity 2.0's native plugin.json, hooks.json, and auxiliary sidecar architecture. | Stars: 7,299 | Health: 100/100</description>
+      <description>Native workbench enhancement plugin for Antigravity 2.0 with 13 UI locales, compact layout, context/cache/quota telemetry, multi-account switching, no-TUN proxy, SSH/WSL2 support, Office preview, and external Codex/Claude subagents. | Exclusivity: Built directly on Antigravity 2.0's native plugin.json, hooks.json, and auxiliary sidecar architecture. | Stars: 7,332 | Health: 100/100</description>
     </item>
     <item>
       <title>agy-fast (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/INK-Q/agy-fast</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-fast</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Zero-dependency, policy-compliant local MCP accelerator plugin for Google Antigravity (CLI, Desktop, and IDE) cutting agent turns, billable token quota, and upload traffic. | Exclusivity: Packaged strictly around Google Antigravity's native plugin.json, hooks.json, and MCP tool-call batching bottlenecks. | Stars: 6,248 | Health: 100/100</description>
+      <description>Zero-dependency, policy-compliant local MCP accelerator plugin for Google Antigravity (CLI, Desktop, and IDE) cutting agent turns, billable token quota, and upload traffic. | Exclusivity: Packaged strictly around Google Antigravity's native plugin.json, hooks.json, and MCP tool-call batching bottlenecks. | Stars: 6,265 | Health: 100/100</description>
     </item>
     <item>
       <title>obsidian-prism (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/RMvdesi/obsidian-prism</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=obsidian-prism</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Optical UI suite for Google Antigravity Desktop featuring WebGL2 prism themes, damped-spring motion, a 512K context vial, reasoning slider, and pixel mascots. | Exclusivity: Targets Google Antigravity Desktop's workbench DOM, plugin.json sidecars, and reasoning level controls directly. | Stars: 6,186 | Health: 100/100</description>
+      <description>Optical UI suite for Google Antigravity Desktop featuring WebGL2 prism themes, damped-spring motion, a 512K context vial, reasoning slider, and pixel mascots. | Exclusivity: Targets Google Antigravity Desktop's workbench DOM, plugin.json sidecars, and reasoning level controls directly. | Stars: 6,209 | Health: 100/100</description>
     </item>
     <item>
       <title>antigravity2-cn (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/qqxpee/antigravity2-cn</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity2-cn</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Zero-dependency Simplified and Traditional Chinese localization injector for Antigravity 2.0 Desktop using syntax-verified atomic ASAR patching and Shadow DOM code isolation. | Exclusivity: Purpose-built ASAR dynamic bundle injector targeting Antigravity 2.0 Desktop main process menus, Swarm sidecars, and settings UI. | Stars: 4,059 | Health: 100/100</description>
+      <description>Zero-dependency Simplified and Traditional Chinese localization injector for Antigravity 2.0 Desktop using syntax-verified atomic ASAR patching and Shadow DOM code isolation. | Exclusivity: Purpose-built ASAR dynamic bundle injector targeting Antigravity 2.0 Desktop main process menus, Swarm sidecars, and settings UI. | Stars: 4,062 | Health: 100/100</description>
     </item>
     <item>
       <title>antigravity-context-viewer (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/elvisc06/antigravity-context-viewer</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-context-viewer</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Context window and token usage dashboard for Google Antigravity 2.x tracking real-time context budgets, 5h/weekly model quotas, generation speed, and CLI history. | Exclusivity: Built exclusively for Antigravity 2.x Desktop and agy CLI telemetry stores with macOS ElectronAsarIntegrity watch mode. | Stars: 3,605 | Health: 100/100</description>
+      <description>Context window and token usage dashboard for Google Antigravity 2.x tracking real-time context budgets, 5h/weekly model quotas, generation speed, and CLI history. | Exclusivity: Built exclusively for Antigravity 2.x Desktop and agy CLI telemetry stores with macOS ElectronAsarIntegrity watch mode. | Stars: 3,704 | Health: 100/100</description>
     </item>
     <item>
       <title>robotics-antigravity-plugin (Official CLI &amp; SDKs)</title>
@@ -552,7 +552,7 @@
       <link>https://github.com/Lumidarin/agy-capsule</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=agy-capsule</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Inline composer capsule HUD for Google Antigravity Desktop and Antigravity IDE displaying live context usage, model quotas, cache hit status, and generation speed. | Exclusivity: Injects hoverable telemetry capsules directly into the Antigravity Desktop composer bar and ships a dedicated agy-capsule-ide extension. | Stars: 571 | Health: 97/100</description>
+      <description>Inline composer capsule HUD for Google Antigravity Desktop and Antigravity IDE displaying live context usage, model quotas, cache hit status, and generation speed. | Exclusivity: Injects hoverable telemetry capsules directly into the Antigravity Desktop composer bar and ships a dedicated agy-capsule-ide extension. | Stars: 572 | Health: 97/100</description>
     </item>
     <item>
       <title>antigravity-rtl (Plugins, UI &amp; Telemetry Extensions)</title>
@@ -566,7 +566,7 @@
       <link>https://github.com/zou172866/Antigravity-agy-dart</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-agy-dart</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Native Google Antigravity plugin combining automatic KV prompt-cache warm-up, SQLite FTS5 context compression, live context metering, and crashed session recovery. | Exclusivity: Built exclusively on Antigravity's plugin.json, lifecycle hooks, MCP server, and sidecar specifications. | Stars: 441 | Health: 93/100</description>
+      <description>Native Google Antigravity plugin combining automatic KV prompt-cache warm-up, SQLite FTS5 context compression, live context metering, and crashed session recovery. | Exclusivity: Built exclusively on Antigravity's plugin.json, lifecycle hooks, MCP server, and sidecar specifications. | Stars: 442 | Health: 93/100</description>
     </item>
     <item>
       <title>agy-switch (Multi-Account &amp; System Runtime)</title>
@@ -608,7 +608,7 @@
       <link>https://github.com/zacbemis/pi-antigravity-acp-provider</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=pi-antigravity-acp-provider</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>First-class Agent Client Protocol (`agy acp`) provider extension bridging Google Antigravity CLI sessions and models natively into the Pi coding agent. | Exclusivity: Communicates strictly with Google Antigravity's official agy acp server without reverse-engineered OAuth endpoints. | Stars: 153 | Health: 93/100</description>
+      <description>First-class Agent Client Protocol (`agy acp`) provider extension bridging Google Antigravity CLI sessions and models natively into the Pi coding agent. | Exclusivity: Communicates strictly with Google Antigravity's official agy acp server without reverse-engineered OAuth endpoints. | Stars: 152 | Health: 93/100</description>
     </item>
     <item>
       <title>paseo-agy-acp (ACP Clients &amp; Protocol Gateways)</title>
@@ -629,35 +629,35 @@
       <link>https://github.com/TheSmallHanCat/flow2api</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=flow2api</guid>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>OpenAI and Gemini compatible API gateway for Google Flow (Veo 3.1, Nano Banana, and Omni) featuring multi-account pooling, automatic cookie refresh, and proxy support. | Exclusivity: Companion Google AI Pro/Ultra media gateway exposing Google Flow image and video generation alongside Antigravity workflows over OpenAI/Gemini APIs. | Stars: 3,298 | Health: 96/100</description>
+      <description>OpenAI and Gemini compatible API gateway for Google Flow (Veo 3.1, Nano Banana, and Omni) featuring multi-account pooling, automatic cookie refresh, and proxy support. | Exclusivity: Companion Google AI Pro/Ultra media gateway exposing Google Flow image and video generation alongside Antigravity workflows over OpenAI/Gemini APIs. | Stars: 3,301 | Health: 96/100</description>
     </item>
     <item>
       <title>Antigravity-Chinese-Localization (Plugins, UI &amp; Telemetry Extensions)</title>
       <link>https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-chinese-localization</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>MIT-licensed one-click Chinese localization toolkit and UI translation patch tailored for Google Antigravity IDE. | Exclusivity: Targets Antigravity IDE's bundled UI string tables and resource packages exclusively. | Stars: 8,074 | Health: 100/100</description>
+      <description>MIT-licensed one-click Chinese localization toolkit and UI translation patch tailored for Google Antigravity IDE. | Exclusivity: Targets Antigravity IDE's bundled UI string tables and resource packages exclusively. | Stars: 8,109 | Health: 100/100</description>
     </item>
     <item>
       <title>antigravity-proxy (Multi-Account &amp; System Runtime)</title>
       <link>https://github.com/yuaotian/antigravity-proxy</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-proxy</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Transparent Windows DLL-injection proxy utility that routes Antigravity process traffic through SOCKS5/HTTP proxies without requiring TUN mode. | Exclusivity: Targets Antigravity's Windows child processes (including language server binaries) that ignore system proxy settings. | Stars: 6,988 | Health: 93/100</description>
+      <description>Transparent Windows DLL-injection proxy utility that routes Antigravity process traffic through SOCKS5/HTTP proxies without requiring TUN mode. | Exclusivity: Targets Antigravity's Windows child processes (including language server binaries) that ignore system proxy settings. | Stars: 6,990 | Health: 93/100</description>
     </item>
     <item>
       <title>antigravity-sdk-python (Official CLI &amp; SDKs)</title>
       <link>https://github.com/google-antigravity/antigravity-sdk-python</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-sdk-python</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Official Apache-2.0 Python SDK for building programmatic AI agents and workflows powered directly by Google Antigravity. | Exclusivity: Official Python client library purpose-built for Google Antigravity's agent runtime. | Stars: 4,728 | Health: 91/100</description>
+      <description>Official Apache-2.0 Python SDK for building programmatic AI agents and workflows powered directly by Google Antigravity. | Exclusivity: Official Python client library purpose-built for Google Antigravity's agent runtime. | Stars: 4,736 | Health: 91/100</description>
     </item>
     <item>
       <title>antigravity-cli (Official CLI &amp; SDKs)</title>
       <link>https://github.com/google-antigravity/antigravity-cli</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-cli</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Official Antigravity CLI (`agy`) bringing the reasoning, execution, and orchestration capabilities of the Antigravity agent harness directly into the terminal. | Exclusivity: First-party official CLI harness for Google Antigravity (`agy` and `agy acp`). | Stars: 3,882 | Health: 84/100</description>
+      <description>Official Antigravity CLI (`agy`) bringing the reasoning, execution, and orchestration capabilities of the Antigravity agent harness directly into the terminal. | Exclusivity: First-party official CLI harness for Google Antigravity (`agy` and `agy acp`). | Stars: 3,887 | Health: 84/100</description>
     </item>
     <item>
       <title>AntigravityManager (Multi-Account &amp; System Runtime)</title>
@@ -671,7 +671,7 @@
       <link>https://github.com/n2ns/antigravity-panel</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-panel</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Quota monitor and cache manager for Google Antigravity IDE tracking Gemini, Claude, and GPT limits with usage trend analytics. | Exclusivity: Reads Google Antigravity IDE local quota telemetry and cache directories directly. | Stars: 985 | Health: 97/100</description>
+      <description>Quota monitor and cache manager for Google Antigravity IDE tracking Gemini, Claude, and GPT limits with usage trend analytics. | Exclusivity: Reads Google Antigravity IDE local quota telemetry and cache directories directly. | Stars: 984 | Health: 97/100</description>
     </item>
     <item>
       <title>ACP-Ant (ACP Clients &amp; Protocol Gateways)</title>
@@ -685,7 +685,7 @@
       <link>https://github.com/lbjlaq/Antigravity-Manager</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-manager</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Native desktop account manager and one-click switcher for Antigravity built with Tauri v2 (Rust) and React. | Exclusivity: Targets Antigravity's local profile, authentication state, and account switching workflow natively. | Stars: 35,843 | Health: 93/100</description>
+      <description>Native desktop account manager and one-click switcher for Antigravity built with Tauri v2 (Rust) and React. | Exclusivity: Targets Antigravity's local profile, authentication state, and account switching workflow natively. | Stars: 35,852 | Health: 93/100</description>
     </item>
     <item>
       <title>vscode-antigravity-cockpit (Plugins, UI &amp; Telemetry Extensions)</title>

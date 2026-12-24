@@ -10,33 +10,33 @@
 
 | Tool | Status | Score | Stars | Language | License | Release | Platforms |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| [antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | `HEALTHY` | **91** | 4,728 | Python | Apache-2.0 | - | Cross-Platform |
-| [antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | `HEALTHY` | **84** | 3,882 | - | - | `1.6.3` | Windows, macOS, Linux |
+| [antigravity-sdk-python](https://github.com/google-antigravity/antigravity-sdk-python) | `HEALTHY` | **91** | 4,736 | Python | Apache-2.0 | - | Cross-Platform |
+| [antigravity-cli](https://github.com/google-antigravity/antigravity-cli) | `HEALTHY` | **84** | 3,887 | - | - | `1.6.4` | Windows, macOS, Linux |
 | [robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | `HEALTHY` | **97** | 620 | Python | Apache-2.0 | - | Linux, macOS, Cross-Platform |
 
 ## 🔌 ACP Clients & Protocol Gateways
 
 | Tool | Status | Score | Stars | Language | License | Release | Platforms |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) | `HEALTHY` | **100** | 72,172 | Dart | AGPL-3.0 | `v2.3.3` | Mobile, Windows, macOS, Linux |
-| [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | `HEALTHY` | **100** | 61,199 | Go | MIT | `v8.1.37` | Cross-Platform |
-| [9router](https://github.com/decolua/9router) | `HEALTHY` | **100** | 33,639 | JavaScript | MIT | `v0.5.35` | Cross-Platform, Web |
-| [opencode-antigravity-auth](https://github.com/NoeFabris/opencode-antigravity-auth) | `HEALTHY` | **91** | 11,177 | TypeScript | MIT | `v2.1.2` | Cross-Platform |
-| [AIClient2API](https://github.com/justlovemaki/AIClient2API) | `HEALTHY` | **97** | 9,059 | JavaScript | GPL-3.0 | `v3.8.2` | Cross-Platform, Web |
-| [Coucou](https://github.com/Louis-CFM/coucou) | `HEALTHY` | **100** | 7,740 | Swift | MIT | `v0.10.0` | macOS, Windows, Linux, Mobile |
-| [Agent Switch](https://github.com/sandbox-quantum/switch) | `HEALTHY` | **93** | 5,513 | Python | NOASSERTION | `switch-console-v0.43.0` | Cross-Platform, Web |
-| [antigravity-claude-proxy](https://github.com/badrisnarayanan/antigravity-claude-proxy) | `HEALTHY` | **100** | 4,147 | JavaScript | MIT | `v3.2.4` | Cross-Platform |
-| [flow2api](https://github.com/TheSmallHanCat/flow2api) | `HEALTHY` | **96** | 3,298 | Python | MIT | - | Cross-Platform, Web |
+| [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) | `HEALTHY` | **100** | 73,671 | Dart | AGPL-3.0 | `v2.3.3` | Mobile, Windows, macOS, Linux |
+| [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) | `HEALTHY` | **100** | 61,221 | Go | MIT | `v8.1.37` | Cross-Platform |
+| [9router](https://github.com/decolua/9router) | `HEALTHY` | **100** | 33,641 | JavaScript | MIT | `v0.5.35` | Cross-Platform, Web |
+| [opencode-antigravity-auth](https://github.com/NoeFabris/opencode-antigravity-auth) | `HEALTHY` | **91** | 11,176 | TypeScript | MIT | `v2.1.2` | Cross-Platform |
+| [AIClient2API](https://github.com/justlovemaki/AIClient2API) | `HEALTHY` | **97** | 9,060 | JavaScript | GPL-3.0 | `v3.8.2` | Cross-Platform, Web |
+| [Coucou](https://github.com/Louis-CFM/coucou) | `HEALTHY` | **100** | 7,742 | Swift | MIT | `v0.10.0` | macOS, Windows, Linux, Mobile |
+| [Agent Switch](https://github.com/sandbox-quantum/switch) | `HEALTHY` | **93** | 5,517 | Python | NOASSERTION | `switch-console-v0.43.0` | Cross-Platform, Web |
+| [antigravity-claude-proxy](https://github.com/badrisnarayanan/antigravity-claude-proxy) | `HEALTHY` | **100** | 4,148 | JavaScript | MIT | `v3.2.4` | Cross-Platform |
+| [flow2api](https://github.com/TheSmallHanCat/flow2api) | `HEALTHY` | **96** | 3,301 | Python | MIT | - | Cross-Platform, Web |
 | [agy-staff](https://github.com/keli-wen/agy-staff) | `HEALTHY` | **97** | 983 | JavaScript | MIT | `v0.9.5` | Cross-Platform |
 | [Claw Orchestrator](https://github.com/Enderfga/claw-orchestrator) | `HEALTHY` | **97** | 676 | TypeScript | MIT | `v8.16.0` | Cross-Platform |
-| [Antigravity for Android](https://github.com/werdio325-png/antigravity-android) | `HEALTHY` | **88** | 500 | JavaScript | Apache-2.0 | `v2.4.1` | Mobile |
+| [Antigravity for Android](https://github.com/werdio325-png/antigravity-android) | `HEALTHY` | **88** | 503 | JavaScript | Apache-2.0 | `v2.4.1` | Mobile |
 | [Vibex](https://github.com/vibex-ai/vibex) | `HEALTHY` | **93** | 407 | Rust | AGPL-3.0 | `v0.2.0` | Windows, macOS, Linux, Mobile |
-| [dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) | `HEALTHY` | **86** | 359 | TypeScript | NOASSERTION | `v0.6.196` | Cross-Platform |
-| [AGY-BYOM](https://github.com/minhdevtry/agy-byom) | `HEALTHY` | **93** | 283 | Go | MIT | `v1.5.13` | Windows, macOS, Linux |
+| [dsh-agy-link](https://github.com/amlyczz/dsh-agy-link) | `HEALTHY` | **86** | 359 | TypeScript | NOASSERTION | `v0.6.197` | Cross-Platform |
+| [AGY-BYOM](https://github.com/minhdevtry/agy-byom) | `HEALTHY` | **93** | 289 | Go | MIT | `v1.5.13` | Windows, macOS, Linux |
 | [Antigravity Link](https://github.com/cafeTechne/antigravity-link-extension) | `HEALTHY` | **93** | 231 | TypeScript | MIT | `v1.1.4` | VS Code, Antigravity IDE, Mobile |
+| [Verre](https://github.com/EveningStudy/verre) | `HEALTHY` | **93** | 225 | Rust | MIT | `v0.8.6` | Windows, macOS, Linux, Mobile |
 | [porta](https://github.com/L1M80/porta) | `HEALTHY` | **93** | 225 | TypeScript | MIT | `v0.16.4` | Cross-Platform, Mobile, Web |
-| [Verre](https://github.com/EveningStudy/verre) | `HEALTHY` | **93** | 221 | Rust | MIT | `v0.8.6` | Windows, macOS, Linux, Mobile |
-| [pi-antigravity-acp-provider](https://github.com/zacbemis/pi-antigravity-acp-provider) | `HEALTHY` | **93** | 153 | TypeScript | MIT | `v0.1.27` | Cross-Platform |
+| [pi-antigravity-acp-provider](https://github.com/zacbemis/pi-antigravity-acp-provider) | `HEALTHY` | **93** | 152 | TypeScript | MIT | `v0.1.27` | Cross-Platform |
 | [Wanda](https://github.com/robbin/wanda) | `HEALTHY` | **93** | 140 | TypeScript | MIT | `v3.3.0` | Cross-Platform |
 | [ACP-Ant](https://github.com/czg86389-hub/ACP-Ant) | `HEALTHY` | **90** | 132 | Python | MIT | `v1.5.9` | Cross-Platform |
 | [antigravity-acp](https://github.com/shubzkothekar/antigravity-acp) | `HEALTHY` | **76** | 96 | TypeScript | MIT | `v1.2.0` | Cross-Platform |
@@ -44,8 +44,8 @@
 | [liftgate](https://github.com/acking-you/liftgate) | `HEALTHY` | **89** | 83 | Rust | Apache-2.0 | `v0.3.61` | Windows, macOS, Linux |
 | [paseo-agy-acp](https://github.com/tiezbro/paseo-agy-acp) | `HEALTHY` | **93** | 80 | TypeScript | Apache-2.0 | `v3.1.0` | Cross-Platform |
 | [agy-bridge](https://github.com/sshahzaiib/agy-bridge) | `HEALTHY` | **84** | 76 | TypeScript | MIT | `v0.5.1` | Cross-Platform |
+| [paseo-antigravity](https://github.com/robbin/paseo-antigravity) | `HEALTHY` | **93** | 75 | TypeScript | Apache-2.0 | `v0.17.0` | macOS, Linux |
 | [agy-bot](https://github.com/JerryXiong/agy-bot) | `HEALTHY` | **93** | 75 | JavaScript | MIT | `v0.4.0` | macOS, Linux, Windows, Mobile, Web |
-| [paseo-antigravity](https://github.com/robbin/paseo-antigravity) | `HEALTHY` | **93** | 74 | TypeScript | Apache-2.0 | `v0.17.0` | macOS, Linux |
 | [Zusia](https://github.com/firekern/zusia) | `HEALTHY` | **93** | 53 | JavaScript | MIT | `v1.9.2` | Windows, macOS, Linux |
 | [agy-gyro](https://github.com/topjohnwu/agy-gyro) | `HEALTHY` | **89** | 51 | Rust | MIT | `0.2.4` | Windows, macOS, Linux |
 
@@ -53,19 +53,19 @@
 
 | Tool | Status | Score | Stars | Language | License | Release | Platforms |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | `HEALTHY` | **93** | 35,843 | Rust | NOASSERTION | `v5.0.8` | Windows, macOS, Linux |
-| [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools) | `HEALTHY` | **88** | 22,521 | Rust | - | `v1.6.8` | Windows, macOS, Linux |
-| [antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) | `HEALTHY` | **93** | 6,988 | JavaScript | NOASSERTION | `v2.6.23` | Windows, Antigravity IDE |
-| [AntigravityManager](https://github.com/Draculabo/AntigravityManager) | `HEALTHY` | **90** | 2,720 | TypeScript | NOASSERTION | `v0.37.0` | Windows, macOS, Linux |
-| [AI Unlocker (confeden/Antigravity)](https://github.com/confeden/Antigravity) | `HEALTHY` | **86** | 2,459 | Rust | NOASSERTION | `v2.42.0.5` | Windows, macOS, Linux |
-| [Open AG Patcher](https://github.com/trustybird/AvenCores-open-antigravity-patcher) | `HEALTHY` | **70** | 2,189 | Python | GPL-3.0 | `1.3.8` | Windows, macOS, Linux |
+| [Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) | `HEALTHY` | **93** | 35,852 | Rust | NOASSERTION | `v5.0.8` | Windows, macOS, Linux |
+| [Cockpit Tools](https://github.com/jlcodes99/cockpit-tools) | `HEALTHY` | **88** | 22,563 | Rust | - | `v1.6.8` | Windows, macOS, Linux |
+| [antigravity-proxy](https://github.com/yuaotian/antigravity-proxy) | `HEALTHY` | **93** | 6,990 | JavaScript | NOASSERTION | `v2.6.24` | Windows, Antigravity IDE |
+| [AntigravityManager](https://github.com/Draculabo/AntigravityManager) | `HEALTHY` | **90** | 2,720 | TypeScript | NOASSERTION | `v0.38.0` | Windows, macOS, Linux |
+| [AI Unlocker (confeden/Antigravity)](https://github.com/confeden/Antigravity) | `HEALTHY` | **86** | 2,465 | Rust | NOASSERTION | `v2.43.0` | Windows, macOS, Linux |
+| [Open AG Patcher](https://github.com/trustybird/AvenCores-open-antigravity-patcher) | `HEALTHY` | **70** | 2,193 | Python | GPL-3.0 | `1.3.8` | Windows, macOS, Linux |
 | [loysger/Antigravity](https://github.com/loysger/Antigravity) | `HEALTHY` | **97** | 1,233 | Rust | MIT | `v1.0.84` | Windows, macOS, Linux |
-| [antigravity-hakimi](https://github.com/cli117/antigravity-hakimi) | `HEALTHY` | **81** | 963 | JavaScript | - | - | macOS, Linux |
-| [AGY Lab](https://github.com/Fanch-hui/agy-lab) | `HEALTHY` | **97** | 937 | JavaScript | MIT | `v1.4.0` | Windows, macOS, Linux |
-| [Antigravity Cleaner](https://github.com/dalroot/antigravity-cleaner) | `HEALTHY` | **97** | 869 | Go | Apache-2.0 | `v5.7.1` | Windows, macOS, Linux |
-| [agy-manager (eligibility-antigravity-patcher)](https://github.com/QNIX-Dev/eligibility-antigravity-patcher) | `HEALTHY` | **97** | 805 | Python | MIT | - | Windows, macOS, Linux |
-| [Antigravity Bypass Russia](https://github.com/vezlin1/antigravity-bypass-russia) | `HEALTHY` | **97** | 691 | Rust | MIT | `v3.2.2` | Windows, macOS, Linux |
-| [AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) | `HEALTHY` | **93** | 445 | JavaScript | MIT | - | Windows, macOS, Linux, VS Code |
+| [antigravity-hakimi](https://github.com/cli117/antigravity-hakimi) | `HEALTHY` | **81** | 964 | JavaScript | - | - | macOS, Linux |
+| [AGY Lab](https://github.com/Fanch-hui/agy-lab) | `HEALTHY` | **97** | 944 | JavaScript | MIT | `v1.4.0` | Windows, macOS, Linux |
+| [Antigravity Cleaner](https://github.com/dalroot/antigravity-cleaner) | `HEALTHY` | **97** | 871 | Go | Apache-2.0 | `v5.7.1` | Windows, macOS, Linux |
+| [agy-manager (eligibility-antigravity-patcher)](https://github.com/QNIX-Dev/eligibility-antigravity-patcher) | `HEALTHY` | **97** | 807 | Python | MIT | - | Windows, macOS, Linux |
+| [Antigravity Bypass Russia](https://github.com/vezlin1/antigravity-bypass-russia) | `HEALTHY` | **97** | 693 | Rust | MIT | `v3.2.2` | Windows, macOS, Linux |
+| [AntiGravity-Unlocked](https://github.com/iliaoke/AntiGravity-Unlocked) | `HEALTHY` | **93** | 447 | JavaScript | MIT | - | Windows, macOS, Linux, VS Code |
 | [ParaGravity](https://github.com/edison-land/paragravity) | `HEALTHY` | **76** | 421 | Python | MIT | `v1.2.0` | macOS, Windows |
 | [agy-switch](https://github.com/anglee0323/agy-switch) | `HEALTHY` | **82** | 324 | Rust | NOASSERTION | `v4.10.20` | Windows, macOS, Linux, VS Code, Antigravity IDE |
 | [agy-auth](https://github.com/fikrilal/agy-auth) | `HEALTHY` | **93** | 170 | Go | MIT | `v0.5.6` | Windows, macOS, Linux |
@@ -78,44 +78,44 @@
 
 | Tool | Status | Score | Stars | Language | License | Release | Platforms |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| [CodeGraph](https://github.com/colbymchenry/codegraph) | `HEALTHY` | **96** | 80,983 | TypeScript | MIT | `v1.6.7` | Cross-Platform, Antigravity IDE |
-| [wshobson/agents](https://github.com/wshobson/agents) | `HEALTHY` | **100** | 44,073 | Python | MIT | - | Cross-Platform |
-| [ARTEMIS](https://github.com/google/artemis) | `HEALTHY` | **83** | 19,460 | Python | Apache-2.0 | - | Cross-Platform, Mobile, Antigravity IDE |
-| [pstack](https://github.com/backnotprop/pstack) | `HEALTHY` | **100** | 9,008 | TypeScript | MIT | - | Cross-Platform |
-| [Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) | `HEALTHY` | **100** | 8,074 | JavaScript | MIT | `v2.43.0` | Windows, macOS, Linux, Antigravity IDE |
-| [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | `HEALTHY` | **100** | 7,299 | JavaScript | MIT | `v2.20.20` | Windows, macOS, Linux |
-| [agy-fast](https://github.com/INK-Q/agy-fast) | `HEALTHY` | **100** | 6,248 | TypeScript | MIT | `v0.4.0` | Windows, macOS, Linux, Antigravity IDE |
-| [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | `HEALTHY` | **100** | 6,186 | JavaScript | GPL-3.0 | `v1.1.2` | Windows, macOS |
-| [open-pstack (pstack-claude)](https://github.com/michael-denyer/pstack-claude) | `HEALTHY` | **100** | 5,825 | JavaScript | MIT | `v1.0.1` | Cross-Platform |
+| [CodeGraph](https://github.com/colbymchenry/codegraph) | `HEALTHY` | **96** | 81,004 | TypeScript | MIT | `v1.6.7` | Cross-Platform, Antigravity IDE |
+| [wshobson/agents](https://github.com/wshobson/agents) | `HEALTHY` | **100** | 44,078 | Python | MIT | - | Cross-Platform |
+| [ARTEMIS](https://github.com/google/artemis) | `HEALTHY` | **83** | 19,468 | Python | Apache-2.0 | - | Cross-Platform, Mobile, Antigravity IDE |
+| [pstack](https://github.com/backnotprop/pstack) | `HEALTHY` | **100** | 9,062 | TypeScript | MIT | - | Cross-Platform |
+| [Antigravity-Chinese-Localization](https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization) | `HEALTHY` | **100** | 8,109 | JavaScript | MIT | `v2.43.1` | Windows, macOS, Linux, Antigravity IDE |
+| [agy-powertools](https://github.com/WhiteBr1ck/agy-powertools) | `HEALTHY` | **100** | 7,332 | JavaScript | MIT | `v2.20.21` | Windows, macOS, Linux |
+| [agy-fast](https://github.com/INK-Q/agy-fast) | `HEALTHY` | **100** | 6,265 | TypeScript | MIT | `v0.4.0` | Windows, macOS, Linux, Antigravity IDE |
+| [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) | `HEALTHY` | **100** | 6,209 | JavaScript | GPL-3.0 | `v1.1.2` | Windows, macOS |
+| [open-pstack (pstack-claude)](https://github.com/michael-denyer/pstack-claude) | `HEALTHY` | **100** | 5,832 | JavaScript | MIT | `v1.0.2` | Cross-Platform |
 | [vscode-antigravity-cockpit](https://github.com/jlcodes99/vscode-antigravity-cockpit) | `HEALTHY` | **87** | 4,884 | TypeScript | MIT | `v2.1.53` | VS Code, Antigravity IDE |
-| [antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `HEALTHY` | **100** | 4,059 | JavaScript | MIT | `v2.43.0_001` | Windows, macOS, Linux |
-| [antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer) | `HEALTHY` | **100** | 3,605 | JavaScript | MIT | `v1.1.17` | Windows, macOS, Linux |
-| [Antigravity-Hans](https://github.com/yuexps/Antigravity-Hans) | `HEALTHY` | **85** | 1,803 | JavaScript | - | `v0.6.1` | Windows, macOS, Linux, Antigravity IDE |
-| [Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) | `HEALTHY` | **90** | 1,679 | JavaScript | NOASSERTION | `v3.5.4` | Windows |
-| [Antigravity Usage & Speed Monitor](https://github.com/yuhuan-dev/antigravity-usage-monitor) | `HEALTHY` | **97** | 1,362 | JavaScript | GPL-3.0 | `v1.6.6` | Windows, macOS, Linux, VS Code, Antigravity IDE |
-| [chuanban-antigravity-theme-patch](https://github.com/Anarcadia/chuanban-antigravity-theme-patch) | `HEALTHY` | **93** | 1,248 | JavaScript | MIT | `v6.3.21` | Windows, macOS, Linux |
-| [opencode-quota](https://github.com/slkiser/opencode-quota) | `HEALTHY` | **97** | 1,225 | TypeScript | MIT | `v6.7.0` | Cross-Platform |
-| [antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) | `HEALTHY` | **97** | 1,107 | JavaScript | MIT | `v1.6.4` | Windows, macOS, Linux |
-| [antigravity-panel](https://github.com/n2ns/antigravity-panel) | `HEALTHY` | **97** | 985 | TypeScript | Apache-2.0 | `v2.9.3` | VS Code, Antigravity IDE |
-| [Context Attachment Manager (CAM)](https://github.com/chipfighter/context-attachment-manager) | `HEALTHY` | **97** | 957 | TypeScript | MIT | `v0.20.1` | Cross-Platform |
+| [antigravity2-cn](https://github.com/qqxpee/antigravity2-cn) | `HEALTHY` | **100** | 4,062 | JavaScript | MIT | `v2.43.0_001` | Windows, macOS, Linux |
+| [antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer) | `HEALTHY` | **100** | 3,704 | JavaScript | MIT | `v1.1.22` | Windows, macOS, Linux |
+| [Antigravity-Hans](https://github.com/yuexps/Antigravity-Hans) | `HEALTHY` | **85** | 1,815 | JavaScript | - | `v0.6.1` | Windows, macOS, Linux, Antigravity IDE |
+| [Antigravity-jailbreak](https://github.com/Minglink/Antigravity-jailbreak) | `HEALTHY` | **90** | 1,746 | JavaScript | NOASSERTION | `v3.6.0` | Windows |
+| [Antigravity Usage & Speed Monitor](https://github.com/yuhuan-dev/antigravity-usage-monitor) | `HEALTHY` | **97** | 1,363 | JavaScript | GPL-3.0 | `v1.6.6` | Windows, macOS, Linux, VS Code, Antigravity IDE |
+| [chuanban-antigravity-theme-patch](https://github.com/Anarcadia/chuanban-antigravity-theme-patch) | `HEALTHY` | **93** | 1,245 | JavaScript | MIT | `v6.4.0` | Windows, macOS, Linux |
+| [opencode-quota](https://github.com/slkiser/opencode-quota) | `HEALTHY` | **97** | 1,228 | TypeScript | MIT | `v6.7.0` | Cross-Platform |
+| [antigravity-codex-theme](https://github.com/nkjDSLcvanv/antigravity-codex-theme) | `HEALTHY` | **97** | 1,112 | JavaScript | MIT | `v1.6.5` | Windows, macOS, Linux |
+| [antigravity-panel](https://github.com/n2ns/antigravity-panel) | `HEALTHY` | **97** | 984 | TypeScript | Apache-2.0 | `v2.9.3` | VS Code, Antigravity IDE |
+| [Context Attachment Manager (CAM)](https://github.com/chipfighter/context-attachment-manager) | `HEALTHY` | **97** | 967 | TypeScript | MIT | `v0.20.1` | Cross-Platform |
 | [Antigravity-zh-CN](https://github.com/MIMICTE/Antigravity-zh-CN) | `HEALTHY` | **80** | 741 | Python | MIT | `v2.21.1` | Windows |
-| [antigravity-desktop-cn](https://github.com/Silas-02/antigravity-desktop-cn) | `HEALTHY` | **97** | 668 | JavaScript | MIT | `v2.43.0` | Windows, macOS, Linux |
+| [antigravity-desktop-cn](https://github.com/Silas-02/antigravity-desktop-cn) | `HEALTHY` | **97** | 669 | JavaScript | MIT | `v2.43.0` | Windows, macOS, Linux |
 | [Antigravity BreakArmor](https://github.com/Dgkncn/antigravity-breakarmor) | `HEALTHY` | **78** | 632 | Python | - | `v4.5.0` | Windows, macOS |
-| [agy-capsule](https://github.com/Lumidarin/agy-capsule) | `HEALTHY` | **97** | 571 | JavaScript | MIT | `v1.11.3` | Windows, macOS, Linux, Antigravity IDE |
-| [agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) | `HEALTHY` | **97** | 514 | JavaScript | MIT | `v1.0.38` | Windows, macOS, Linux, Antigravity IDE |
+| [agy-capsule](https://github.com/Lumidarin/agy-capsule) | `HEALTHY` | **97** | 572 | JavaScript | MIT | `v1.11.3` | Windows, macOS, Linux, Antigravity IDE |
+| [agy-context-dashboard](https://github.com/wycocoyu/agy-context-dashboard) | `HEALTHY` | **97** | 515 | JavaScript | MIT | `v1.0.38` | Windows, macOS, Linux, Antigravity IDE |
 | [Craft Flow](https://github.com/ZSeven-W/craft-flow) | `HEALTHY` | **86** | 469 | JavaScript | NOASSERTION | `v0.5.8` | macOS, Windows |
 | [antigravity-rtl](https://github.com/mmnaderi/antigravity-rtl) | `HEALTHY` | **90** | 460 | JavaScript | MIT | `v1.7.0` | Windows, macOS, Linux, Antigravity IDE |
-| [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) | `HEALTHY` | **93** | 441 | JavaScript | MIT | `v1.22.14` | Windows, macOS, Linux, Antigravity IDE |
-| [antigravity-chinese](https://github.com/yiheng8023/antigravity-chinese) | `HEALTHY` | **93** | 364 | JavaScript | MIT | `v3.3.77` | Windows, macOS, Linux, VS Code |
-| [antigrative-dashboard](https://github.com/ATtacK030130/antigrative-dashboard) | `HEALTHY` | **89** | 290 | JavaScript | MIT | `v0.9.32` | Windows, macOS, Linux, Antigravity IDE |
+| [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) | `HEALTHY` | **93** | 442 | JavaScript | MIT | `v1.22.14` | Windows, macOS, Linux, Antigravity IDE |
+| [antigravity-chinese](https://github.com/yiheng8023/antigravity-chinese) | `HEALTHY` | **93** | 363 | JavaScript | MIT | `v3.3.77` | Windows, macOS, Linux, VS Code |
+| [antigrative-dashboard](https://github.com/ATtacK030130/antigrative-dashboard) | `HEALTHY` | **89** | 288 | JavaScript | MIT | `v0.9.32` | Windows, macOS, Linux, Antigravity IDE |
 | [antigravity-langpack](https://github.com/CHANPAJN/antigravity-langpack) | `HEALTHY` | **93** | 261 | JavaScript | MIT | `v1.14.0` | Windows, macOS, Linux, Antigravity IDE, VS Code |
 | [agy-max](https://github.com/wangbingnan136/agy-max) | `HEALTHY` | **93** | 259 | JavaScript | MIT | `v1.6.7` | Windows, macOS, Linux |
-| [agy-beautify](https://github.com/hongyanmo/agy-beautify) | `HEALTHY` | **93** | 254 | JavaScript | MIT | `v2.3.4` | Windows, macOS, Linux |
-| [antigravity-plugin-context-mode](https://github.com/Domush/antigravity-plugin-context-mode) | `HEALTHY` | **93** | 241 | JavaScript | MIT | `v2.2.2` | Windows, macOS, Linux |
-| [AGY Console (agy-monitor)](https://github.com/aishadiaodeqishui/agy-monitor) | `HEALTHY` | **93** | 228 | JavaScript | MIT | `v1.6.5` | Windows, macOS, Linux |
-| [qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) | `HEALTHY` | **90** | 219 | TypeScript | MIT | `v0.1.1` | Windows, macOS, Linux |
-| [agy-family](https://github.com/xy-tuoren/agy-family) | `HEALTHY` | **93** | 210 | JavaScript | MIT | `v0.7.24` | Windows, macOS, Linux, Web |
-| [Hagemi Pet for Antigravity](https://github.com/KCFindstr/hagemi-pet-agy) | `HEALTHY` | **76** | 193 | JavaScript | NOASSERTION | `v0.2.10` | Windows, macOS, Linux |
+| [agy-beautify](https://github.com/hongyanmo/agy-beautify) | `HEALTHY` | **93** | 255 | JavaScript | MIT | `v2.3.4` | Windows, macOS, Linux |
+| [antigravity-plugin-context-mode](https://github.com/Domush/antigravity-plugin-context-mode) | `HEALTHY` | **93** | 240 | JavaScript | MIT | `v2.2.2` | Windows, macOS, Linux |
+| [AGY Console (agy-monitor)](https://github.com/aishadiaodeqishui/agy-monitor) | `HEALTHY` | **93** | 229 | JavaScript | MIT | `v1.6.5` | Windows, macOS, Linux |
+| [qiaomu-ui-learn-agy](https://github.com/joeseesun/qiaomu-ui-learn-agy) | `HEALTHY` | **90** | 220 | TypeScript | MIT | `v0.1.1` | Windows, macOS, Linux |
+| [agy-family](https://github.com/xy-tuoren/agy-family) | `HEALTHY` | **93** | 214 | JavaScript | MIT | `v0.7.24` | Windows, macOS, Linux, Web |
+| [Hagemi Pet for Antigravity](https://github.com/KCFindstr/hagemi-pet-agy) | `HEALTHY` | **76** | 195 | JavaScript | NOASSERTION | `v0.2.10` | Windows, macOS, Linux |
 | [AGY Claude Style](https://github.com/0DNANCY/agy-claude-style) | `HEALTHY` | **83** | 163 | JavaScript | MIT | `v5.0.2` | Windows, macOS, Linux |
 | [agy-powerline](https://github.com/wassim-azi/agy-powerline) | `HEALTHY` | **93** | 162 | JavaScript | MIT | `v3.2.0` | Windows, macOS, Linux |
 | [agystack](https://github.com/jtaroreh/agystack) | `HEALTHY` | **93** | 160 | Python | MIT | `v0.16.0` | Windows, macOS, Linux |
