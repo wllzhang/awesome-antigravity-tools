@@ -1,0 +1,24 @@
+{
+  "id": "zusia",
+  "name": "Zusia",
+  "repo": "firekern/zusia",
+  "url": "https://github.com/firekern/zusia",
+  "category": "acp-protocol-gateways",
+  "description_en": "Zotero 7-11 study assistant plugin connecting PDF reading sessions directly to Google Antigravity (agy), Claude Code, Codex, ACP agents, or local models.",
+  "description_zh": "面向 Zotero 7–11 的文献研读插件，将 PDF 阅读上下文直接接入 Google Antigravity（agy）、Claude Code、Codex、任意 ACP 代理或本地模型。",
+  "exclusivity_reason_en": "Implements a dedicated agy backend (stream-json parsing, page-budgeted prompts, and background memory jobs) alongside ACP client support.",
+  "exclusivity_reason_zh": "内置专属 agy 后端（stream-json 解析、页预算提示构建与后台记忆任务）及标准 ACP 客户端协议。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "JavaScript",
+    "ACP",
+    "Zotero",
+    "Research"
+  ],
+  "install_hint": "Download zusia.xpi from GitHub Releases and install via Zotero Tools -> Plugins",
+  "added_at": "2026-12-24"
+}

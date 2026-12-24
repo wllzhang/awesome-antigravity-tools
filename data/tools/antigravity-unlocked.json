@@ -1,0 +1,25 @@
+{
+  "id": "antigravity-unlocked",
+  "name": "AntiGravity-Unlocked",
+  "repo": "iliaoke/AntiGravity-Unlocked",
+  "url": "https://github.com/iliaoke/AntiGravity-Unlocked",
+  "category": "accounts-system-ops",
+  "description_en": "Zero-dependency Node.js region restriction unlocker for Google Antigravity across Desktop, agy CLI, VS Code extension, and Remote SSH or WSL2 backends.",
+  "description_zh": "零依赖 Node.js 跨平台 Google Antigravity 地区限制解锁工具，覆盖桌面端独立副本、agy CLI、VS Code 扩展及 Remote SSH / WSL2 后端。",
+  "exclusivity_reason_en": "Targets Antigravity PE32+, Mach-O, and ELF64 binaries plus VS Code extension region-eligibility checks with background auto-repair.",
+  "exclusivity_reason_zh": "直接面向 Antigravity 的 PE32+/Mach-O/ELF64 二进制与 VS Code 扩展地区资格校验并提供后台自动修复。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "VS Code"
+  ],
+  "tags": [
+    "JavaScript",
+    "CLI",
+    "Patch",
+    "Cross-Platform"
+  ],
+  "install_hint": "Requires Node.js >=18.18.0; clone and run node unlock.js unlock --create-shortcut",
+  "added_at": "2026-12-24"
+}

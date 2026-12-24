@@ -1,8 +1,8 @@
 {
   "id": "antigravity-context-viewer",
   "name": "antigravity-context-viewer",
-  "repo": "elviscjn-cjn/antigravity-context-viewer",
-  "url": "https://github.com/elviscjn-cjn/antigravity-context-viewer",
+  "repo": "elvisc06/antigravity-context-viewer",
+  "url": "https://github.com/elvisc06/antigravity-context-viewer",
   "category": "plugins-ui-extensions",
   "description_en": "Context window and token usage dashboard for Google Antigravity 2.x tracking real-time context budgets, 5h/weekly model quotas, generation speed, and CLI history.",
   "description_zh": "面向 Google Antigravity 2.x 的对话上下文与用量看板，支持实时上下文预算、5h/周模型额度圆环、生成速度与桌面/CLI 历史统计。",

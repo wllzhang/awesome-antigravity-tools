@@ -1,0 +1,25 @@
+{
+  "id": "agy-fast-rs",
+  "name": "agy-fast-rs",
+  "repo": "PyModel/agy-fast-rs",
+  "url": "https://github.com/PyModel/agy-fast-rs",
+  "category": "plugins-ui-extensions",
+  "description_en": "Single-binary pure-Rust MCP server and Antigravity plugin batching searches, symbol outlines, line slices, multi-hunk edits, and checks without Node.js.",
+  "description_zh": "纯 Rust 单二进制 MCP 服务器与 Google Antigravity 插件，批量执行搜索、符号大纲、切片读取、多处原子编辑与检查且无需 Node.js。",
+  "exclusivity_reason_en": "Ships a self-contained Google Antigravity plugin (plugin.json, hooks.json, mcp_config.json) reimplementing agy-fast in Rust.",
+  "exclusivity_reason_zh": "提供自包含 Google Antigravity 原生插件（plugin.json、hooks.json、mcp_config.json），以纯 Rust 重写 agy-fast 加速链路。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Antigravity IDE"
+  ],
+  "tags": [
+    "Rust",
+    "MCP",
+    "Plugin",
+    "Performance"
+  ],
+  "install_hint": "Install prebuilt release binary and Antigravity plugin per docs/INSTALL_AND_INTEGRATION.md",
+  "added_at": "2026-12-24"
+}

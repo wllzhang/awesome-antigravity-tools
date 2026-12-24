@@ -1,0 +1,26 @@
+{
+  "id": "dsh-go",
+  "name": "DSH Go",
+  "repo": "ccch1mneyyy/dsh-Go",
+  "url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "category": "acp-protocol-gateways",
+  "description_en": "Cross-platform mobile and desktop coding-agent client connecting to Google Antigravity, Claude Code, Codex, DeepSeek Harness, and custom ACP agents locally or remotely.",
+  "description_zh": "跨平台移动端与桌面端编码代理客户端，支持本机运行或远程连接 Google Antigravity、Claude Code、Codex、DeepSeek Harness 及自定义 ACP 代理。",
+  "exclusivity_reason_en": "Bundles dedicated ACP host and bridge integrations for Google Antigravity (`agy`) alongside native mobile and desktop UI marks.",
+  "exclusivity_reason_zh": "内置面向 Google Antigravity（`agy`）的专属 ACP Host 与 Bridge 适配器及原生客户端界面支持。",
+  "platforms": [
+    "Mobile",
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "Dart",
+    "Mobile",
+    "ACP",
+    "Multi-Agent",
+    "Remote"
+  ],
+  "install_hint": "Install Android/desktop release binary from GitHub Releases or build via Flutter per README",
+  "added_at": "2026-12-24"
+}

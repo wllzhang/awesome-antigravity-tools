@@ -483,6 +483,32 @@
       "added_at": "2026-12-17"
     },
     {
+      "id": "dsh-go",
+      "name": "DSH Go",
+      "repo": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "category": "acp-protocol-gateways",
+      "description_en": "Cross-platform mobile and desktop coding-agent client connecting to Google Antigravity, Claude Code, Codex, DeepSeek Harness, and custom ACP agents locally or remotely.",
+      "description_zh": "跨平台移动端与桌面端编码代理客户端，支持本机运行或远程连接 Google Antigravity、Claude Code、Codex、DeepSeek Harness 及自定义 ACP 代理。",
+      "exclusivity_reason_en": "Bundles dedicated ACP host and bridge integrations for Google Antigravity (`agy`) alongside native mobile and desktop UI marks.",
+      "exclusivity_reason_zh": "内置面向 Google Antigravity（`agy`）的专属 ACP Host 与 Bridge 适配器及原生客户端界面支持。",
+      "platforms": [
+        "Mobile",
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Dart",
+        "Mobile",
+        "ACP",
+        "Multi-Agent",
+        "Remote"
+      ],
+      "install_hint": "Install Android/desktop release binary from GitHub Releases or build via Flutter per README",
+      "added_at": "2026-12-24"
+    },
+    {
       "id": "dsh-agy-link",
       "name": "dsh-agy-link",
       "repo": "amlyczz/dsh-agy-link",
@@ -761,6 +787,30 @@
       ],
       "install_hint": "Install and configure daemon per repository README",
       "added_at": "2026-12-16"
+    },
+    {
+      "id": "zusia",
+      "name": "Zusia",
+      "repo": "firekern/zusia",
+      "url": "https://github.com/firekern/zusia",
+      "category": "acp-protocol-gateways",
+      "description_en": "Zotero 7-11 study assistant plugin connecting PDF reading sessions directly to Google Antigravity (agy), Claude Code, Codex, ACP agents, or local models.",
+      "description_zh": "面向 Zotero 7–11 的文献研读插件，将 PDF 阅读上下文直接接入 Google Antigravity（agy）、Claude Code、Codex、任意 ACP 代理或本地模型。",
+      "exclusivity_reason_en": "Implements a dedicated agy backend (stream-json parsing, page-budgeted prompts, and background memory jobs) alongside ACP client support.",
+      "exclusivity_reason_zh": "内置专属 agy 后端（stream-json 解析、页预算提示构建与后台记忆任务）及标准 ACP 客户端协议。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "JavaScript",
+        "ACP",
+        "Zotero",
+        "Research"
+      ],
+      "install_hint": "Download zusia.xpi from GitHub Releases and install via Zotero Tools -> Plugins",
+      "added_at": "2026-12-24"
     },
     {
       "id": "agy-lab",
@@ -1102,6 +1152,31 @@
       "added_at": "2026-11-18"
     },
     {
+      "id": "antigravity-unlocked",
+      "name": "AntiGravity-Unlocked",
+      "repo": "iliaoke/AntiGravity-Unlocked",
+      "url": "https://github.com/iliaoke/AntiGravity-Unlocked",
+      "category": "accounts-system-ops",
+      "description_en": "Zero-dependency Node.js region restriction unlocker for Google Antigravity across Desktop, agy CLI, VS Code extension, and Remote SSH or WSL2 backends.",
+      "description_zh": "零依赖 Node.js 跨平台 Google Antigravity 地区限制解锁工具，覆盖桌面端独立副本、agy CLI、VS Code 扩展及 Remote SSH / WSL2 后端。",
+      "exclusivity_reason_en": "Targets Antigravity PE32+, Mach-O, and ELF64 binaries plus VS Code extension region-eligibility checks with background auto-repair.",
+      "exclusivity_reason_zh": "直接面向 Antigravity 的 PE32+/Mach-O/ELF64 二进制与 VS Code 扩展地区资格校验并提供后台自动修复。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "VS Code"
+      ],
+      "tags": [
+        "JavaScript",
+        "CLI",
+        "Patch",
+        "Cross-Platform"
+      ],
+      "install_hint": "Requires Node.js >=18.18.0; clone and run node unlock.js unlock --create-shortcut",
+      "added_at": "2026-12-24"
+    },
+    {
       "id": "draculabo-antigravity-manager",
       "name": "AntigravityManager",
       "repo": "Draculabo/AntigravityManager",
@@ -1397,6 +1472,31 @@
       ],
       "install_hint": "Run install.ps1 (Windows) or install.sh (macOS/Linux) per repository README",
       "added_at": "2026-11-26"
+    },
+    {
+      "id": "agy-fast-rs",
+      "name": "agy-fast-rs",
+      "repo": "PyModel/agy-fast-rs",
+      "url": "https://github.com/PyModel/agy-fast-rs",
+      "category": "plugins-ui-extensions",
+      "description_en": "Single-binary pure-Rust MCP server and Antigravity plugin batching searches, symbol outlines, line slices, multi-hunk edits, and checks without Node.js.",
+      "description_zh": "纯 Rust 单二进制 MCP 服务器与 Google Antigravity 插件，批量执行搜索、符号大纲、切片读取、多处原子编辑与检查且无需 Node.js。",
+      "exclusivity_reason_en": "Ships a self-contained Google Antigravity plugin (plugin.json, hooks.json, mcp_config.json) reimplementing agy-fast in Rust.",
+      "exclusivity_reason_zh": "提供自包含 Google Antigravity 原生插件（plugin.json、hooks.json、mcp_config.json），以纯 Rust 重写 agy-fast 加速链路。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Antigravity IDE"
+      ],
+      "tags": [
+        "Rust",
+        "MCP",
+        "Plugin",
+        "Performance"
+      ],
+      "install_hint": "Install prebuilt release binary and Antigravity plugin per docs/INSTALL_AND_INTEGRATION.md",
+      "added_at": "2026-12-24"
     },
     {
       "id": "agy-hud",
@@ -1781,8 +1881,8 @@
     {
       "id": "antigravity-context-viewer",
       "name": "antigravity-context-viewer",
-      "repo": "elviscjn-cjn/antigravity-context-viewer",
-      "url": "https://github.com/elviscjn-cjn/antigravity-context-viewer",
+      "repo": "elvisc06/antigravity-context-viewer",
+      "url": "https://github.com/elvisc06/antigravity-context-viewer",
       "category": "plugins-ui-extensions",
       "description_en": "Context window and token usage dashboard for Google Antigravity 2.x tracking real-time context budgets, 5h/weekly model quotas, generation speed, and CLI history.",
       "description_zh": "面向 Google Antigravity 2.x 的对话上下文与用量看板，支持实时上下文预算、5h/周模型额度圆环、生成速度与桌面/CLI 历史统计。",
