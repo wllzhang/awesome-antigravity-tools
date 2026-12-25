@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "Health Audit",
-  "message": "100/100 Active (100%)",
+  "message": "99/100 Active (99%)",
   "color": "brightgreen"
 }

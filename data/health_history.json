@@ -519,6 +519,27 @@
       "total_stars": 522343,
       "total_forks": 50890,
       "average_health_score": 91.8
+    },
+    {
+      "date": "2026-12-25",
+      "generated_at": "2026-12-25T08:43:15Z",
+      "total": 100,
+      "healthy": 99,
+      "stale": 0,
+      "very_stale": 0,
+      "archived": 1,
+      "dead": 0,
+      "health_ratio_pct": 99.0,
+      "total_stars": 526270,
+      "total_forks": 51232,
+      "average_health_score": 91.0,
+      "status_changes": [
+        {
+          "repo": "qqxpee/antigravity2-cn",
+          "from": "HEALTHY",
+          "to": "ARCHIVED"
+        }
+      ]
     }
   ]
 }
