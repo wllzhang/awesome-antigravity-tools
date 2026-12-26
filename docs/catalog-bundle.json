@@ -1,18 +1,19 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-25T08:43:15Z",
+  "generated_at": "2026-12-26T08:18:06Z",
   "repository": "wllzhang/awesome-antigravity-tools",
   "site_url": "https://wllzhang.github.io/awesome-antigravity-tools/",
   "summary": {
     "total_tools": 100,
     "total_categories": 4,
-    "healthy_tools": 99,
-    "health_ratio_pct": 99.0,
-    "total_stars": 526270,
-    "total_forks": 51232,
-    "average_health_score": 91.0,
+    "healthy_tools": 98,
+    "health_ratio_pct": 98.0,
+    "total_stars": 529921,
+    "total_forks": 51474,
+    "average_health_score": 90.9,
     "by_status": {
-      "HEALTHY": 99,
+      "HEALTHY": 98,
+      "STALE": 1,
       "ARCHIVED": 1
     },
     "by_language": [
@@ -210,14 +211,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 84,
-        "stars": 3898,
-        "forks": 339,
-        "open_issues": 1930,
+        "stars": 3908,
+        "forks": 341,
+        "open_issues": 1955,
         "language": null,
         "license": null,
         "latest_release": "1.6.4",
         "pushed_at": "2026-12-24T04:25:54Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": true
     },
@@ -244,14 +245,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 91,
-        "stars": 4751,
-        "forks": 1823,
+        "stars": 4767,
+        "forks": 1830,
         "open_issues": 51,
         "language": "Python",
         "license": "Apache-2.0",
         "latest_release": null,
         "pushed_at": "2026-11-19T15:43:05Z",
-        "days_inactive": 35
+        "days_inactive": 36
       },
       "featured": true
     },
@@ -282,14 +283,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 624,
-        "forks": 56,
-        "open_issues": 9,
+        "stars": 633,
+        "forks": 58,
+        "open_issues": 10,
         "language": "Python",
         "license": "Apache-2.0",
         "latest_release": null,
         "pushed_at": "2026-12-18T18:52:13Z",
-        "days_inactive": 6
+        "days_inactive": 7
       },
       "featured": true
     },
@@ -319,14 +320,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 33665,
-        "forks": 6565,
-        "open_issues": 3136,
+        "stars": 33684,
+        "forks": 6566,
+        "open_issues": 3146,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v0.5.35",
         "pushed_at": "2026-12-22T04:16:15Z",
-        "days_inactive": 3
+        "days_inactive": 4
       },
       "featured": false
     },
@@ -353,13 +354,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 132,
+        "stars": 131,
         "forks": 23,
         "open_issues": 1,
         "language": "Python",
         "license": "MIT",
         "latest_release": "v1.6.0",
-        "pushed_at": "2026-12-25T08:28:22Z",
+        "pushed_at": "2026-12-25T23:57:46Z",
         "days_inactive": 0
       },
       "featured": false
@@ -390,13 +391,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 5530,
-        "forks": 457,
-        "open_issues": 557,
+        "stars": 5541,
+        "forks": 458,
+        "open_issues": 558,
         "language": "Python",
         "license": "NOASSERTION",
         "latest_release": "switch-console-v0.43.0",
-        "pushed_at": "2026-12-25T05:00:08Z",
+        "pushed_at": "2026-12-26T04:23:32Z",
         "days_inactive": 0
       },
       "featured": false
@@ -430,13 +431,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 76,
+        "stars": 77,
         "forks": 9,
         "open_issues": 4,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v0.4.0",
-        "pushed_at": "2026-12-25T06:09:27Z",
+        "latest_release": "v0.4.1",
+        "pushed_at": "2026-12-26T07:52:29Z",
         "days_inactive": 0
       },
       "featured": false
@@ -473,7 +474,7 @@
         "license": "MIT",
         "latest_release": "v0.5.1",
         "pushed_at": "2026-11-22T10:31:16Z",
-        "days_inactive": 32
+        "days_inactive": 33
       },
       "featured": false
     },
@@ -504,14 +505,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 335,
-        "forks": 91,
-        "open_issues": 28,
+        "stars": 356,
+        "forks": 96,
+        "open_issues": 24,
         "language": "Go",
         "license": "MIT",
         "latest_release": "v1.5.13",
-        "pushed_at": "2026-12-23T03:20:21Z",
-        "days_inactive": 2
+        "pushed_at": "2026-12-25T18:39:22Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -548,7 +549,7 @@
         "license": "MIT",
         "latest_release": "0.2.4",
         "pushed_at": "2026-12-24T02:31:58Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -576,14 +577,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 983,
+        "stars": 984,
         "forks": 70,
         "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v0.9.5",
         "pushed_at": "2026-12-19T20:20:16Z",
-        "days_inactive": 5
+        "days_inactive": 6
       },
       "featured": false
     },
@@ -613,14 +614,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 9060,
-        "forks": 1403,
+        "stars": 9061,
+        "forks": 1404,
         "open_issues": 10,
         "language": "JavaScript",
         "license": "GPL-3.0",
         "latest_release": "v3.8.2",
         "pushed_at": "2026-12-12T04:24:16Z",
-        "days_inactive": 13
+        "days_inactive": 14
       },
       "featured": false
     },
@@ -648,14 +649,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 88,
-        "stars": 505,
+        "stars": 508,
         "forks": 114,
         "open_issues": 27,
         "language": "JavaScript",
         "license": "Apache-2.0",
         "latest_release": "v2.4.1",
         "pushed_at": "2026-11-09T18:34:23Z",
-        "days_inactive": 45
+        "days_inactive": 46
       },
       "featured": false
     },
@@ -693,7 +694,7 @@
         "license": "MIT",
         "latest_release": "v1.1.4",
         "pushed_at": "2026-12-17T00:39:43Z",
-        "days_inactive": 8
+        "days_inactive": 9
       },
       "featured": false
     },
@@ -728,7 +729,7 @@
         "license": "MIT",
         "latest_release": "v1.2.0",
         "pushed_at": "2026-09-27T12:37:59Z",
-        "days_inactive": 88
+        "days_inactive": 89
       },
       "featured": false
     },
@@ -756,13 +757,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 4149,
+        "stars": 4151,
         "forks": 589,
         "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v3.2.4",
-        "pushed_at": "2026-12-24T14:21:21Z",
+        "latest_release": "v3.2.5",
+        "pushed_at": "2026-12-25T17:44:25Z",
         "days_inactive": 0
       },
       "featured": false
@@ -792,14 +793,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 678,
+        "stars": 679,
         "forks": 118,
-        "open_issues": 0,
+        "open_issues": 1,
         "language": "TypeScript",
         "license": "MIT",
-        "latest_release": "v8.16.0",
-        "pushed_at": "2026-12-24T01:57:29Z",
-        "days_inactive": 1
+        "latest_release": "v8.16.1",
+        "pushed_at": "2026-12-26T05:49:07Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -828,13 +829,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 61277,
-        "forks": 9386,
-        "open_issues": 274,
+        "stars": 61320,
+        "forks": 9385,
+        "open_issues": 296,
         "language": "Go",
         "license": "MIT",
-        "latest_release": "v8.1.37",
-        "pushed_at": "2026-12-25T07:56:46Z",
+        "latest_release": "v8.1.38",
+        "pushed_at": "2026-12-26T05:29:35Z",
         "days_inactive": 0
       },
       "featured": true
@@ -867,14 +868,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 7746,
-        "forks": 1281,
-        "open_issues": 485,
+        "stars": 7753,
+        "forks": 1282,
+        "open_issues": 486,
         "language": "Swift",
         "license": "MIT",
         "latest_release": "v0.10.0",
-        "pushed_at": "2026-12-22T15:23:07Z",
-        "days_inactive": 2
+        "pushed_at": "2026-12-25T13:07:33Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -906,14 +907,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 76088,
-        "forks": 3144,
-        "open_issues": 2082,
+        "stars": 78566,
+        "forks": 3272,
+        "open_issues": 2184,
         "language": "Dart",
         "license": "AGPL-3.0",
         "latest_release": "v2.3.3",
         "pushed_at": "2026-12-24T19:10:15Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": true
     },
@@ -941,13 +942,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 86,
-        "stars": 359,
-        "forks": 76,
-        "open_issues": 9,
+        "stars": 361,
+        "forks": 78,
+        "open_issues": 19,
         "language": "TypeScript",
         "license": "NOASSERTION",
-        "latest_release": "v0.6.198",
-        "pushed_at": "2026-12-25T07:53:49Z",
+        "latest_release": "v0.6.200",
+        "pushed_at": "2026-12-25T18:54:13Z",
         "days_inactive": 0
       },
       "featured": false
@@ -977,14 +978,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 96,
-        "stars": 3301,
-        "forks": 787,
+        "stars": 3302,
+        "forks": 786,
         "open_issues": 17,
         "language": "Python",
         "license": "MIT",
         "latest_release": null,
         "pushed_at": "2026-12-24T07:27:35Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -1013,13 +1014,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 89,
-        "stars": 87,
+        "stars": 89,
         "forks": 11,
-        "open_issues": 1,
+        "open_issues": 2,
         "language": "Rust",
         "license": "Apache-2.0",
-        "latest_release": "v0.3.62",
-        "pushed_at": "2026-12-25T00:49:26Z",
+        "latest_release": "v0.3.63",
+        "pushed_at": "2026-12-25T23:52:54Z",
         "days_inactive": 0
       },
       "featured": false
@@ -1058,7 +1059,7 @@
         "license": "MIT",
         "latest_release": "v0.2.2",
         "pushed_at": "2026-12-07T12:34:23Z",
-        "days_inactive": 17
+        "days_inactive": 18
       },
       "featured": false
     },
@@ -1086,14 +1087,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 91,
-        "stars": 11180,
+        "stars": 11186,
         "forks": 154,
         "open_issues": 24,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v2.1.2",
         "pushed_at": "2026-11-13T21:54:53Z",
-        "days_inactive": 41
+        "days_inactive": 42
       },
       "featured": false
     },
@@ -1128,7 +1129,7 @@
         "license": "Apache-2.0",
         "latest_release": "v3.1.1",
         "pushed_at": "2026-12-25T01:11:38Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -1157,13 +1158,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 75,
+        "stars": 76,
         "forks": 19,
         "open_issues": 3,
         "language": "TypeScript",
         "license": "Apache-2.0",
         "latest_release": "v0.18.0",
-        "pushed_at": "2026-12-25T03:41:25Z",
+        "pushed_at": "2026-12-25T12:13:51Z",
         "days_inactive": 0
       },
       "featured": false
@@ -1198,7 +1199,7 @@
         "license": "MIT",
         "latest_release": "v0.1.27",
         "pushed_at": "2026-12-23T18:46:06Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -1235,7 +1236,7 @@
         "license": "MIT",
         "latest_release": "v0.16.4",
         "pushed_at": "2026-12-22T15:34:47Z",
-        "days_inactive": 2
+        "days_inactive": 3
       },
       "featured": false
     },
@@ -1267,14 +1268,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 230,
-        "forks": 28,
+        "stars": 229,
+        "forks": 29,
         "open_issues": 3,
         "language": "Rust",
         "license": "MIT",
         "latest_release": "v0.8.7",
         "pushed_at": "2026-12-24T13:38:53Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -1306,13 +1307,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 411,
+        "stars": 416,
         "forks": 45,
-        "open_issues": 7,
+        "open_issues": 6,
         "language": "Rust",
         "license": "AGPL-3.0",
         "latest_release": "v0.2.0",
-        "pushed_at": "2026-12-25T07:12:08Z",
+        "pushed_at": "2026-12-26T08:08:00Z",
         "days_inactive": 0
       },
       "featured": false
@@ -1348,8 +1349,8 @@
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v3.3.0",
-        "pushed_at": "2026-12-23T04:21:46Z",
-        "days_inactive": 2
+        "pushed_at": "2026-12-25T15:12:38Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -1386,7 +1387,7 @@
         "license": "MIT",
         "latest_release": "v1.9.2",
         "pushed_at": "2026-12-22T18:53:05Z",
-        "days_inactive": 2
+        "days_inactive": 3
       },
       "featured": false
     },
@@ -1417,13 +1418,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 953,
-        "forks": 80,
+        "stars": 955,
+        "forks": 79,
         "open_issues": 11,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.4.1",
-        "pushed_at": "2026-12-24T16:42:41Z",
+        "latest_release": "v1.4.2",
+        "pushed_at": "2026-12-25T09:48:55Z",
         "days_inactive": 0
       },
       "featured": false
@@ -1460,7 +1461,7 @@
         "license": "MIT",
         "latest_release": "v0.5.6",
         "pushed_at": "2026-12-23T09:10:47Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -1491,14 +1492,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 821,
+        "stars": 824,
         "forks": 92,
         "open_issues": 1,
         "language": "Python",
         "license": "MIT",
         "latest_release": null,
         "pushed_at": "2026-12-24T18:15:04Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -1531,11 +1532,11 @@
         "health_score": 93,
         "stars": 81,
         "forks": 13,
-        "open_issues": 0,
+        "open_issues": 1,
         "language": "Go",
         "license": "MIT",
         "latest_release": "v3.2.1",
-        "pushed_at": "2026-12-24T19:39:01Z",
+        "pushed_at": "2026-12-25T08:51:55Z",
         "days_inactive": 0
       },
       "featured": false
@@ -1570,13 +1571,13 @@
         "status": "HEALTHY",
         "health_score": 82,
         "stars": 325,
-        "forks": 49,
-        "open_issues": 14,
+        "forks": 50,
+        "open_issues": 17,
         "language": "Rust",
         "license": "NOASSERTION",
         "latest_release": "v4.10.20",
         "pushed_at": "2026-12-23T15:07:35Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -1606,14 +1607,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 77,
-        "stars": 117,
+        "stars": 118,
         "forks": 10,
         "open_issues": 4,
         "language": "Python",
         "license": null,
         "latest_release": "v2.4.13",
         "pushed_at": "2026-12-20T01:24:05Z",
-        "days_inactive": 5
+        "days_inactive": 6
       },
       "featured": false
     },
@@ -1644,14 +1645,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 86,
-        "stars": 2494,
-        "forks": 133,
-        "open_issues": 99,
+        "stars": 2539,
+        "forks": 134,
+        "open_issues": 101,
         "language": "Rust",
         "license": "NOASSERTION",
-        "latest_release": "v2.43.0",
-        "pushed_at": "2026-12-24T03:34:00Z",
-        "days_inactive": 1
+        "latest_release": "v2.43.1",
+        "pushed_at": "2026-12-25T21:02:07Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -1689,7 +1690,7 @@
         "license": "AGPL-3.0",
         "latest_release": "v2.3.0",
         "pushed_at": "2026-11-28T17:08:13Z",
-        "days_inactive": 26
+        "days_inactive": 27
       },
       "featured": false
     },
@@ -1719,14 +1720,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 700,
+        "stars": 722,
         "forks": 39,
         "open_issues": 25,
         "language": "Rust",
         "license": "MIT",
         "latest_release": "v3.2.2",
         "pushed_at": "2026-12-18T11:33:13Z",
-        "days_inactive": 6
+        "days_inactive": 7
       },
       "featured": false
     },
@@ -1756,14 +1757,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 889,
-        "forks": 53,
+        "stars": 913,
+        "forks": 54,
         "open_issues": 5,
         "language": "Go",
         "license": "Apache-2.0",
         "latest_release": "v5.7.1",
-        "pushed_at": "2026-12-22T22:59:49Z",
-        "days_inactive": 2
+        "pushed_at": "2026-12-25T22:32:48Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -1793,14 +1794,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 81,
-        "stars": 970,
-        "forks": 115,
-        "open_issues": 8,
+        "stars": 975,
+        "forks": 116,
+        "open_issues": 0,
         "language": "JavaScript",
         "license": null,
         "latest_release": null,
-        "pushed_at": "2026-12-18T03:59:35Z",
-        "days_inactive": 7
+        "pushed_at": "2026-12-25T15:42:04Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -1836,7 +1837,7 @@
         "license": "MIT",
         "latest_release": "v2.1.0",
         "pushed_at": "2026-12-22T06:39:42Z",
-        "days_inactive": 3
+        "days_inactive": 4
       },
       "featured": false
     },
@@ -1865,13 +1866,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 35870,
-        "forks": 3718,
-        "open_issues": 1456,
+        "stars": 35894,
+        "forks": 3722,
+        "open_issues": 1472,
         "language": "Rust",
         "license": "NOASSERTION",
         "latest_release": "v5.0.8",
-        "pushed_at": "2026-12-25T05:14:06Z",
+        "pushed_at": "2026-12-26T07:33:36Z",
         "days_inactive": 0
       },
       "featured": true
@@ -1900,14 +1901,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 6990,
+        "stars": 6987,
         "forks": 429,
         "open_issues": 15,
         "language": "JavaScript",
         "license": "NOASSERTION",
         "latest_release": "v2.6.24",
         "pushed_at": "2026-12-24T06:08:51Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -1938,14 +1939,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 463,
+        "stars": 471,
         "forks": 47,
         "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": null,
         "pushed_at": "2026-12-23T05:32:09Z",
-        "days_inactive": 2
+        "days_inactive": 3
       },
       "featured": false
     },
@@ -1974,9 +1975,9 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 2723,
-        "forks": 317,
-        "open_issues": 14,
+        "stars": 2726,
+        "forks": 318,
+        "open_issues": 16,
         "language": "TypeScript",
         "license": "NOASSERTION",
         "latest_release": "v0.39.0",
@@ -2012,13 +2013,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 88,
-        "stars": 22672,
-        "forks": 2087,
-        "open_issues": 65,
+        "stars": 22751,
+        "forks": 2096,
+        "open_issues": 59,
         "language": "Rust",
         "license": null,
-        "latest_release": "v1.6.8",
-        "pushed_at": "2026-12-25T08:20:12Z",
+        "latest_release": "v1.6.9",
+        "pushed_at": "2026-12-25T15:15:17Z",
         "days_inactive": 0
       },
       "featured": true
@@ -2049,14 +2050,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 1232,
+        "stars": 1231,
         "forks": 7,
         "open_issues": 7,
         "language": "Rust",
         "license": "MIT",
-        "latest_release": "v1.0.84",
-        "pushed_at": "2026-12-23T10:49:18Z",
-        "days_inactive": 1
+        "latest_release": "v1.0.86",
+        "pushed_at": "2026-12-25T16:06:18Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -2084,16 +2085,16 @@
       "install_hint": "Follow instructions in repository README",
       "added_at": "2026-12-16",
       "telemetry": {
-        "status": "HEALTHY",
-        "health_score": 70,
-        "stars": 2204,
+        "status": "STALE",
+        "health_score": 56,
+        "stars": 2212,
         "forks": 186,
         "open_issues": 30,
         "language": "Python",
         "license": "GPL-3.0",
         "latest_release": "1.3.8",
         "pushed_at": "2026-09-25T14:24:26Z",
-        "days_inactive": 90
+        "days_inactive": 91
       },
       "featured": false
     },
@@ -2124,12 +2125,12 @@
         "health_score": 76,
         "stars": 422,
         "forks": 38,
-        "open_issues": 6,
+        "open_issues": 7,
         "language": "Python",
         "license": "MIT",
         "latest_release": "v1.2.0",
         "pushed_at": "2026-09-28T02:57:44Z",
-        "days_inactive": 88
+        "days_inactive": 89
       },
       "featured": false
     },
@@ -2167,7 +2168,7 @@
         "license": "MIT",
         "latest_release": "v5.0.2",
         "pushed_at": "2026-12-18T13:06:40Z",
-        "days_inactive": 6
+        "days_inactive": 7
       },
       "featured": false
     },
@@ -2203,9 +2204,9 @@
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.6.5",
-        "pushed_at": "2026-12-20T09:41:58Z",
-        "days_inactive": 4
+        "latest_release": "v1.6.6",
+        "pushed_at": "2026-12-25T15:16:09Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -2236,14 +2237,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 257,
+        "stars": 258,
         "forks": 15,
-        "open_issues": 2,
+        "open_issues": 3,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.3.4",
         "pushed_at": "2026-12-23T11:48:12Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -2275,14 +2276,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 573,
-        "forks": 25,
-        "open_issues": 4,
+        "stars": 580,
+        "forks": 26,
+        "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.11.3",
-        "pushed_at": "2026-12-22T02:43:14Z",
-        "days_inactive": 3
+        "latest_release": "v2.0.0",
+        "pushed_at": "2026-12-26T06:46:25Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -2314,14 +2315,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 516,
+        "stars": 518,
         "forks": 32,
         "open_issues": 26,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.0.38",
         "pushed_at": "2026-12-23T02:38:28Z",
-        "days_inactive": 2
+        "days_inactive": 3
       },
       "featured": false
     },
@@ -2353,8 +2354,8 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 221,
-        "forks": 46,
+        "stars": 229,
+        "forks": 45,
         "open_issues": 4,
         "language": "JavaScript",
         "license": "MIT",
@@ -2391,14 +2392,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 6319,
-        "forks": 319,
-        "open_issues": 10,
+        "stars": 6355,
+        "forks": 322,
+        "open_issues": 9,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.4.0",
-        "pushed_at": "2026-12-24T04:36:55Z",
-        "days_inactive": 1
+        "pushed_at": "2026-12-26T07:20:54Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -2431,11 +2432,11 @@
         "health_score": 86,
         "stars": 132,
         "forks": 5,
-        "open_issues": 5,
+        "open_issues": 0,
         "language": "Rust",
         "license": "NOASSERTION",
-        "latest_release": "v0.11.0",
-        "pushed_at": "2026-12-25T05:03:52Z",
+        "latest_release": "v0.12.1",
+        "pushed_at": "2026-12-26T02:26:13Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2468,12 +2469,12 @@
         "status": "HEALTHY",
         "health_score": 93,
         "stars": 157,
-        "forks": 15,
+        "forks": 16,
         "open_issues": 0,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.1.25",
-        "pushed_at": "2026-12-24T21:29:28Z",
+        "pushed_at": "2026-12-25T17:12:45Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2505,14 +2506,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 80,
-        "stars": 131,
+        "stars": 134,
         "forks": 4,
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.2.2",
         "pushed_at": "2026-12-09T01:37:12Z",
-        "days_inactive": 16
+        "days_inactive": 17
       },
       "featured": false
     },
@@ -2543,13 +2544,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 259,
+        "stars": 258,
         "forks": 14,
-        "open_issues": 5,
+        "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.6.7",
-        "pushed_at": "2026-12-25T08:27:39Z",
+        "latest_release": "v1.7.0",
+        "pushed_at": "2026-12-25T15:22:56Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2581,14 +2582,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 166,
-        "forks": 24,
-        "open_issues": 6,
+        "stars": 169,
+        "forks": 25,
+        "open_issues": 5,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v3.2.0",
-        "pushed_at": "2026-12-22T20:50:17Z",
-        "days_inactive": 2
+        "pushed_at": "2026-12-26T00:12:18Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -2619,13 +2620,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 7386,
-        "forks": 428,
-        "open_issues": 33,
+        "stars": 7430,
+        "forks": 434,
+        "open_issues": 37,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v2.20.22",
-        "pushed_at": "2026-12-24T17:38:20Z",
+        "latest_release": "v2.20.23",
+        "pushed_at": "2026-12-25T12:05:33Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2664,7 +2665,7 @@
         "license": "MIT",
         "latest_release": "v0.16.0",
         "pushed_at": "2026-12-24T21:15:10Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -2696,14 +2697,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 89,
-        "stars": 289,
+        "stars": 290,
         "forks": 13,
-        "open_issues": 4,
+        "open_issues": 3,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v0.9.32",
         "pushed_at": "2026-12-20T03:31:06Z",
-        "days_inactive": 5
+        "days_inactive": 6
       },
       "featured": false
     },
@@ -2733,14 +2734,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 78,
-        "stars": 634,
-        "forks": 196,
+        "stars": 638,
+        "forks": 197,
         "open_issues": 4,
         "language": "Python",
         "license": null,
         "latest_release": "v4.5.0",
         "pushed_at": "2026-12-12T02:53:03Z",
-        "days_inactive": 13
+        "days_inactive": 14
       },
       "featured": false
     },
@@ -2778,7 +2779,7 @@
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.5.5",
-        "pushed_at": "2026-12-25T01:42:11Z",
+        "pushed_at": "2026-12-25T10:12:15Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2812,13 +2813,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 1374,
-        "forks": 118,
-        "open_issues": 18,
+        "stars": 1382,
+        "forks": 120,
+        "open_issues": 24,
         "language": "JavaScript",
         "license": "GPL-3.0",
         "latest_release": "v1.6.6",
-        "pushed_at": "2026-12-24T16:43:40Z",
+        "pushed_at": "2026-12-25T13:49:05Z",
         "days_inactive": 0
       },
       "featured": false
@@ -2856,9 +2857,9 @@
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v2.18.2",
-        "pushed_at": "2026-12-23T14:39:50Z",
-        "days_inactive": 1
+        "latest_release": "v2.18.4",
+        "pushed_at": "2026-12-26T06:58:56Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -2892,12 +2893,12 @@
         "health_score": 93,
         "stars": 444,
         "forks": 19,
-        "open_issues": 7,
+        "open_issues": 8,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.22.14",
-        "pushed_at": "2026-12-23T13:52:57Z",
-        "days_inactive": 1
+        "latest_release": "v1.22.16",
+        "pushed_at": "2026-12-26T07:06:56Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -2929,14 +2930,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 363,
+        "stars": 364,
         "forks": 23,
         "open_issues": 2,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v3.3.77",
         "pushed_at": "2026-12-24T11:29:19Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -2966,14 +2967,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 8156,
+        "stars": 8153,
         "forks": 174,
         "open_issues": 1,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.43.1",
-        "pushed_at": "2026-12-24T07:00:52Z",
-        "days_inactive": 1
+        "pushed_at": "2026-12-25T10:25:14Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -3004,14 +3005,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 1119,
+        "stars": 1123,
         "forks": 56,
-        "open_issues": 1,
+        "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.6.6",
         "pushed_at": "2026-12-25T06:06:48Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -3042,13 +3043,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 3911,
-        "forks": 217,
-        "open_issues": 5,
+        "stars": 4040,
+        "forks": 220,
+        "open_issues": 7,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v1.1.63",
-        "pushed_at": "2026-12-25T08:09:49Z",
+        "latest_release": "v1.1.85",
+        "pushed_at": "2026-12-26T07:36:55Z",
         "days_inactive": 0
       },
       "featured": false
@@ -3079,14 +3080,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 670,
+        "stars": 668,
         "forks": 19,
-        "open_issues": 0,
+        "open_issues": 1,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.43.0",
         "pushed_at": "2026-12-23T05:28:52Z",
-        "days_inactive": 2
+        "days_inactive": 3
       },
       "featured": false
     },
@@ -3118,14 +3119,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 85,
-        "stars": 1826,
-        "forks": 69,
+        "stars": 1825,
+        "forks": 70,
         "open_issues": 8,
         "language": "JavaScript",
         "license": null,
         "latest_release": "v0.6.1",
         "pushed_at": "2026-12-22T16:25:34Z",
-        "days_inactive": 2
+        "days_inactive": 3
       },
       "featured": false
     },
@@ -3153,14 +3154,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 1948,
-        "forks": 388,
-        "open_issues": 25,
+        "stars": 2039,
+        "forks": 403,
+        "open_issues": 29,
         "language": "JavaScript",
         "license": "NOASSERTION",
         "latest_release": "v3.6.0",
         "pushed_at": "2026-12-24T05:29:15Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -3193,14 +3194,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 263,
+        "stars": 264,
         "forks": 18,
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.14.0",
         "pushed_at": "2026-12-24T04:30:50Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -3230,12 +3231,12 @@
         "health_score": 97,
         "stars": 986,
         "forks": 49,
-        "open_issues": 2,
+        "open_issues": 1,
         "language": "TypeScript",
         "license": "Apache-2.0",
-        "latest_release": "v2.9.3",
-        "pushed_at": "2026-12-24T00:01:33Z",
-        "days_inactive": 1
+        "latest_release": "v2.10.0",
+        "pushed_at": "2026-12-26T04:37:50Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -3266,14 +3267,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 240,
+        "stars": 244,
         "forks": 17,
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.2.2",
         "pushed_at": "2026-12-23T18:44:58Z",
-        "days_inactive": 1
+        "days_inactive": 2
       },
       "featured": false
     },
@@ -3311,7 +3312,7 @@
         "license": "MIT",
         "latest_release": "v1.7.0",
         "pushed_at": "2026-12-01T04:54:42Z",
-        "days_inactive": 24
+        "days_inactive": 25
       },
       "featured": false
     },
@@ -3339,14 +3340,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 80,
-        "stars": 739,
+        "stars": 735,
         "forks": 17,
         "open_issues": 10,
         "language": "Python",
         "license": "MIT",
         "latest_release": "v2.21.1",
         "pushed_at": "2026-10-08T14:21:56Z",
-        "days_inactive": 77
+        "days_inactive": 78
       },
       "featured": false
     },
@@ -3376,14 +3377,14 @@
       "telemetry": {
         "status": "ARCHIVED",
         "health_score": 25,
-        "stars": 4053,
-        "forks": 187,
+        "stars": 4043,
+        "forks": 186,
         "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v2.43.0_001",
         "pushed_at": "2026-12-25T01:55:14Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -3414,14 +3415,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 83,
-        "stars": 19557,
-        "forks": 2221,
+        "stars": 19693,
+        "forks": 2234,
         "open_issues": 206,
         "language": "Python",
         "license": "Apache-2.0",
         "latest_release": null,
         "pushed_at": "2026-10-01T21:37:15Z",
-        "days_inactive": 84
+        "days_inactive": 85
       },
       "featured": false
     },
@@ -3452,14 +3453,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 1254,
+        "stars": 1255,
         "forks": 70,
-        "open_issues": 2,
+        "open_issues": 0,
         "language": "JavaScript",
         "license": "MIT",
-        "latest_release": "v6.4.0",
-        "pushed_at": "2026-12-24T05:24:31Z",
-        "days_inactive": 1
+        "latest_release": "v6.5.0",
+        "pushed_at": "2026-12-26T07:50:24Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -3489,13 +3490,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 96,
-        "stars": 81098,
-        "forks": 5412,
-        "open_issues": 417,
+        "stars": 81190,
+        "forks": 5418,
+        "open_issues": 424,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v1.6.7",
-        "pushed_at": "2026-12-24T20:12:09Z",
+        "pushed_at": "2026-12-26T07:24:26Z",
         "days_inactive": 0
       },
       "featured": true
@@ -3525,14 +3526,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 975,
-        "forks": 87,
+        "stars": 989,
+        "forks": 96,
         "open_issues": 1,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.20.1",
         "pushed_at": "2026-12-23T04:56:54Z",
-        "days_inactive": 2
+        "days_inactive": 3
       },
       "featured": false
     },
@@ -3562,14 +3563,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 86,
-        "stars": 473,
+        "stars": 477,
         "forks": 43,
         "open_issues": 7,
         "language": "JavaScript",
         "license": "NOASSERTION",
         "latest_release": "v0.5.8",
         "pushed_at": "2026-12-24T17:42:21Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -3600,14 +3601,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 76,
-        "stars": 198,
-        "forks": 23,
-        "open_issues": 7,
+        "stars": 204,
+        "forks": 24,
+        "open_issues": 6,
         "language": "JavaScript",
         "license": "NOASSERTION",
         "latest_release": "v0.2.10",
-        "pushed_at": "2026-12-23T01:17:00Z",
-        "days_inactive": 2
+        "pushed_at": "2026-12-26T04:00:22Z",
+        "days_inactive": 0
       },
       "featured": false
     },
@@ -3637,13 +3638,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 6262,
-        "forks": 293,
-        "open_issues": 28,
+        "stars": 6304,
+        "forks": 295,
+        "open_issues": 37,
         "language": "JavaScript",
         "license": "GPL-3.0",
         "latest_release": "v1.1.3",
-        "pushed_at": "2026-12-25T01:42:27Z",
+        "pushed_at": "2026-12-25T14:15:52Z",
         "days_inactive": 0
       },
       "featured": false
@@ -3673,14 +3674,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 5848,
-        "forks": 559,
-        "open_issues": 2,
+        "stars": 5863,
+        "forks": 558,
+        "open_issues": 3,
         "language": "JavaScript",
         "license": "MIT",
         "latest_release": "v1.0.2",
         "pushed_at": "2026-12-24T16:09:48Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -3709,13 +3710,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 97,
-        "stars": 1233,
-        "forks": 149,
-        "open_issues": 3,
+        "stars": 1235,
+        "forks": 150,
+        "open_issues": 9,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v6.7.1",
-        "pushed_at": "2026-12-25T02:15:01Z",
+        "pushed_at": "2026-12-26T01:45:16Z",
         "days_inactive": 0
       },
       "featured": false
@@ -3745,14 +3746,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 9206,
-        "forks": 634,
+        "stars": 9336,
+        "forks": 642,
         "open_issues": 2,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": null,
         "pushed_at": "2026-12-24T20:09:41Z",
-        "days_inactive": 0
+        "days_inactive": 1
       },
       "featured": false
     },
@@ -3783,14 +3784,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 90,
-        "stars": 222,
+        "stars": 224,
         "forks": 19,
         "open_issues": 1,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v0.1.1",
         "pushed_at": "2026-11-30T13:27:21Z",
-        "days_inactive": 24
+        "days_inactive": 25
       },
       "featured": false
     },
@@ -3819,13 +3820,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 93,
-        "stars": 133,
-        "forks": 19,
+        "stars": 136,
+        "forks": 20,
         "open_issues": 1,
         "language": "TypeScript",
         "license": "Apache-2.0",
-        "latest_release": "v0.13.0",
-        "pushed_at": "2026-12-25T04:38:24Z",
+        "latest_release": "v0.14.5",
+        "pushed_at": "2026-12-26T06:42:44Z",
         "days_inactive": 0
       },
       "featured": false
@@ -3854,14 +3855,14 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 87,
-        "stars": 4885,
+        "stars": 4886,
         "forks": 146,
         "open_issues": 30,
         "language": "TypeScript",
         "license": "MIT",
         "latest_release": "v2.1.53",
         "pushed_at": "2026-11-12T08:56:56Z",
-        "days_inactive": 42
+        "days_inactive": 43
       },
       "featured": false
     },
@@ -3890,13 +3891,13 @@
       "telemetry": {
         "status": "HEALTHY",
         "health_score": 100,
-        "stars": 44101,
-        "forks": 4662,
-        "open_issues": 7,
+        "stars": 44120,
+        "forks": 4666,
+        "open_issues": 10,
         "language": "Python",
         "license": "MIT",
         "latest_release": null,
-        "pushed_at": "2026-12-24T16:56:25Z",
+        "pushed_at": "2026-12-25T16:04:40Z",
         "days_inactive": 0
       },
       "featured": true
@@ -4439,6 +4440,27 @@
           "repo": "qqxpee/antigravity2-cn",
           "from": "HEALTHY",
           "to": "ARCHIVED"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "generated_at": "2026-12-26T08:18:06Z",
+      "total": 100,
+      "healthy": 98,
+      "stale": 1,
+      "very_stale": 0,
+      "archived": 1,
+      "dead": 0,
+      "health_ratio_pct": 98.0,
+      "total_stars": 529921,
+      "total_forks": 51474,
+      "average_health_score": 90.9,
+      "status_changes": [
+        {
+          "repo": "trustybird/AvenCores-open-antigravity-patcher",
+          "from": "HEALTHY",
+          "to": "STALE"
         }
       ]
     }
