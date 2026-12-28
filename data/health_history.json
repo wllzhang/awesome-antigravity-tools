@@ -578,17 +578,24 @@
     },
     {
       "date": "2026-12-28",
-      "generated_at": "2026-12-28T02:38:42Z",
+      "generated_at": "2026-12-28T09:28:56Z",
       "total": 101,
-      "healthy": 99,
-      "stale": 2,
+      "healthy": 98,
+      "stale": 3,
       "very_stale": 0,
       "archived": 0,
       "dead": 0,
-      "health_ratio_pct": 98.0,
-      "total_stars": 533345,
-      "total_forks": 51896,
-      "average_health_score": 91.4
+      "health_ratio_pct": 97.0,
+      "total_stars": 534339,
+      "total_forks": 51956,
+      "average_health_score": 91.3,
+      "status_changes": [
+        {
+          "repo": "edison-land/paragravity",
+          "from": "HEALTHY",
+          "to": "STALE"
+        }
+      ]
     }
   ]
 }
