@@ -1,0 +1,25 @@
+{
+  "id": "agy-hakimipara",
+  "name": "agy-hakimipara",
+  "repo": "LeisureLake/agy-hakimipara",
+  "url": "https://github.com/LeisureLake/agy-hakimipara",
+  "category": "acp-protocol-gateways",
+  "description_en": "Native Antigravity plugin and Sidecar console bridging client Language Server or agy CLI sessions to OneBot v11 (QQ), Telegram, Discord, and Bilibili with shared memory and desktop pet support.",
+  "description_zh": "原生 Antigravity 客户端插件与 Sidecar 控制台，免 CLI 直连内置 Language Server 或切换 agy CLI，桥接 OneBot v11（QQ）、Telegram、Discord 与 B 站并支持跨端记忆与悬浮桌宠。",
+  "exclusivity_reason_en": "Ships a native plugin.json, hooks.json, mcp_config.json, and Sidecar console driving Antigravity client-ls directly or via agy-cli.",
+  "exclusivity_reason_zh": "提供原生 plugin.json、hooks.json、mcp_config.json 与 Sidecar 控制台，直接驱动 Antigravity 内置 client-ls 或 agy-cli。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "JavaScript",
+    "OneBot",
+    "Sidecar",
+    "MCP",
+    "Plugin"
+  ],
+  "install_hint": "Install via npm run install:plugin or repository launcher scripts per README",
+  "added_at": "2026-12-28"
+}

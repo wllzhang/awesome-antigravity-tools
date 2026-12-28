@@ -73,6 +73,13 @@
       "excluded_at": "2026-12-16"
     },
     {
+      "repo": "qqxpee/antigravity2-cn",
+      "category": "pruned-stale",
+      "reason_en": "Archived by repository author on GitHub after official Antigravity client added built-in Simplified and Traditional Chinese localization.",
+      "reason_zh": "Antigravity 官方客户端已内置简体与繁体中文支持，仓库已被作者在 GitHub 归档停维。",
+      "excluded_at": "2026-12-28"
+    },
+    {
       "repo": "fulldiagnose/antigravity-fixer",
       "category": "pruned-dead",
       "reason_en": "Pruned immediately after GitHub repository returned 404 (deleted, renamed, or made private).",

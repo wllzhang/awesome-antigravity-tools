@@ -274,6 +274,31 @@
       "added_at": "2026-11-26"
     },
     {
+      "id": "agy-hakimipara",
+      "name": "agy-hakimipara",
+      "repo": "LeisureLake/agy-hakimipara",
+      "url": "https://github.com/LeisureLake/agy-hakimipara",
+      "category": "acp-protocol-gateways",
+      "description_en": "Native Antigravity plugin and Sidecar console bridging client Language Server or agy CLI sessions to OneBot v11 (QQ), Telegram, Discord, and Bilibili with shared memory and desktop pet support.",
+      "description_zh": "原生 Antigravity 客户端插件与 Sidecar 控制台，免 CLI 直连内置 Language Server 或切换 agy CLI，桥接 OneBot v11（QQ）、Telegram、Discord 与 B 站并支持跨端记忆与悬浮桌宠。",
+      "exclusivity_reason_en": "Ships a native plugin.json, hooks.json, mcp_config.json, and Sidecar console driving Antigravity client-ls directly or via agy-cli.",
+      "exclusivity_reason_zh": "提供原生 plugin.json、hooks.json、mcp_config.json 与 Sidecar 控制台，直接驱动 Antigravity 内置 client-ls 或 agy-cli。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "JavaScript",
+        "OneBot",
+        "Sidecar",
+        "MCP",
+        "Plugin"
+      ],
+      "install_hint": "Install via npm run install:plugin or repository launcher scripts per README",
+      "added_at": "2026-12-28"
+    },
+    {
       "id": "agy-staff",
       "name": "agy-staff",
       "repo": "keli-wen/agy-staff",
@@ -575,6 +600,32 @@
       ],
       "install_hint": "Build with Cargo or download binary from GitHub Releases",
       "added_at": "2026-11-17"
+    },
+    {
+      "id": "lody",
+      "name": "Lody",
+      "repo": "LodyAI/Lody",
+      "url": "https://github.com/LodyAI/Lody",
+      "category": "acp-protocol-gateways",
+      "description_en": "Open-source workspace for Google Antigravity, Claude Code, Codex, and ACP coding agents across desktop and mobile with parallel Git worktrees, local-first sync, and multiplayer session sharing.",
+      "description_zh": "面向 Google Antigravity、Claude Code、Codex 与 ACP 编码代理的开源跨端工作台，支持桌面与移动端、并行 Git Worktree、本地优先同步与团队会话协作。",
+      "exclusivity_reason_en": "Implements a built-in Antigravity provider with dedicated quota parsing, background wakeup handling, and Rust ACP agent quirk adapters.",
+      "exclusivity_reason_zh": "内置 Google Antigravity 原生 Provider，实现专属配额解析、后台唤醒处理与 Rust ACP 行为适配。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux",
+        "Mobile"
+      ],
+      "tags": [
+        "TypeScript",
+        "ACP",
+        "Multi-Agent",
+        "Worktree",
+        "Remote"
+      ],
+      "install_hint": "Download desktop/iOS/Android releases from https://lody.ai/download/ per README",
+      "added_at": "2026-12-28"
     },
     {
       "id": "opencode-antigravity-acp",
@@ -1904,30 +1955,6 @@
       "added_at": "2026-11-26"
     },
     {
-      "id": "antigravity-desktop-cn",
-      "name": "antigravity-desktop-cn",
-      "repo": "Silas-02/antigravity-desktop-cn",
-      "url": "https://github.com/Silas-02/antigravity-desktop-cn",
-      "category": "plugins-ui-extensions",
-      "description_en": "Zero-dependency native Node.js Simplified Chinese localization toolkit for Google Antigravity Desktop with strict content-isolation guards, optional context monitor, and one-click lossless restore.",
-      "description_zh": "专为 Google Antigravity 桌面端打造的零依赖原生 Node.js 简体中文汉化方案，内置严格内容隔离防误译机制、可选上下文监控与一键无损还原。",
-      "exclusivity_reason_en": "Purpose-built offline localization engine and dictionary suite targeting Google Antigravity Desktop UI bundles and menus.",
-      "exclusivity_reason_zh": "专为 Google Antigravity 桌面端界面资源与词典结构设计的离线本地化注入引擎。",
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "tags": [
-        "Desktop",
-        "Localization",
-        "Node.js",
-        "Patch"
-      ],
-      "install_hint": "Run Windows-安装简体中文.bat, macOS-安装简体中文.command, or ./install.sh per repository README",
-      "added_at": "2026-12-14"
-    },
-    {
       "id": "antigravity-hans",
       "name": "Antigravity-Hans",
       "repo": "yuexps/Antigravity-Hans",
@@ -2095,30 +2122,6 @@
       ],
       "install_hint": "Clone repository and run localization script per README",
       "added_at": "2026-12-16"
-    },
-    {
-      "id": "antigravity2-cn",
-      "name": "antigravity2-cn",
-      "repo": "qqxpee/antigravity2-cn",
-      "url": "https://github.com/qqxpee/antigravity2-cn",
-      "category": "plugins-ui-extensions",
-      "description_en": "Zero-dependency Simplified and Traditional Chinese localization injector for Antigravity 2.0 Desktop using syntax-verified atomic ASAR patching and Shadow DOM code isolation.",
-      "description_zh": "专为 Antigravity 2.0 Electron 新架构打造的零依赖简繁中文汉化注入引擎，采用语法校验原子替换与 Shadow DOM 代码区严格隔离，支持一键无损还原。",
-      "exclusivity_reason_en": "Purpose-built ASAR dynamic bundle injector targeting Antigravity 2.0 Desktop main process menus, Swarm sidecars, and settings UI.",
-      "exclusivity_reason_zh": "专门针对 Antigravity 2.0 桌面端 app.asar 主进程弹窗、Swarm 伴生面板与设置页构建动态汉化注入。",
-      "platforms": [
-        "Windows",
-        "macOS",
-        "Linux"
-      ],
-      "tags": [
-        "Desktop",
-        "Localization",
-        "Node.js",
-        "Patch"
-      ],
-      "install_hint": "Run platform one-click install script (.bat / .command / .sh) per repository README",
-      "added_at": "2026-11-26"
     },
     {
       "id": "artemis",
@@ -2382,6 +2385,30 @@
         "Desktop"
       ],
       "install_hint": "Install as an Antigravity plugin via repository README (`npm run check` verifies build)",
+      "added_at": "2026-12-14"
+    },
+    {
+      "id": "antigravity-desktop-cn",
+      "name": "Refined Antigravity",
+      "repo": "Silas-02/refined-antigravity",
+      "url": "https://github.com/Silas-02/refined-antigravity",
+      "category": "plugins-ui-extensions",
+      "description_en": "Zero-dependency native Node.js Simplified Chinese localization toolkit for Google Antigravity Desktop with strict content-isolation guards, optional context monitor, and one-click lossless restore.",
+      "description_zh": "专为 Google Antigravity 桌面端打造的零依赖原生 Node.js 简体中文汉化方案，内置严格内容隔离防误译机制、可选上下文监控与一键无损还原。",
+      "exclusivity_reason_en": "Purpose-built offline localization engine and dictionary suite targeting Google Antigravity Desktop UI bundles and menus.",
+      "exclusivity_reason_zh": "专为 Google Antigravity 桌面端界面资源与词典结构设计的离线本地化注入引擎。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Desktop",
+        "Localization",
+        "Node.js",
+        "Patch"
+      ],
+      "install_hint": "Run Windows-安装简体中文.bat, macOS-安装简体中文.command, or ./install.sh per repository README",
       "added_at": "2026-12-14"
     },
     {

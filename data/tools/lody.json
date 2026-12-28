@@ -1,0 +1,26 @@
+{
+  "id": "lody",
+  "name": "Lody",
+  "repo": "LodyAI/Lody",
+  "url": "https://github.com/LodyAI/Lody",
+  "category": "acp-protocol-gateways",
+  "description_en": "Open-source workspace for Google Antigravity, Claude Code, Codex, and ACP coding agents across desktop and mobile with parallel Git worktrees, local-first sync, and multiplayer session sharing.",
+  "description_zh": "面向 Google Antigravity、Claude Code、Codex 与 ACP 编码代理的开源跨端工作台，支持桌面与移动端、并行 Git Worktree、本地优先同步与团队会话协作。",
+  "exclusivity_reason_en": "Implements a built-in Antigravity provider with dedicated quota parsing, background wakeup handling, and Rust ACP agent quirk adapters.",
+  "exclusivity_reason_zh": "内置 Google Antigravity 原生 Provider，实现专属配额解析、后台唤醒处理与 Rust ACP 行为适配。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux",
+    "Mobile"
+  ],
+  "tags": [
+    "TypeScript",
+    "ACP",
+    "Multi-Agent",
+    "Worktree",
+    "Remote"
+  ],
+  "install_hint": "Download desktop/iOS/Android releases from https://lody.ai/download/ per README",
+  "added_at": "2026-12-28"
+}
