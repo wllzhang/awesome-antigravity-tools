@@ -1,0 +1,25 @@
+{
+  "id": "antigravity-themes",
+  "name": "Antigravity Themes",
+  "repo": "yuzhiqiang1993/antigravity-themes",
+  "url": "https://github.com/yuzhiqiang1993/antigravity-themes",
+  "category": "plugins-ui-extensions",
+  "description_en": "Open-source community registry and zero-dependency validator/preview CLI for Google Antigravity App shipping dual-mode Light & Dark `.agtheme` packs, fluid CSS SVG wallpapers, and zero-JS interactive Composer Sprites.",
+  "description_zh": "面向 Google Antigravity App 的开源社区主题注册表与本地预览校验工具，提供日夜双模式 `.agtheme` 主题包、自适应动态 SVG 壁纸与零 JS 输入框互动精灵。",
+  "exclusivity_reason_en": "Builds, validates, previews, and packages native `.agtheme` plugin bundles exclusively for Google Antigravity App.",
+  "exclusivity_reason_zh": "专为 Google Antigravity App 主题插件规范构建、校验、实时预览与打包 `.agtheme` 主题包。",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Linux"
+  ],
+  "tags": [
+    "JavaScript",
+    "Customization",
+    "Plugin",
+    "UI",
+    "Sprites"
+  ],
+  "install_hint": "node scripts/preview-local.mjs themes/<handle>/<slug>",
+  "added_at": "2026-12-30"
+}
