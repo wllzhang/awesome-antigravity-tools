@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.zh-CN.md)
-[![收录工具数](https://img.shields.io/badge/精选收录-101%20%E4%B8%AA%E5%B7%A5%E5%85%B7-4285F4.svg)](#目录)
+[![收录工具数](https://img.shields.io/badge/精选收录-102%20%E4%B8%AA%E5%B7%A5%E5%85%B7-4285F4.svg)](#目录)
 [![每日健康巡检](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
 [![巡检状态](https://img.shields.io/badge/巡检状态-98/101%20%E6%B4%BB%E8%B7%83%20%2897%25%29-brightgreen)](health_report.zh-CN.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
@@ -22,7 +22,7 @@
 - **确定性排行**：按 4 大客观架构分类组织，类内依据每日巡检数据（`scripts/health-check.py`）按 Stars 与健康分自动排序，默认展示 Top 6 并自动折叠后续项目。
 - **中立索引声明**：本列表仅作客观开源项目索引，不代表 Google 官方背书；使用任何第三方工具前请自行评估安全性、兼容性及服务条款。
 
-> **生态脉搏**：共收录 `101` 款工具（`4` 个分类）· 合计 `539.5k` Stars · `98/101` 活跃（`97.0%`）· 平均健康分：`91.3/100`（[完整巡检报告](health_report.zh-CN.md)）
+> **生态脉搏**：共收录 `102` 款工具（`4` 个分类）· 合计 `539.5k` Stars · `98/101` 活跃（`97.0%`）· 平均健康分：`91.3/100`（[完整巡检报告](health_report.zh-CN.md)）
 
 ---
 
@@ -30,7 +30,7 @@
 
 - [🏆 全生态热门 Top 10](#-全生态热门-top-10)
 - [🚀 官方套件 (3)](#-官方套件)
-- [🔌 外部协议客户端与 API 网关 (32)](#-外部协议客户端与-api-网关)
+- [🔌 外部协议客户端与 API 网关 (33)](#-外部协议客户端与-api-网关)
 - [🛠️ 多账号与系统级运维 (20)](#️-多账号与系统级运维)
 - [🧩 原生插件、界面扩展与遥测看板 (46)](#-原生插件界面扩展与遥测看板)
 - [🏷️ 项目徽章 (Badge)](#️-项目徽章-badge)
@@ -79,7 +79,7 @@
 - [Coucou](https://github.com/Louis-CFM/coucou) (`★7.8k`) - 跨平台桌面刘海与移动端伴侣应用，实时监控 Antigravity（agy）等多代理会话，支持从 Mac 刘海、桌面浮窗或手机锁屏一键审批命令。 `Swift` `Rust` `Hooks` `Companion` `Multi-Agent`
 
 <details>
-<summary>展开其余 26 个已验证项目（按 GitHub Stars 排序）</summary>
+<summary>展开其余 27 个已验证项目（按 GitHub Stars 排序）</summary>
 
 - [Agent Switch](https://github.com/sandbox-quantum/switch) (`★5.6k`) - 自托管多智能体协作平台，将 Antigravity、Claude Code、Codex 等编程智能体接入 Slack、Teams、Discord、Telegram 与 Mattermost 频道。 `Python` `TypeScript` `ACP` `ChatOps` `Multi-Agent`
 - [antigravity-claude-proxy](https://github.com/badrisnarayanan/antigravity-claude-proxy) (`★4.1k`) - 基于 Antigravity Cloud Code 的 Anthropic 兼容 API 代理服务，将 Claude 与 Gemini 模型暴露给 Claude Code CLI 与 OpenClaw 使用。 `JavaScript` `Gateway` `Proxy` `Multi-Agent`
@@ -107,6 +107,7 @@
 - [agy-bridge](https://github.com/sshahzaiib/agy-bridge) (`★76`) - 让 Claude Code 将大上下文重任务委派给 Google Antigravity CLI（`agy`）的 MCP 桥接服务，支持模型路由、故障回退、会话延续与输出截断。 `TypeScript` `MCP` `CLI` `Multi-Agent` `Bridge`
 - [Zusia](https://github.com/firekern/zusia) (`★54`) - 面向 Zotero 7–11 的文献研读插件，将 PDF 阅读上下文直接接入 Google Antigravity（agy）、Claude Code、Codex、任意 ACP 代理或本地模型。 `JavaScript` `ACP` `Zotero` `Research`
 - [agy-gyro](https://github.com/topjohnwu/agy-gyro) (`★52`) - 基于 Rust 构建的高性能本地 Antigravity Enterprise Gateway（`genai` 协议网关）、HTTP 429/5xx 自动重试代理与实时 Token 监控器。 `Rust` `Gateway` `Proxy` `Telemetry`
+- [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) - 基于纯 Go 原生界面的 Google Antigravity 桌面网关（覆盖 App / IDE / CLI / VS Code），支持 34+ BYOK 无损上下文接入、Composer HUD 与精灵、账号密码本、独立浏览器及可选多号调度。 `Go` `Desktop` `Gateway` `BYOK` `MCP`
 
 </details>
 

@@ -4,7 +4,7 @@
   "name": "Awesome Antigravity Tools",
   "description": "Strictly curated directory of 100% Google Antigravity-exclusive engineering tools, IDE extensions, runtime hotfixes, and ACP gateways.",
   "url": "https://github.com/wllzhang/awesome-antigravity-tools",
-  "numberOfItems": 101,
+  "numberOfItems": 102,
   "itemListElement": [
     {
       "@type": "ListItem",
@@ -206,6 +206,19 @@
       "position": 16,
       "item": {
         "@type": "SoftwareApplication",
+        "name": "Antigravity Studio",
+        "url": "https://github.com/yuzhiqiang1993/antigravity-studio",
+        "applicationCategory": "ACP Clients & Protocol Gateways",
+        "operatingSystem": "Windows, macOS, Linux",
+        "description": "Pure Go native desktop gateway for Google Antigravity (App, IDE, CLI, VS Code): 34+ BYOK presets keeping full context, Composer HUD, themes & sprites, Account Vault, isolated browsers, and optional multi-account pool.",
+        "keywords": "Go, Desktop, Gateway, BYOK, MCP"
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 17,
+      "item": {
+        "@type": "SoftwareApplication",
         "name": "antigravity-acp",
         "url": "https://github.com/shubzkothekar/antigravity-acp",
         "applicationCategory": "ACP Clients & Protocol Gateways",
@@ -216,7 +229,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 17,
+      "position": 18,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-claude-proxy",
@@ -229,7 +242,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 18,
+      "position": 19,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Claw Orchestrator",
@@ -242,7 +255,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 19,
+      "position": 20,
       "item": {
         "@type": "SoftwareApplication",
         "name": "CLIProxyAPI",
@@ -255,7 +268,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 20,
+      "position": 21,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Coucou",
@@ -268,7 +281,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 21,
+      "position": 22,
       "item": {
         "@type": "SoftwareApplication",
         "name": "DSH Go",
@@ -281,7 +294,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 22,
+      "position": 23,
       "item": {
         "@type": "SoftwareApplication",
         "name": "dsh-agy-link",
@@ -294,7 +307,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 23,
+      "position": 24,
       "item": {
         "@type": "SoftwareApplication",
         "name": "flow2api",
@@ -307,7 +320,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 24,
+      "position": 25,
       "item": {
         "@type": "SoftwareApplication",
         "name": "liftgate",
@@ -320,7 +333,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 25,
+      "position": 26,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Lody",
@@ -333,7 +346,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 26,
+      "position": 27,
       "item": {
         "@type": "SoftwareApplication",
         "name": "opencode-antigravity-acp",
@@ -346,7 +359,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 27,
+      "position": 28,
       "item": {
         "@type": "SoftwareApplication",
         "name": "opencode-antigravity-auth",
@@ -359,7 +372,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 28,
+      "position": 29,
       "item": {
         "@type": "SoftwareApplication",
         "name": "paseo-agy-acp",
@@ -372,7 +385,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 29,
+      "position": 30,
       "item": {
         "@type": "SoftwareApplication",
         "name": "paseo-antigravity",
@@ -385,7 +398,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 30,
+      "position": 31,
       "item": {
         "@type": "SoftwareApplication",
         "name": "pi-antigravity-acp-provider",
@@ -398,7 +411,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 31,
+      "position": 32,
       "item": {
         "@type": "SoftwareApplication",
         "name": "porta",
@@ -411,7 +424,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 32,
+      "position": 33,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Verre",
@@ -424,7 +437,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 33,
+      "position": 34,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Vibex",
@@ -437,7 +450,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 34,
+      "position": 35,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Wanda",
@@ -450,7 +463,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 35,
+      "position": 36,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Zusia",
@@ -463,7 +476,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 36,
+      "position": 37,
       "item": {
         "@type": "SoftwareApplication",
         "name": "AGY Lab",
@@ -476,7 +489,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 37,
+      "position": 38,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-auth",
@@ -489,7 +502,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 38,
+      "position": 39,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-manager (eligibility-antigravity-patcher)",
@@ -502,7 +515,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 39,
+      "position": 40,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-swap",
@@ -515,7 +528,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 40,
+      "position": 41,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-switch",
@@ -528,7 +541,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 41,
+      "position": 42,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-unlock",
@@ -541,7 +554,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 42,
+      "position": 43,
       "item": {
         "@type": "SoftwareApplication",
         "name": "AI Unlocker (confeden/Antigravity)",
@@ -554,7 +567,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 43,
+      "position": 44,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity Bypass (MCP Tool Limit Patch)",
@@ -567,7 +580,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 44,
+      "position": 45,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity Bypass Russia",
@@ -580,7 +593,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 45,
+      "position": 46,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity Cleaner",
@@ -593,7 +606,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 46,
+      "position": 47,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-hakimi",
@@ -606,7 +619,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 47,
+      "position": 48,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-junction-skill-fix",
@@ -619,7 +632,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 48,
+      "position": 49,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity-Manager",
@@ -632,7 +645,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 49,
+      "position": 50,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-proxy",
@@ -645,7 +658,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 50,
+      "position": 51,
       "item": {
         "@type": "SoftwareApplication",
         "name": "AntiGravity-Unlocked",
@@ -658,7 +671,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 51,
+      "position": 52,
       "item": {
         "@type": "SoftwareApplication",
         "name": "AntigravityManager",
@@ -671,7 +684,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 52,
+      "position": 53,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Cockpit Tools",
@@ -684,7 +697,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 53,
+      "position": 54,
       "item": {
         "@type": "SoftwareApplication",
         "name": "loysger/Antigravity",
@@ -697,7 +710,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 54,
+      "position": 55,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Open AG Patcher",
@@ -710,7 +723,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 55,
+      "position": 56,
       "item": {
         "@type": "SoftwareApplication",
         "name": "ParaGravity",
@@ -723,7 +736,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 56,
+      "position": 57,
       "item": {
         "@type": "SoftwareApplication",
         "name": "AGY Claude Style",
@@ -736,7 +749,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 57,
+      "position": 58,
       "item": {
         "@type": "SoftwareApplication",
         "name": "AGY Console (agy-monitor)",
@@ -749,7 +762,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 58,
+      "position": 59,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-beautify",
@@ -762,7 +775,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 59,
+      "position": 60,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-capsule",
@@ -775,7 +788,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 60,
+      "position": 61,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-context-dashboard",
@@ -788,7 +801,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 61,
+      "position": 62,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-family",
@@ -801,7 +814,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 62,
+      "position": 63,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-fast",
@@ -814,7 +827,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 63,
+      "position": 64,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-fast-rs",
@@ -827,7 +840,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 64,
+      "position": 65,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-hud",
@@ -840,7 +853,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 65,
+      "position": 66,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-market",
@@ -853,7 +866,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 66,
+      "position": 67,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-max",
@@ -866,7 +879,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 67,
+      "position": 68,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-powerline",
@@ -879,7 +892,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 68,
+      "position": 69,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agy-powertools",
@@ -892,7 +905,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 69,
+      "position": 70,
       "item": {
         "@type": "SoftwareApplication",
         "name": "agystack",
@@ -905,7 +918,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 70,
+      "position": 71,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigrative-dashboard",
@@ -918,7 +931,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 71,
+      "position": 72,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity BreakArmor",
@@ -931,7 +944,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 72,
+      "position": 73,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity Context Intelligence",
@@ -944,7 +957,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 73,
+      "position": 74,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity Usage & Speed Monitor",
@@ -957,7 +970,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 74,
+      "position": 75,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity-agy-cmd",
@@ -970,7 +983,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 75,
+      "position": 76,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity-agy-dart",
@@ -983,7 +996,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 76,
+      "position": 77,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-chinese",
@@ -996,7 +1009,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 77,
+      "position": 78,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity-Chinese-Localization",
@@ -1009,7 +1022,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 78,
+      "position": 79,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-codex-theme",
@@ -1022,7 +1035,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 79,
+      "position": 80,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-context-viewer",
@@ -1035,7 +1048,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 80,
+      "position": 81,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity-Hans",
@@ -1048,7 +1061,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 81,
+      "position": 82,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity-jailbreak",
@@ -1061,7 +1074,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 82,
+      "position": 83,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-langpack",
@@ -1074,7 +1087,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 83,
+      "position": 84,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-panel",
@@ -1087,7 +1100,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 84,
+      "position": 85,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-plugin-context-mode",
@@ -1100,7 +1113,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 85,
+      "position": 86,
       "item": {
         "@type": "SoftwareApplication",
         "name": "antigravity-rtl",
@@ -1113,7 +1126,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 86,
+      "position": 87,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Antigravity-zh-CN",
@@ -1126,7 +1139,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 87,
+      "position": 88,
       "item": {
         "@type": "SoftwareApplication",
         "name": "ARTEMIS",
@@ -1139,7 +1152,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 88,
+      "position": 89,
       "item": {
         "@type": "SoftwareApplication",
         "name": "chuanban-antigravity-theme-patch",
@@ -1152,7 +1165,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 89,
+      "position": 90,
       "item": {
         "@type": "SoftwareApplication",
         "name": "CodeGraph",
@@ -1165,7 +1178,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 90,
+      "position": 91,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Context Attachment Manager (CAM)",
@@ -1178,7 +1191,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 91,
+      "position": 92,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Craft Flow",
@@ -1191,7 +1204,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 92,
+      "position": 93,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Hagemi Pet for Antigravity",
@@ -1204,7 +1217,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 93,
+      "position": 94,
       "item": {
         "@type": "SoftwareApplication",
         "name": "obsidian-prism",
@@ -1217,7 +1230,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 94,
+      "position": 95,
       "item": {
         "@type": "SoftwareApplication",
         "name": "open-pstack (pstack-claude)",
@@ -1230,7 +1243,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 95,
+      "position": 96,
       "item": {
         "@type": "SoftwareApplication",
         "name": "opencode-quota",
@@ -1243,7 +1256,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 96,
+      "position": 97,
       "item": {
         "@type": "SoftwareApplication",
         "name": "pstack",
@@ -1256,7 +1269,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 97,
+      "position": 98,
       "item": {
         "@type": "SoftwareApplication",
         "name": "qiaomu-ui-learn-agy",
@@ -1269,7 +1282,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 98,
+      "position": 99,
       "item": {
         "@type": "SoftwareApplication",
         "name": "Refined Antigravity",
@@ -1282,7 +1295,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 99,
+      "position": 100,
       "item": {
         "@type": "SoftwareApplication",
         "name": "TavernInAGY",
@@ -1295,7 +1308,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 100,
+      "position": 101,
       "item": {
         "@type": "SoftwareApplication",
         "name": "vscode-antigravity-cockpit",
@@ -1308,7 +1321,7 @@
     },
     {
       "@type": "ListItem",
-      "position": 101,
+      "position": 102,
       "item": {
         "@type": "SoftwareApplication",
         "name": "wshobson/agents",

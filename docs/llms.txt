@@ -6,7 +6,7 @@
 - **Interactive Explorer**: https://wllzhang.github.io/awesome-antigravity-tools/
 - **Machine-Readable Bundle**: https://wllzhang.github.io/awesome-antigravity-tools/catalog-bundle.json
 - **RSS Feed**: https://wllzhang.github.io/awesome-antigravity-tools/feed.xml
-- **Ecosystem Pulse**: 101 tools across 4 categories | 539,521 combined stars | 98/101 active (97.0%) | Avg Health Score: 91.3/100
+- **Ecosystem Pulse**: 102 tools across 4 categories | 539,521 combined stars | 98/102 active (96.1%) | Avg Health Score: 91.3/100
 
 ## Official CLI & SDKs (3)
 
@@ -19,7 +19,7 @@ First-party CLI harnesses, SDKs, and official plugins published directly by Goog
 - [robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) (`google-deepmind/robotics-antigravity-plugin` | HEALTHY 94/100 | ★656 | Linux, macOS, Cross-Platform): Official Google DeepMind Antigravity plugin suite providing Python tooling and workflows for MuJoCo simulation and real-world agentic robotics. Exclusivity: First-party Google DeepMind repository packaged specifically around Antigravity's native plugins.json specification. Tags: Official, DeepMind, Python, Robotics, Plugin.
   - Install: `Clone repository and register via Antigravity plugins configuration per README`
 
-## ACP Clients & Protocol Gateways (32)
+## ACP Clients & Protocol Gateways (33)
 
 External clients (Web/PWA/IM), host integrations (Paseo, OpenCode, Pi), and OpenAI/Anthropic/media API gateways connecting to Antigravity via `agy acp`, Enterprise Gateway (`genai`), or Google Flow APIs.
 
@@ -87,6 +87,8 @@ External clients (Web/PWA/IM), host integrations (Paseo, OpenCode, Pi), and Open
   - Install: `Download zusia.xpi from GitHub Releases and install via Zotero Tools -> Plugins`
 - [agy-gyro](https://github.com/topjohnwu/agy-gyro) (`topjohnwu/agy-gyro` | HEALTHY 89/100 | ★52 | Windows, macOS, Linux): High-performance Rust local Antigravity Enterprise Gateway (`genai` wire protocol), transient HTTP 429/5xx retry proxy, and live token usage monitor. Exclusivity: Implements Google Antigravity's first-class Enterprise Gateway genai wire protocol specifically across Desktop, IDE, and CLI. Tags: Rust, Gateway, Proxy, Telemetry.
   - Install: `Download prebuilt binary from GitHub Releases or build with Cargo`
+- [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) (`yuzhiqiang1993/antigravity-studio` | UNAUDITED N/A | ★0 | Windows, macOS, Linux): Pure Go native desktop gateway for Google Antigravity (App, IDE, CLI, VS Code): 34+ BYOK presets keeping full context, Composer HUD, themes & sprites, Account Vault, isolated browsers, and optional multi-account pool. Exclusivity: Purpose-built for Google Antigravity App, IDE, CLI, and VS Code extension with native local gateway routing, Composer HUD, and Antigravity theme/sprite integration. Tags: Go, Desktop, Gateway, BYOK, MCP.
+  - Install: `brew install --cask --no-quarantine yuzhiqiang1993/tap/antigravity-studio`
 
 ## Multi-Account & System Runtime (20)
 

@@ -9,6 +9,13 @@
     <lastBuildDate>Wed, 30 Dec 2026 09:04:31 +0000</lastBuildDate>
     <docs>https://github.com/wllzhang/awesome-antigravity-tools</docs>
     <item>
+      <title>Antigravity Studio (ACP Clients &amp; Protocol Gateways)</title>
+      <link>https://github.com/yuzhiqiang1993/antigravity-studio</link>
+      <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=antigravity-studio</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Pure Go native desktop gateway for Google Antigravity (App, IDE, CLI, VS Code): 34+ BYOK presets keeping full context, Composer HUD, themes &amp; sprites, Account Vault, isolated browsers, and optional multi-account pool. | Exclusivity: Purpose-built for Google Antigravity App, IDE, CLI, and VS Code extension with native local gateway routing, Composer HUD, and Antigravity theme/sprite integration. | Stars: 0 | Health: N/A</description>
+    </item>
+    <item>
       <title>Lody (ACP Clients &amp; Protocol Gateways)</title>
       <link>https://github.com/LodyAI/Lody</link>
       <guid isPermaLink="true">https://wllzhang.github.io/awesome-antigravity-tools/?tool=lody</guid>

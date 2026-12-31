@@ -392,6 +392,31 @@
       "added_at": "2026-12-16"
     },
     {
+      "id": "antigravity-studio",
+      "name": "Antigravity Studio",
+      "repo": "yuzhiqiang1993/antigravity-studio",
+      "url": "https://github.com/yuzhiqiang1993/antigravity-studio",
+      "category": "acp-protocol-gateways",
+      "description_en": "Pure Go native desktop gateway for Google Antigravity (App, IDE, CLI, VS Code): 34+ BYOK presets keeping full context, Composer HUD, themes & sprites, Account Vault, isolated browsers, and optional multi-account pool.",
+      "description_zh": "基于纯 Go 原生界面的 Google Antigravity 桌面网关（覆盖 App / IDE / CLI / VS Code），支持 34+ BYOK 无损上下文接入、Composer HUD 与精灵、账号密码本、独立浏览器及可选多号调度。",
+      "exclusivity_reason_en": "Purpose-built for Google Antigravity App, IDE, CLI, and VS Code extension with native local gateway routing, Composer HUD, and Antigravity theme/sprite integration.",
+      "exclusivity_reason_zh": "专为 Google Antigravity App、IDE、CLI 与 VS Code 插件打造的本地网关、Composer HUD 与主题生态工具。",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "tags": [
+        "Go",
+        "Desktop",
+        "Gateway",
+        "BYOK",
+        "MCP"
+      ],
+      "install_hint": "brew install --cask --no-quarantine yuzhiqiang1993/tap/antigravity-studio",
+      "added_at": "2026-12-30"
+    },
+    {
       "id": "antigravity-acp",
       "name": "antigravity-acp",
       "repo": "shubzkothekar/antigravity-acp",

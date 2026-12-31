@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![Curated Tools](https://img.shields.io/badge/Curated-101%20Tools-4285F4.svg)](#contents)
+[![Curated Tools](https://img.shields.io/badge/Curated-102%20Tools-4285F4.svg)](#contents)
 [![Daily Health Audit](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml/badge.svg)](https://github.com/wllzhang/awesome-antigravity-tools/actions/workflows/health-check.yml)
 [![Repository Health](https://img.shields.io/badge/Health%20Audit-98/101%20Active%20%2897%25%29-brightgreen)](health_report.md)
 [![Antigravity](https://img.shields.io/badge/Google-Antigravity-4285F4.svg?logo=google)](https://antigravity.google)
@@ -22,7 +22,7 @@ Every repository listed here is **real, active, open-source executable software*
 - **Deterministic Ranking**: Categories follow a 4-tier architecture decision tree and rank projects automatically by daily GitHub stars and health score (`scripts/health-check.py`), showing Top 6 directly and folding overflow into `<details>`.
 - **Neutral Third-Party Index**: Listing is purely objective and does not imply endorsement by Google. Users are responsible for reviewing each third-party tool's security, compatibility, and Terms of Service.
 
-> **Ecosystem Pulse**: `101` curated tools across `4` categories · `539.5k` combined GitHub stars · `98/101` active (`97.0%`) · Avg Health Score: `91.3/100` ([Full Audit](health_report.md))
+> **Ecosystem Pulse**: `102` curated tools across `4` categories · `539.5k` combined GitHub stars · `98/101` active (`97.0%`) · Avg Health Score: `91.3/100` ([Full Audit](health_report.md))
 
 ---
 
@@ -30,7 +30,7 @@ Every repository listed here is **real, active, open-source executable software*
 
 - [Top 10 Ranked Tools](#-top-10-ranked-tools)
 - [Official CLI & SDKs (3)](#-official-cli--sdks)
-- [ACP Clients & Protocol Gateways (32)](#-acp-clients--protocol-gateways)
+- [ACP Clients & Protocol Gateways (33)](#-acp-clients--protocol-gateways)
 - [Multi-Account & System Runtime (20)](#️-multi-account--system-runtime)
 - [Plugins, UI & Telemetry Extensions (46)](#-plugins-ui--telemetry-extensions)
 - [Badge](#️-badge)
@@ -79,7 +79,7 @@ External clients (Web/PWA/IM), host integrations (Paseo, OpenCode, Pi), and Open
 - [Coucou](https://github.com/Louis-CFM/coucou) (`★7.8k`) - Cross-platform desktop notch and mobile companion app monitoring live Antigravity (agy) and multi-agent sessions with one-tap command approvals from the notch or Lock Screen. `Swift` `Rust` `Hooks` `Companion` `Multi-Agent`
 
 <details>
-<summary>Show 26 more verified tools (ranked by GitHub stars)</summary>
+<summary>Show 27 more verified tools (ranked by GitHub stars)</summary>
 
 - [Agent Switch](https://github.com/sandbox-quantum/switch) (`★5.6k`) - Self-hosted multi-agent collaboration platform connecting Antigravity, Claude Code, Codex, and other coding agents to Slack, Teams, Discord, Telegram, and Mattermost rooms. `Python` `TypeScript` `ACP` `ChatOps` `Multi-Agent`
 - [antigravity-claude-proxy](https://github.com/badrisnarayanan/antigravity-claude-proxy) (`★4.1k`) - Anthropic-compatible API proxy backed by Antigravity Cloud Code exposing Claude and Gemini models for Claude Code CLI and OpenClaw. `JavaScript` `Gateway` `Proxy` `Multi-Agent`
@@ -107,6 +107,7 @@ External clients (Web/PWA/IM), host integrations (Paseo, OpenCode, Pi), and Open
 - [agy-bridge](https://github.com/sshahzaiib/agy-bridge) (`★76`) - MCP bridge enabling Claude Code to delegate large-context tasks to Google Antigravity CLI (`agy`) with model routing, fallback, session continuity, and output truncation. `TypeScript` `MCP` `CLI` `Multi-Agent` `Bridge`
 - [Zusia](https://github.com/firekern/zusia) (`★54`) - Zotero 7-11 study assistant plugin connecting PDF reading sessions directly to Google Antigravity (agy), Claude Code, Codex, ACP agents, or local models. `JavaScript` `ACP` `Zotero` `Research`
 - [agy-gyro](https://github.com/topjohnwu/agy-gyro) (`★52`) - High-performance Rust local Antigravity Enterprise Gateway (`genai` wire protocol), transient HTTP 429/5xx retry proxy, and live token usage monitor. `Rust` `Gateway` `Proxy` `Telemetry`
+- [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) - Pure Go native desktop gateway for Google Antigravity (App, IDE, CLI, VS Code): 34+ BYOK presets keeping full context, Composer HUD, themes & sprites, Account Vault, isolated browsers, and optional multi-account pool. `Go` `Desktop` `Gateway` `BYOK` `MCP`
 
 </details>
 

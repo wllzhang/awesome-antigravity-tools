@@ -50,6 +50,7 @@
 | [agy-bridge](https://github.com/sshahzaiib/agy-bridge) | `HEALTHY` | **84** | 76 | TypeScript | MIT | `v0.5.1` | Cross-Platform |
 | [Zusia](https://github.com/firekern/zusia) | `HEALTHY` | **93** | 54 | JavaScript | MIT | `v1.9.2` | Windows, macOS, Linux |
 | [agy-gyro](https://github.com/topjohnwu/agy-gyro) | `HEALTHY` | **89** | 52 | Rust | MIT | `0.2.6` | Windows, macOS, Linux |
+| [Antigravity Studio](https://github.com/yuzhiqiang1993/antigravity-studio) | `UNAUDITED` | - | 0 | - | - | - | Windows, macOS, Linux |
 
 ## 🛠️ Multi-Account & System Runtime
 
