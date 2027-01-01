@@ -638,6 +638,32 @@
       "total_stars": 542239,
       "total_forks": 52553,
       "average_health_score": 91.3
+    },
+    {
+      "date": "2027-01-01",
+      "generated_at": "2027-01-01T09:26:54Z",
+      "total": 102,
+      "healthy": 97,
+      "stale": 4,
+      "very_stale": 0,
+      "archived": 1,
+      "dead": 0,
+      "health_ratio_pct": 95.1,
+      "total_stars": 544342,
+      "total_forks": 52714,
+      "average_health_score": 90.3,
+      "status_changes": [
+        {
+          "repo": "antigravity-cn-community/Antigravity-Chinese-Localization",
+          "from": "HEALTHY",
+          "to": "ARCHIVED"
+        },
+        {
+          "repo": "google/artemis",
+          "from": "HEALTHY",
+          "to": "STALE"
+        }
+      ]
     }
   ]
 }
